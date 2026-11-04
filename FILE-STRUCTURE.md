@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-FILE-STRUCTURE) | [Čeština](cs-FILE-STRUCTURE) | [Deutsch](de-FILE-STRUCTURE) | [Español](es-FILE-STRUCTURE) | [فارسی](fa-FILE-STRUCTURE) | [Français](fr-FILE-STRUCTURE) | [हिन्दी](hi-FILE-STRUCTURE) | [Bahasa Indonesia](in-FILE-STRUCTURE) | [Italiano](it-FILE-STRUCTURE) | [日本語](ja-FILE-STRUCTURE) | [한국어](ko-FILE-STRUCTURE) | [Nederlands](nl-FILE-STRUCTURE) | [Polski](pl-FILE-STRUCTURE) | [Português](pt-FILE-STRUCTURE) | [Русский](ru-FILE-STRUCTURE) | [Svenska](sv-FILE-STRUCTURE) | [ไทย](th-FILE-STRUCTURE) | [Türkçe](tr-FILE-STRUCTURE) | [Tiếng Việt](vi-FILE-STRUCTURE) | [中文](zh-FILE-STRUCTURE)
+
+---
+
 # File structure
 
 A commented map of the repository, so you know where to start.
@@ -11,8 +15,9 @@ VD-Backup/
 │   ├── uninstall.sh                # keeps user data, removes only transient state
 │   ├── sepolicy.rule               # SELinux rules (none needed yet)
 │   ├── update.json                 # in-app updater manifest
-│   ├── helper.sh                   # WebUI command dispatcher (verb -> JSON)
-│   ├── worker.sh                   # detached backup/restore engine (survives UI close)
+│   ├── scripts/                    # shell backend (dispatcher + detached engine)
+│   │   ├── helper.sh               # WebUI command dispatcher (verb -> JSON)
+│   │   └── worker.sh               # detached backup/restore engine (survives UI close)
 │   ├── META-INF/.../update-binary  # standard installer stub (Magisk/KernelSU/APatch)
 │   ├── bin/<abi>/                  # per-ABI static binaries (tar, zstd, rclone, ...)
 │   │   ├── arm64-v8a/  armeabi-v7a/  x86/  x86_64/
@@ -43,7 +48,7 @@ VD-Backup/
 ## Where to start
 
 - **WebUI/UX or translations:** `module/webroot/` (and `lang/`).
-- **Backup/restore logic:** `module/helper.sh` and `module/worker.sh`.
+- **Backup/restore logic:** `module/scripts/helper.sh` and `module/scripts/worker.sh`.
 - **Packaging/CI:** `.github/`.
 
 ---

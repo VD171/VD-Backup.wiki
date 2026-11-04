@@ -1,0 +1,21 @@
+**Languages:** [English](feature_request) | [العربية](ar-feature_request) | [Čeština](cs-feature_request) | [Deutsch](de-feature_request) | [Español](es-feature_request) | [فارسی](fa-feature_request) | [Français](fr-feature_request) | [हिन्दी](hi-feature_request) | [Bahasa Indonesia](in-feature_request) | [Italiano](it-feature_request) | [日本語](ja-feature_request) | [한국어](ko-feature_request) | [Nederlands](nl-feature_request) | Polski | [Português](pt-feature_request) | [Русский](ru-feature_request) | [Svenska](sv-feature_request) | [ไทย](th-feature_request) | [Türkçe](tr-feature_request) | [Tiếng Việt](vi-feature_request) | [中文](zh-feature_request)
+
+---
+
+---
+name: Prośba o funkcję
+about: Zaproponuj pomysł dla VDBackup
+labels: enhancement
+---
+
+**Problem**
+Co próbujesz zrobić, czego VDBackup jeszcze nie robi?
+
+**Proponowane rozwiązanie**
+Co chciałbyś, żeby się działo?
+
+**Alternatywy**
+Cokolwiek, co rozważałeś.
+
+**Dodatkowy kontekst**
+Miejsca docelowe, tryby backupu, aplikacje lub ROM-y, których to dotyczy.

@@ -1,0 +1,21 @@
+**Languages:** [English](feature_request) | [العربية](ar-feature_request) | [Čeština](cs-feature_request) | [Deutsch](de-feature_request) | [Español](es-feature_request) | [فارسی](fa-feature_request) | [Français](fr-feature_request) | [हिन्दी](hi-feature_request) | [Bahasa Indonesia](in-feature_request) | [Italiano](it-feature_request) | [日本語](ja-feature_request) | 한국어 | [Nederlands](nl-feature_request) | [Polski](pl-feature_request) | [Português](pt-feature_request) | [Русский](ru-feature_request) | [Svenska](sv-feature_request) | [ไทย](th-feature_request) | [Türkçe](tr-feature_request) | [Tiếng Việt](vi-feature_request) | [中文](zh-feature_request)
+
+---
+
+---
+name: 기능 요청
+about: VDBackup에 대한 아이디어를 제안합니다
+labels: enhancement
+---
+
+**문제**
+VDBackup이 아직 하지 못하는 무엇을 하려고 하시나요?
+
+**제안하는 해결책**
+무엇이 일어나기를 바라시나요?
+
+**대안**
+고려해 본 것이 있다면.
+
+**추가 맥락**
+이것과 관련된 destination, 백업 모드, 앱, 또는 ROM.

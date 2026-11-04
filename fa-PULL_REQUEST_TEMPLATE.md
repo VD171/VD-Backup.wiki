@@ -1,0 +1,20 @@
+**Languages:** [English](PULL_REQUEST_TEMPLATE) | [العربية](ar-PULL_REQUEST_TEMPLATE) | [Čeština](cs-PULL_REQUEST_TEMPLATE) | [Deutsch](de-PULL_REQUEST_TEMPLATE) | [Español](es-PULL_REQUEST_TEMPLATE) | فارسی | [Français](fr-PULL_REQUEST_TEMPLATE) | [हिन्दी](hi-PULL_REQUEST_TEMPLATE) | [Bahasa Indonesia](in-PULL_REQUEST_TEMPLATE) | [Italiano](it-PULL_REQUEST_TEMPLATE) | [日本語](ja-PULL_REQUEST_TEMPLATE) | [한국어](ko-PULL_REQUEST_TEMPLATE) | [Nederlands](nl-PULL_REQUEST_TEMPLATE) | [Polski](pl-PULL_REQUEST_TEMPLATE) | [Português](pt-PULL_REQUEST_TEMPLATE) | [Русский](ru-PULL_REQUEST_TEMPLATE) | [Svenska](sv-PULL_REQUEST_TEMPLATE) | [ไทย](th-PULL_REQUEST_TEMPLATE) | [Türkçe](tr-PULL_REQUEST_TEMPLATE) | [Tiếng Việt](vi-PULL_REQUEST_TEMPLATE) | [中文](zh-PULL_REQUEST_TEMPLATE)
+
+---
+
+## چه
+
+توصیف کنید این PR چه چیزی را تغییر می‌دهد و چرا.
+
+## فهرست بررسی
+
+- [ ] سربرگ بنر پروژه روی هر فایل منبع جدید/تغییریافته حاضر است.
+- [ ] کد و کامنت‌ها به انگلیسی هستند؛ بدون em/en-dash.
+- [ ] اگر یک برچسب رابط کاربری تغییر کرد، تمام `lang/<code>.json` و `README.<code>.md` به‌روز شدند.
+- [ ] هیچ قابلیت واقعی (حفظ SELinux/uid-gid/modes و غیره) تضعیف نشد.
+- [ ] کامیت‌ها امضا شده‌اند (`git commit -s`).
+- [ ] روی یک دستگاه/شبیه‌ساز روت‌شده تست شد (بنویسید کدام).
+
+## یادداشت‌ها
+
+هر چیزی که بررسی‌کنندگان باید بدانند.

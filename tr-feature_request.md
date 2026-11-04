@@ -1,0 +1,21 @@
+**Languages:** [English](feature_request) | [العربية](ar-feature_request) | [Čeština](cs-feature_request) | [Deutsch](de-feature_request) | [Español](es-feature_request) | [فارسی](fa-feature_request) | [Français](fr-feature_request) | [हिन्दी](hi-feature_request) | [Bahasa Indonesia](in-feature_request) | [Italiano](it-feature_request) | [日本語](ja-feature_request) | [한국어](ko-feature_request) | [Nederlands](nl-feature_request) | [Polski](pl-feature_request) | [Português](pt-feature_request) | [Русский](ru-feature_request) | [Svenska](sv-feature_request) | [ไทย](th-feature_request) | Türkçe | [Tiếng Việt](vi-feature_request) | [中文](zh-feature_request)
+
+---
+
+---
+name: Özellik isteği
+about: VDBackup için bir fikir önerin
+labels: enhancement
+---
+
+**Sorun**
+VDBackup'ın henüz yapmadığı, yapmaya çalıştığınız şey nedir?
+
+**Önerilen çözüm**
+Ne olmasını istersiniz?
+
+**Alternatifler**
+Düşündüğünüz herhangi bir şey.
+
+**Ek bağlam**
+Bununla ilgili hedefler, yedekleme modları, uygulamalar veya ROM'lar.

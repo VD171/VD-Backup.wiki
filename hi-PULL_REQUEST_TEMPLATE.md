@@ -1,0 +1,20 @@
+**Languages:** [English](PULL_REQUEST_TEMPLATE) | [العربية](ar-PULL_REQUEST_TEMPLATE) | [Čeština](cs-PULL_REQUEST_TEMPLATE) | [Deutsch](de-PULL_REQUEST_TEMPLATE) | [Español](es-PULL_REQUEST_TEMPLATE) | [فارسی](fa-PULL_REQUEST_TEMPLATE) | [Français](fr-PULL_REQUEST_TEMPLATE) | हिन्दी | [Bahasa Indonesia](in-PULL_REQUEST_TEMPLATE) | [Italiano](it-PULL_REQUEST_TEMPLATE) | [日本語](ja-PULL_REQUEST_TEMPLATE) | [한국어](ko-PULL_REQUEST_TEMPLATE) | [Nederlands](nl-PULL_REQUEST_TEMPLATE) | [Polski](pl-PULL_REQUEST_TEMPLATE) | [Português](pt-PULL_REQUEST_TEMPLATE) | [Русский](ru-PULL_REQUEST_TEMPLATE) | [Svenska](sv-PULL_REQUEST_TEMPLATE) | [ไทย](th-PULL_REQUEST_TEMPLATE) | [Türkçe](tr-PULL_REQUEST_TEMPLATE) | [Tiếng Việt](vi-PULL_REQUEST_TEMPLATE) | [中文](zh-PULL_REQUEST_TEMPLATE)
+
+---
+
+## क्या
+
+वर्णन करें कि यह PR क्या बदलता है और क्यों।
+
+## Checklist
+
+- [ ] हर नई/बदली गई source file पर project banner header मौजूद है।
+- [ ] Code और comments अंग्रेजी में हैं; कोई em/en-dashes नहीं।
+- [ ] अगर एक UI label बदला, तो सभी `lang/<code>.json` और `README.<code>.md` अपडेट किए गए।
+- [ ] किसी real feature (SELinux/uid-gid/modes preservation, आदि) को कमजोर नहीं किया गया।
+- [ ] Commits signed off हैं (`git commit -s`)।
+- [ ] एक rooted device/emulator पर tested (बताएं कौन सा)।
+
+## Notes
+
+कुछ भी जो reviewers को जानना चाहिए।

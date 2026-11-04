@@ -1,0 +1,20 @@
+**Languages:** [English](PULL_REQUEST_TEMPLATE) | [العربية](ar-PULL_REQUEST_TEMPLATE) | [Čeština](cs-PULL_REQUEST_TEMPLATE) | [Deutsch](de-PULL_REQUEST_TEMPLATE) | [Español](es-PULL_REQUEST_TEMPLATE) | [فارسی](fa-PULL_REQUEST_TEMPLATE) | [Français](fr-PULL_REQUEST_TEMPLATE) | [हिन्दी](hi-PULL_REQUEST_TEMPLATE) | [Bahasa Indonesia](in-PULL_REQUEST_TEMPLATE) | [Italiano](it-PULL_REQUEST_TEMPLATE) | [日本語](ja-PULL_REQUEST_TEMPLATE) | 한국어 | [Nederlands](nl-PULL_REQUEST_TEMPLATE) | [Polski](pl-PULL_REQUEST_TEMPLATE) | [Português](pt-PULL_REQUEST_TEMPLATE) | [Русский](ru-PULL_REQUEST_TEMPLATE) | [Svenska](sv-PULL_REQUEST_TEMPLATE) | [ไทย](th-PULL_REQUEST_TEMPLATE) | [Türkçe](tr-PULL_REQUEST_TEMPLATE) | [Tiếng Việt](vi-PULL_REQUEST_TEMPLATE) | [中文](zh-PULL_REQUEST_TEMPLATE)
+
+---
+
+## 무엇을
+
+이 PR이 무엇을 왜 변경하는지 설명하세요.
+
+## 체크리스트
+
+- [ ] 새로 추가하거나 변경한 모든 소스 파일에 프로젝트 배너 헤더가 있습니다.
+- [ ] 코드와 주석이 영어로 되어 있습니다; em/en-dash 없음.
+- [ ] UI 레이블이 변경되었다면 모든 `lang/<code>.json`과 `README.<code>.md`가 업데이트되었습니다.
+- [ ] 실제 기능(SELinux/uid-gid/modes 보존 등)이 약화되지 않았습니다.
+- [ ] 커밋에 서명되어 있습니다 (`git commit -s`).
+- [ ] root가 적용된 장치/에뮬레이터에서 테스트했습니다 (어느 것인지 명시).
+
+## 참고
+
+리뷰어가 알아야 할 사항.

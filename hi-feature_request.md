@@ -1,0 +1,21 @@
+**Languages:** [English](feature_request) | [العربية](ar-feature_request) | [Čeština](cs-feature_request) | [Deutsch](de-feature_request) | [Español](es-feature_request) | [فارسی](fa-feature_request) | [Français](fr-feature_request) | हिन्दी | [Bahasa Indonesia](in-feature_request) | [Italiano](it-feature_request) | [日本語](ja-feature_request) | [한국어](ko-feature_request) | [Nederlands](nl-feature_request) | [Polski](pl-feature_request) | [Português](pt-feature_request) | [Русский](ru-feature_request) | [Svenska](sv-feature_request) | [ไทย](th-feature_request) | [Türkçe](tr-feature_request) | [Tiếng Việt](vi-feature_request) | [中文](zh-feature_request)
+
+---
+
+---
+name: फीचर अनुरोध
+about: VDBackup के लिए एक विचार सुझाएं
+labels: enhancement
+---
+
+**समस्या**
+आप ऐसा क्या करने की कोशिश कर रहे हैं जो VDBackup अभी तक नहीं करता?
+
+**प्रस्तावित समाधान**
+आप क्या होते देखना चाहेंगे?
+
+**विकल्प**
+कुछ भी जिस पर आपने विचार किया।
+
+**अतिरिक्त संदर्भ**
+Destinations, backup modes, apps, या ROMs जिनसे यह संबंधित है।

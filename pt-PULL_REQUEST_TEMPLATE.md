@@ -1,0 +1,20 @@
+**Languages:** [English](PULL_REQUEST_TEMPLATE) | [العربية](ar-PULL_REQUEST_TEMPLATE) | [Čeština](cs-PULL_REQUEST_TEMPLATE) | [Deutsch](de-PULL_REQUEST_TEMPLATE) | [Español](es-PULL_REQUEST_TEMPLATE) | [فارسی](fa-PULL_REQUEST_TEMPLATE) | [Français](fr-PULL_REQUEST_TEMPLATE) | [हिन्दी](hi-PULL_REQUEST_TEMPLATE) | [Bahasa Indonesia](in-PULL_REQUEST_TEMPLATE) | [Italiano](it-PULL_REQUEST_TEMPLATE) | [日本語](ja-PULL_REQUEST_TEMPLATE) | [한국어](ko-PULL_REQUEST_TEMPLATE) | [Nederlands](nl-PULL_REQUEST_TEMPLATE) | [Polski](pl-PULL_REQUEST_TEMPLATE) | Português | [Русский](ru-PULL_REQUEST_TEMPLATE) | [Svenska](sv-PULL_REQUEST_TEMPLATE) | [ไทย](th-PULL_REQUEST_TEMPLATE) | [Türkçe](tr-PULL_REQUEST_TEMPLATE) | [Tiếng Việt](vi-PULL_REQUEST_TEMPLATE) | [中文](zh-PULL_REQUEST_TEMPLATE)
+
+---
+
+## O quê
+
+Descreva o que este PR muda e por quê.
+
+## Checklist
+
+- [ ] O cabeçalho banner do projeto está presente em todo arquivo-fonte novo/alterado.
+- [ ] Código e comentários estão em inglês; sem em/en-dashes.
+- [ ] Se um label de UI mudou, todos os `lang/<code>.json` e `README.<code>.md` foram atualizados.
+- [ ] Nenhum recurso real (preservação de SELinux/uid-gid/modes, etc.) foi enfraquecido.
+- [ ] Commits estão assinados (`git commit -s`).
+- [ ] Testado em um dispositivo/emulador rooteado (anote qual).
+
+## Notas
+
+Qualquer coisa que os revisores devam saber.

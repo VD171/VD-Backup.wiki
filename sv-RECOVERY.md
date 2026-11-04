@@ -1,0 +1,70 @@
+**Languages:** [English](RECOVERY) | [العربية](ar-RECOVERY) | [Čeština](cs-RECOVERY) | [Deutsch](de-RECOVERY) | [Español](es-RECOVERY) | [فارسی](fa-RECOVERY) | [Français](fr-RECOVERY) | [हिन्दी](hi-RECOVERY) | [Bahasa Indonesia](in-RECOVERY) | [Italiano](it-RECOVERY) | [日本語](ja-RECOVERY) | [한국어](ko-RECOVERY) | [Nederlands](nl-RECOVERY) | [Polski](pl-RECOVERY) | [Português](pt-RECOVERY) | [Русский](ru-RECOVERY) | Svenska | [ไทย](th-RECOVERY) | [Türkçe](tr-RECOVERY) | [Tiếng Việt](vi-RECOVERY) | [中文](zh-RECOVERY)
+
+---
+
+# VDBackup - återskapa en säkerhetskopia på en PC (Windows / macOS / Linux)
+
+Dina VDBackup-säkerhetskopior använder **standardformat**, så du kan öppna dem var som helst,
+utan den här modulen. En säkerhetskopiemapp innehåller en `manifest.json`, APK:erna
+(`*.apk.zst`) och data-arkiven (`<item>.tar.zst`, `.tar.gz` eller `.tar.lz4`),
+valfritt krypterade med ett avslutande `.age`.
+
+## Verktyg du kan behöva
+
+- **zstd**: https://github.com/facebook/zstd/releases  (macOS: `brew install zstd`; Linux: `apt install zstd`)
+- **age** (endast för `.age`-filer): https://github.com/FiloSottile/age/releases
+- `tar` är inbyggt i macOS, Linux och moderna Windows 10/11.
+- `gzip` är inbyggt överallt; för `.tar.gz` behöver du inget extra.
+
+## 1. Dekryptera (endast om filen slutar med `.age`)
+
+Nyckelfil (rekommenderas):
+
+```
+age -d -i age.key -o data.tar.zst  data.tar.zst.age
+```
+
+Lösenfras:
+
+```
+age -d -o data.tar.zst  data.tar.zst.age      # age will prompt for the passphrase
+```
+
+Gör samma sak för varje `*.age`-fil (APK:er och data-arkiv).
+
+## 2. Dekomprimera + extrahera
+
+`.tar.zst`:
+
+```
+zstd -d data.tar.zst            # -> data.tar
+tar  -xf data.tar               # extracts the files
+```
+
+`.tar.gz`:
+
+```
+tar -xzf data.tar.gz
+```
+
+`.tar.lz4` (zstd läser lz4):
+
+```
+zstd -d --format=lz4 data.tar.lz4 -o data.tar
+tar  -xf data.tar
+```
+
+APK:er är bara zstd-komprimerade APK- (ZIP-) filer:
+
+```
+zstd -d base.apk.zst            # -> base.apk  (a normal installable APK)
+```
+
+## Noteringar
+
+- Extraherade filer behåller sina relativa sökvägar; SELinux-kontexten, uid/gid och modes
+  finns inuti tar-filen (och återtillämpas ordentligt endast när du återställer på Android).
+- `manifest.json` beskriver exakt vad varje fil är, app-versionen och den
+  ursprungliga ägaren/kontexten. Det är sanningskällan.
+- Inget här är bundet till en specifik enhet: samma lösenfras/nyckelfil fungerar på vilken
+  maskin som helst.

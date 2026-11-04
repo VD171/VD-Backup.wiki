@@ -1,0 +1,20 @@
+**Languages:** [English](PULL_REQUEST_TEMPLATE) | [العربية](ar-PULL_REQUEST_TEMPLATE) | [Čeština](cs-PULL_REQUEST_TEMPLATE) | [Deutsch](de-PULL_REQUEST_TEMPLATE) | [Español](es-PULL_REQUEST_TEMPLATE) | [فارسی](fa-PULL_REQUEST_TEMPLATE) | [Français](fr-PULL_REQUEST_TEMPLATE) | [हिन्दी](hi-PULL_REQUEST_TEMPLATE) | [Bahasa Indonesia](in-PULL_REQUEST_TEMPLATE) | [Italiano](it-PULL_REQUEST_TEMPLATE) | [日本語](ja-PULL_REQUEST_TEMPLATE) | [한국어](ko-PULL_REQUEST_TEMPLATE) | [Nederlands](nl-PULL_REQUEST_TEMPLATE) | [Polski](pl-PULL_REQUEST_TEMPLATE) | [Português](pt-PULL_REQUEST_TEMPLATE) | [Русский](ru-PULL_REQUEST_TEMPLATE) | [Svenska](sv-PULL_REQUEST_TEMPLATE) | [ไทย](th-PULL_REQUEST_TEMPLATE) | [Türkçe](tr-PULL_REQUEST_TEMPLATE) | [Tiếng Việt](vi-PULL_REQUEST_TEMPLATE) | 中文
+
+---
+
+## 内容
+
+描述此 PR 更改了什么以及为什么。
+
+## 检查清单
+
+- [ ] 每个新增/更改的源文件上都有项目横幅头。
+- [ ] 代码和注释用英文；不使用长/短破折号。
+- [ ] 如果某个 UI 标签改变了，所有 `lang/<code>.json` 和 `README.<code>.md` 都已更新。
+- [ ] 没有削弱任何真正的功能（SELinux/uid-gid/modes 保留等）。
+- [ ] 提交已签署（`git commit -s`）。
+- [ ] 已在已 root 的设备/模拟器上测试（注明是哪个）。
+
+## 备注
+
+审查者应该了解的任何事项。

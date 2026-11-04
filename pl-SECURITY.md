@@ -1,0 +1,33 @@
+**Languages:** [English](SECURITY) | [العربية](ar-SECURITY) | [Čeština](cs-SECURITY) | [Deutsch](de-SECURITY) | [Español](es-SECURITY) | [فارسی](fa-SECURITY) | [Français](fr-SECURITY) | [हिन्दी](hi-SECURITY) | [Bahasa Indonesia](in-SECURITY) | [Italiano](it-SECURITY) | [日本語](ja-SECURITY) | [한국어](ko-SECURITY) | [Nederlands](nl-SECURITY) | Polski | [Português](pt-SECURITY) | [Русский](ru-SECURITY) | [Svenska](sv-SECURITY) | [ไทย](th-SECURITY) | [Türkçe](tr-SECURITY) | [Tiếng Việt](vi-SECURITY) | [中文](zh-SECURITY)
+
+---
+
+# Polityka bezpieczeństwa
+
+VDBackup działa jako root i obsługuje Twoje dane oraz (opcjonalnie) Twoje poświadczenia i
+hasła szyfrujące. Traktujemy bezpieczeństwo poważnie.
+
+## Zgłaszanie luki
+
+- **Site:** https://vd171.ru
+- **Site:** https://vd.priv8.ru
+- **Issues:** https://github.com/VD171/VD-Backup/issues (tylko zgłoszenia niezwiązane z bezpieczeństwem)
+- **GitHub:** [@VD171](https://github.com/VD171)
+- **XDA-Developers:** [@VD171](https://xdaforums.com/m/vd171.4699873/)
+- **XDA thread:** https://xdaforums.com/t/VD-Backup.4807267/
+- **Telegram:** [@VD_Priv8](https://t.me/VD_Priv8)
+- **Telegram:** [@Priv8_VD](https://t.me/Priv8_VD)
+- **Discord:** [@VD.Priv8](https://discord.com/users/1296831918989639721)
+- **E-mail:** vd.priv8@pm.me
+
+Dołącz jasny opis oraz, jeśli to możliwe, kroki do odtworzenia. Odpowiemy tak
+szybko, jak zdołamy, i wymienimy Cię w podziękowaniach, jeśli sobie tego życzysz.
+
+## Uwagi o zakresie
+
+- Poświadczenia i hasła są przechowywane w postaci zaszyfrowanej w spoczynku i nigdy nie są zapisywane
+  jawnym tekstem. Kopie zapasowe nigdy nie są powiązane z kluczami sprzętowymi urządzenia (więc pozostają
+  przenośne), co oznacza również, że to hasło chroni zaszyfrowaną kopię zapasową -
+  wybierz silne.
+- Opcjonalna aplikacja towarzysząca Google Drive powinna być zawsze ukryta za pomocą HMA-OSS, aby nie
+  ujawniała roota ani odblokowanego bootloadera.

@@ -1,0 +1,21 @@
+**Languages:** [English](feature_request) | [العربية](ar-feature_request) | [Čeština](cs-feature_request) | [Deutsch](de-feature_request) | [Español](es-feature_request) | [فارسی](fa-feature_request) | [Français](fr-feature_request) | [हिन्दी](hi-feature_request) | [Bahasa Indonesia](in-feature_request) | [Italiano](it-feature_request) | [日本語](ja-feature_request) | [한국어](ko-feature_request) | Nederlands | [Polski](pl-feature_request) | [Português](pt-feature_request) | [Русский](ru-feature_request) | [Svenska](sv-feature_request) | [ไทย](th-feature_request) | [Türkçe](tr-feature_request) | [Tiếng Việt](vi-feature_request) | [中文](zh-feature_request)
+
+---
+
+---
+name: Functieverzoek
+about: Stel een idee voor VDBackup voor
+labels: enhancement
+---
+
+**Het probleem**
+Wat probeer je te doen dat VDBackup nog niet doet?
+
+**Voorgestelde oplossing**
+Wat zou je willen dat er gebeurt?
+
+**Alternatieven**
+Alles wat je hebt overwogen.
+
+**Extra context**
+Bestemmingen, backup-modi, apps of ROM's waar dit betrekking op heeft.
