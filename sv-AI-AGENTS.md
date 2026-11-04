@@ -143,9 +143,9 @@ Lokala destinationer är aldrig begränsade.
 - Behandla JSON-utdata som sanningskällan; kontrollera `ok`/`code`, polla `progress`,
   och lyft fram `ERR_*`-koder i stället för att gissa.
 
-Se [ARCHITECTURE.md](../ARCHITECTURE.md) och
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) för interna detaljer.
+Se [ARCHITECTURE.md](sv-ARCHITECTURE) och
+[FILE-STRUCTURE.md](sv-FILE-STRUCTURE) för interna detaljer.
 
 ---
 
-*Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna - se [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna - se [CONTRIBUTING.md](sv-CONTRIBUTING).*

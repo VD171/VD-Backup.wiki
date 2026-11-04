@@ -76,5 +76,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## 신고
 
 제공된 파일이 기록된 출처와 일치하지 않으면 보안 문제로 간주하고 신고하십시오
-([SECURITY.md](SECURITY.md) 참조). 이것이 바로 이 매니페스트가 드러내기 위해 존재하는 종류의
+([SECURITY.md](ko-SECURITY) 참조). 이것이 바로 이 매니페스트가 드러내기 위해 존재하는 종류의
 불일치입니다.

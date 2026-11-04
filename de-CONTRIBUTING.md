@@ -11,7 +11,7 @@ wo die Dinge liegen und die wenigen Konventionen, die wir befolgen.
 
 VDBackup ist ein **KernelSU/APatch/Magisk-WebUI-Modul**: Shell-Skripte + eine vanilla-JS-WebUI +
 statische Binärdateien pro ABI. Für die Kernfunktionen ist keine App erforderlich. Siehe
-[ARCHITECTURE.md](ARCHITECTURE.md) und [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](de-ARCHITECTURE) und [docs/FILE-STRUCTURE.md](de-FILE-STRUCTURE).
 
 Es ist der offene, root-native **Nachfolger von Swift Backup, Neo-Backup und
 Android-DataBackup** - die Vereinigung ihrer Funktionen unter AGPLv3, mit Import vorhandener
@@ -23,10 +23,10 @@ KI-Assistenten und -Agenten sind hier erstklassige Mitwirkende, kein nachträgli
 
 - Das Projekt ist maschinenlesbar aufgebaut: jedes `helper.sh`-Verb gibt ein einzelnes
   JSON-Objekt aus, die Engine ist reine POSIX-Shell, und das Dateilayout ist in
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md) dokumentiert.
+  [docs/FILE-STRUCTURE.md](de-FILE-STRUCTURE) dokumentiert.
 - Ein Agent kann **jeden** Inhalt und jede Aktion des Moduls headless über diese JSON-API
   verwalten - die vollständige Steuerungsfläche, Verben und Sicherheitsleitplanken stehen in
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](de-AI-AGENTS).
 - KI-unterstützte Patches werden zu denselben Bedingungen geprüft und akzeptiert wie alle anderen -
   nach Korrektheit, Klarheit und den Konventionen unten, nicht danach, wer (oder was) sie geschrieben hat.
 - Wenn du VDBackup von einem Agenten aus steuerst, nutze die JSON-Ausgabe von `helper.sh` als
@@ -69,7 +69,7 @@ KI-Assistenten und -Agenten sind hier erstklassige Mitwirkende, kein nachträgli
 
 - Halte PRs fokussiert. Beschreibe was und warum.
 - Zeichne deine Commits ab (DCO): `git commit -s` (fügt `Signed-off-by:` hinzu).
-- Die CI muss grün bleiben. Sei freundlich in Reviews - siehe [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- Die CI muss grün bleiben. Sei freundlich in Reviews - siehe [CODE_OF_CONDUCT.md](de-CODE_OF_CONDUCT).
 
 ## Gute erste Issues
 

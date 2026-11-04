@@ -11,7 +11,7 @@
 
 VDBackup एक **KernelSU/APatch/Magisk WebUI मॉड्यूल** है: shell scripts + एक vanilla-JS
 WebUI + per-ABI static binaries। Core features के लिए किसी app की जरूरत नहीं है। देखें
-[ARCHITECTURE.md](ARCHITECTURE.md) और [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md)।
+[ARCHITECTURE.md](hi-ARCHITECTURE) और [docs/FILE-STRUCTURE.md](hi-FILE-STRUCTURE)।
 
 यह **Swift Backup, Neo-Backup और Android-DataBackup** का खुला, root-native **उत्तराधिकारी**
 है - AGPLv3 के तहत उनकी features का संघ, मौजूदा Neo-Backup और Android-DataBackup backups
@@ -23,10 +23,10 @@ AI assistants और agents यहाँ first-class योगदानकर्
 
 - प्रोजेक्ट को machine-readable बनाया गया है: हर `helper.sh` verb एक single
   JSON object प्रिंट करता है, engine साधारण POSIX shell है, और file layout
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md) में documented है।
+  [docs/FILE-STRUCTURE.md](hi-FILE-STRUCTURE) में documented है।
 - एक agent उस JSON API के माध्यम से मॉड्यूल के **हर** content और action को headlessly
   administer कर सकता है - पूरा control surface, verbs और safety rails
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md) में हैं।
+  [docs/AI-AGENTS.md](hi-AI-AGENTS) में हैं।
 - AI-assisted patches की समीक्षा और स्वीकृति किसी भी अन्य की तरह उन्हीं शर्तों पर की जाती
   है - correctness, clarity और नीचे दी गई conventions से, न कि किसने (या किसने) इसे लिखा।
 - अगर आप VDBackup को एक agent से चलाते हैं, तो contract के रूप में `helper.sh` के JSON
@@ -69,7 +69,7 @@ AI assistants और agents यहाँ first-class योगदानकर्
 
 - PRs को focused रखें। क्या और क्यों का वर्णन करें।
 - अपने commits को sign off करें (DCO): `git commit -s` (`Signed-off-by:` जोड़ता है)।
-- CI green रहना चाहिए। reviews में दयालु रहें - देखें [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)।
+- CI green रहना चाहिए। reviews में दयालु रहें - देखें [CODE_OF_CONDUCT.md](hi-CODE_OF_CONDUCT)।
 
 ## अच्छे पहले issues
 

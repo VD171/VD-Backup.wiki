@@ -143,9 +143,9 @@ Tujuan lokal tidak pernah dibatasi.
 - Perlakukan output JSON sebagai sumber kebenaran; periksa `ok`/`code`, poll `progress`,
   dan tampilkan kode `ERR_*` alih-alih menebak.
 
-Lihat [ARCHITECTURE.md](../ARCHITECTURE.md) dan
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) untuk internalnya.
+Lihat [ARCHITECTURE.md](in-ARCHITECTURE) dan
+[FILE-STRUCTURE.md](in-FILE-STRUCTURE) untuk internalnya.
 
 ---
 
-*Dokumentasi ini dihasilkan dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan - lihat [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Dokumentasi ini dihasilkan dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan - lihat [CONTRIBUTING.md](in-CONTRIBUTING).*

@@ -12,7 +12,7 @@
 - नए लोगों की मदद करें; हर कोई कभी न कभी नया था।
 
 अस्वीकार्य व्यवहार की रिपोर्ट निजी तौर पर maintainer को की जा सकती है (संपर्क के लिए देखें
-[SECURITY.md](SECURITY.md))। Maintainers उन comments, commits,
+[SECURITY.md](hi-SECURITY))। Maintainers उन comments, commits,
 issues और contributions को हटा सकते हैं जो इस संहिता का उल्लंघन करते हैं, और बार-बार
 उल्लंघन करने वालों पर प्रतिबंध लगा सकते हैं।
 

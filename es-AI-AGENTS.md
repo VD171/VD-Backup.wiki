@@ -143,9 +143,9 @@ Los destinos locales nunca se gatean.
 - Trata la salida JSON como la fuente de la verdad; revisa `ok`/`code`, haz poll de `progress`,
   y expón los códigos `ERR_*` en vez de adivinar.
 
-Ve [ARCHITECTURE.md](../ARCHITECTURE.md) y
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) para los detalles internos.
+Ve [ARCHITECTURE.md](es-ARCHITECTURE) y
+[FILE-STRUCTURE.md](es-FILE-STRUCTURE) para los detalles internos.
 
 ---
 
-*Esta documentación fue generada con Claude (Anthropic) y es mantenida por VD171. Correcciones y mejoras son bienvenidas - ve [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Esta documentación fue generada con Claude (Anthropic) y es mantenida por VD171. Correcciones y mejoras son bienvenidas - ve [CONTRIBUTING.md](es-CONTRIBUTING).*

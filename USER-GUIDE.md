@@ -428,7 +428,7 @@ To open one on a PC, in short:
 
 Every encrypted backup ships with a **RECOVERY** note containing the exact
 copy-paste commands for Windows, macOS and Linux. See
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) for the full, step-by-step kit.
+[`../module/etc/RECOVERY.md`](RECOVERY) for the full, step-by-step kit.
 
 Note that SELinux contexts, uid/gid and modes are stored inside the tar and are only
 reapplied properly when you restore on Android - on a PC you still get all your files,
@@ -443,7 +443,7 @@ object, long operations run detached and you poll their progress, and the same s
 rails apply - SSAID stays opt-in, mutating actions stay confirmed and audited).
 
 If you want an assistant to run your backups and restores for you, point it at
-[`AI-AGENTS.md`](AI-AGENTS.md), which documents the full control surface: the command
+[`AI-AGENTS.md`](AI-AGENTS), which documents the full control surface: the command
 contract, every verb with its arguments and return value, and the safety rules an
 agent must respect.
 
@@ -491,4 +491,4 @@ formats, openable on a PC) even without the module.
 
 ---
 
-*This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome - see [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome - see [CONTRIBUTING.md](CONTRIBUTING).*

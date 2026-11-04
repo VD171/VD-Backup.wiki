@@ -11,7 +11,7 @@
 
 VDBackup เป็น **โมดูล WebUI ของ KernelSU/APatch/Magisk**: shell script + WebUI แบบ vanilla-JS
 + binary แบบ static ต่อ ABI ไม่ต้องใช้แอปสำหรับฟีเจอร์หลัก ดู
-[ARCHITECTURE.md](ARCHITECTURE.md) และ [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md)
+[ARCHITECTURE.md](th-ARCHITECTURE) และ [docs/FILE-STRUCTURE.md](th-FILE-STRUCTURE)
 
 เป็น **ผู้สืบทอดแบบเปิดและ root-native ของ Swift Backup, Neo-Backup และ
 Android-DataBackup** - การรวมฟีเจอร์ของทั้งหมดไว้ภายใต้ AGPLv3 พร้อมการนำเข้า
@@ -23,10 +23,10 @@ backup เดิมของ Neo-Backup และ Android-DataBackup เพื�
 
 - โครงการนี้สร้างมาให้เครื่องอ่านได้: ทุก verb ของ `helper.sh` พิมพ์ออกเป็น
   JSON object เดียว เอนจินเป็น POSIX shell ล้วน และโครงสร้างไฟล์มีบันทึกไว้ใน
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md)
+  [docs/FILE-STRUCTURE.md](th-FILE-STRUCTURE)
 - agent สามารถบริหารจัดการ **ทุก** เนื้อหาและการกระทำของโมดูลแบบ headless ผ่าน
   JSON API นั้น - พื้นผิวการควบคุมทั้งหมด, verb และราวกันภัยอยู่ใน
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md)
+  [docs/AI-AGENTS.md](th-AI-AGENTS)
 - แพตช์ที่ช่วยเขียนโดย AI จะได้รับการตรวจและยอมรับด้วยเกณฑ์เดียวกับอื่น ๆ - โดยดูที่
   ความถูกต้อง ความชัดเจน และข้อตกลงด้านล่าง ไม่ใช่ว่าใคร (หรืออะไร) เป็นคนเขียน
 - หากคุณขับเคลื่อน VDBackup จาก agent ให้ใช้ output แบบ JSON ของ `helper.sh` เป็น
@@ -69,7 +69,7 @@ backup เดิมของ Neo-Backup และ Android-DataBackup เพื�
 
 - ทำ PR ให้โฟกัส อธิบายว่าทำอะไรและทำไม
 - Sign off commit ของคุณ (DCO): `git commit -s` (เพิ่ม `Signed-off-by:`)
-- CI ต้องผ่าน (เขียว) เสมอ ใจดีในการรีวิว - ดู [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- CI ต้องผ่าน (เขียว) เสมอ ใจดีในการรีวิว - ดู [CODE_OF_CONDUCT.md](th-CODE_OF_CONDUCT)
 
 ## issue แรกที่ดีสำหรับมือใหม่
 

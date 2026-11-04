@@ -444,7 +444,7 @@ Birini bir PC'de açmak için, kısaca:
 
 Her şifrelenmiş yedek, Windows, macOS ve Linux için tam kopyala-yapıştır komutlarını
 içeren bir **RECOVERY** notuyla gelir. Tam, adım adım kit için
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) dosyasına bakın.
+[`../module/etc/RECOVERY.md`](tr-RECOVERY) dosyasına bakın.
 
 SELinux bağlamları, uid/gid ve modların tar içinde saklandığını ve yalnızca Android'de
 geri yüklediğinizde düzgün bir şekilde yeniden uygulandığını unutmayın - bir PC'de yine
@@ -460,7 +460,7 @@ güvenlik korkulukları uygulanır - SSAID katılımlı kalır, değiştiren eyl
 denetlenmiş kalır).
 
 Bir asistanın yedeklerinizi ve geri yüklemelerinizi sizin için çalıştırmasını
-istiyorsanız, onu tam kontrol yüzeyini belgeleyen [`AI-AGENTS.md`](AI-AGENTS.md)'ye
+istiyorsanız, onu tam kontrol yüzeyini belgeleyen [`AI-AGENTS.md`](tr-AI-AGENTS)'ye
 yönlendirin: komut sözleşmesi, argümanları ve dönüş değeri olan her fiil ve bir ajanın
 uyması gereken güvenlik kuralları.
 
@@ -507,4 +507,4 @@ formatlar olduklarından, bir PC'de açılabilir) kalırlar.
 
 ---
 
-*Bu belge Claude (Anthropic) ile oluşturuldu ve VD171 tarafından sürdürülüyor. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır - bkz. [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Bu belge Claude (Anthropic) ile oluşturuldu ve VD171 tarafından sürdürülüyor. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır - bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).*

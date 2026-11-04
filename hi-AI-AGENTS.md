@@ -143,9 +143,9 @@ config फ़ील्ड `network_policy` नियंत्रित करत
 - JSON आउटपुट को सत्य के स्रोत के रूप में लें; `ok`/`code` जाँचें, `progress` poll करें,
   और अनुमान लगाने के बजाय `ERR_*` कोड सामने लाएँ।
 
-आंतरिक विवरण के लिए [ARCHITECTURE.md](../ARCHITECTURE.md) और
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) देखें।
+आंतरिक विवरण के लिए [ARCHITECTURE.md](hi-ARCHITECTURE) और
+[FILE-STRUCTURE.md](hi-FILE-STRUCTURE) देखें।
 
 ---
 
-*यह दस्तावेज़ीकरण Claude (Anthropic) के साथ तैयार किया गया था और इसे VD171 द्वारा अनुरक्षित किया जाता है। सुधार और बेहतरी का स्वागत है - [CONTRIBUTING.md](../CONTRIBUTING.md) देखें।*
+*यह दस्तावेज़ीकरण Claude (Anthropic) के साथ तैयार किया गया था और इसे VD171 द्वारा अनुरक्षित किया जाता है। सुधार और बेहतरी का स्वागत है - [CONTRIBUTING.md](hi-CONTRIBUTING) देखें।*

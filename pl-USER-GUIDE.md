@@ -431,7 +431,7 @@ Jak otworzyć jedną na PC, w skrócie:
 
 Każda zaszyfrowana kopia jest dostarczana z notatką **RECOVERY** zawierającą dokładne
 polecenia copy-paste dla Windows, macOS i Linux. Zobacz
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) dla pełnego zestawu krok po kroku.
+[`../module/etc/RECOVERY.md`](pl-RECOVERY) dla pełnego zestawu krok po kroku.
 
 Zauważ, że konteksty SELinux, uid/gid i tryby są przechowywane wewnątrz tar i są
 poprawnie ponownie zastosowane tylko wtedy, gdy przywracasz na Androidzie - na PC nadal dostajesz wszystkie swoje pliki,
@@ -446,7 +446,7 @@ JSON, długie operacje działają odłączone i odpytujesz ich postęp, i obowi�
 bezpieczeństwa - SSAID pozostaje opt-in, akcje modyfikujące pozostają potwierdzone i audytowane).
 
 Jeśli chcesz, by asystent uruchamiał twoje kopie i przywracania za ciebie, wskaż mu
-[`AI-AGENTS.md`](AI-AGENTS.md), który dokumentuje pełną powierzchnię sterowania: kontrakt
+[`AI-AGENTS.md`](pl-AI-AGENTS), który dokumentuje pełną powierzchnię sterowania: kontrakt
 poleceń, każdy czasownik z jego argumentami i wartością zwracaną, oraz reguły bezpieczeństwa, których
 agent musi przestrzegać.
 
@@ -493,4 +493,4 @@ formatami, otwieralne na PC) nawet bez modułu.
 
 ---
 
-*Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane - zobacz [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane - zobacz [CONTRIBUTING.md](pl-CONTRIBUTING).*

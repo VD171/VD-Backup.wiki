@@ -76,5 +76,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## 報告
 
 同梱されたファイルが記録された入手元と一致しない場合は、セキュリティ問題として扱い、
-報告してください ([SECURITY.md](SECURITY.md) を参照)。これはまさに、このマニフェストが
+報告してください ([SECURITY.md](ja-SECURITY) を参照)。これはまさに、このマニフェストが
 可視化するために存在する種類の不一致です。

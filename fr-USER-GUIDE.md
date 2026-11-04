@@ -415,7 +415,7 @@ Pour en ouvrir une sur un PC, en bref :
 
 Chaque sauvegarde chiffrée est livrée avec une note **RECOVERY** contenant les commandes exactes
 à copier-coller pour Windows, macOS et Linux. Voir
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) pour le kit complet, étape par étape.
+[`../module/etc/RECOVERY.md`](fr-RECOVERY) pour le kit complet, étape par étape.
 
 Notez que les contextes SELinux, uid/gid et modes sont stockés à l'intérieur du tar et ne sont
 réappliqués correctement que lorsque vous restaurez sur Android - sur un PC vous obtenez tout de même tous vos fichiers,
@@ -430,7 +430,7 @@ les opérations longues s'exécutent détachées et vous interrogez leur progres
 s'appliquent - le SSAID reste opt-in, les actions mutantes restent confirmées et auditées).
 
 Si vous voulez qu'un assistant exécute vos sauvegardes et restaurations pour vous, pointez-le vers
-[`AI-AGENTS.md`](AI-AGENTS.md), qui documente toute la surface de contrôle : le contrat de
+[`AI-AGENTS.md`](fr-AI-AGENTS), qui documente toute la surface de contrôle : le contrat de
 commande, chaque verbe avec ses arguments et sa valeur de retour, et les règles de sûreté qu'un
 agent doit respecter.
 
@@ -478,4 +478,4 @@ standard, ouvrables sur un PC) même sans le module.
 
 ---
 
-*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues - voir [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues - voir [CONTRIBUTING.md](fr-CONTRIBUTING).*

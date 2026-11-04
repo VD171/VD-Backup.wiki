@@ -141,9 +141,9 @@ Mirror 복원)은 먼저 활성 전송 수단을 확인하고, 일치하지 않�
 - JSON 출력을 진실의 원천으로 다루세요. `ok`/`code`를 확인하고, `progress`를 폴링하며,
   추측하는 대신 `ERR_*` 코드를 드러내세요.
 
-내부 구조는 [ARCHITECTURE.md](../ARCHITECTURE.md)와
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md)를 참고하세요.
+내부 구조는 [ARCHITECTURE.md](ko-ARCHITECTURE)와
+[FILE-STRUCTURE.md](ko-FILE-STRUCTURE)를 참고하세요.
 
 ---
 
-*이 문서는 Claude (Anthropic)로 생성되었으며 VD171이 관리합니다. 수정과 개선을 환영합니다 - [CONTRIBUTING.md](../CONTRIBUTING.md)를 참고하세요.*
+*이 문서는 Claude (Anthropic)로 생성되었으며 VD171이 관리합니다. 수정과 개선을 환영합니다 - [CONTRIBUTING.md](ko-CONTRIBUTING)를 참고하세요.*

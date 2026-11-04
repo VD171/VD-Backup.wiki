@@ -143,9 +143,9 @@ Le destinazioni locali non sono mai soggette a questo controllo.
 - Tratta l'output JSON come la fonte di verità ; controlla `ok`/`code`, interroga `progress`,
   e fai emergere i codici `ERR_*` invece di tirare a indovinare.
 
-Vedi [ARCHITECTURE.md](../ARCHITECTURE.md) e
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) per i dettagli interni.
+Vedi [ARCHITECTURE.md](it-ARCHITECTURE) e
+[FILE-STRUCTURE.md](it-FILE-STRUCTURE) per i dettagli interni.
 
 ---
 
-*Questa documentazione è stata generata con Claude (Anthropic) ed è mantenuta da VD171. Correzioni e miglioramenti sono benvenuti - vedi [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Questa documentazione è stata generata con Claude (Anthropic) ed è mantenuta da VD171. Correzioni e miglioramenti sono benvenuti - vedi [CONTRIBUTING.md](it-CONTRIBUTING).*

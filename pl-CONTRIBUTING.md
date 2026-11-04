@@ -11,7 +11,7 @@ gdzie znajdują się poszczególne rzeczy oraz jakich kilku konwencji się trzym
 
 VDBackup to **moduł WebUI dla KernelSU/APatch/Magisk**: skrypty powłoki + WebUI w czystym JS
 + statyczne pliki binarne per ABI. Funkcje podstawowe nie wymagają żadnej aplikacji. Zobacz
-[ARCHITECTURE.md](ARCHITECTURE.md) i [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](pl-ARCHITECTURE) i [docs/FILE-STRUCTURE.md](pl-FILE-STRUCTURE).
 
 To otwarty, natywnie rootowy **następca Swift Backup, Neo-Backup i
 Android-DataBackup** - unia ich funkcji na licencji AGPLv3, z importem istniejących
@@ -23,10 +23,10 @@ Asystenci i agenci AI są tu pełnoprawnymi współtwórcami, a nie dodatkiem na
 
 - Projekt jest zbudowany tak, by był czytelny dla maszyn: każdy czasownik `helper.sh` wypisuje pojedynczy
   obiekt JSON, silnik to zwykła powłoka POSIX, a układ plików jest udokumentowany w
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](pl-FILE-STRUCTURE).
 - Agent może administrować **każdą** treścią i akcją modułu bezgłowo poprzez
   to API JSON - pełna powierzchnia kontroli, czasowniki i zabezpieczenia są w
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](pl-AI-AGENTS).
 - Łatki tworzone z pomocą AI są recenzowane i akceptowane na tych samych zasadach co każde inne - według
   poprawności, przejrzystości i konwencji poniżej, a nie według tego, kto (lub co) je napisał.
 - Jeśli sterujesz VDBackup z poziomu agenta, używaj wyjścia JSON z `helper.sh` jako
@@ -69,7 +69,7 @@ Asystenci i agenci AI są tu pełnoprawnymi współtwórcami, a nie dodatkiem na
 
 - Trzymaj PR-y skupione. Opisz co i dlaczego.
 - Podpisz swoje commity (DCO): `git commit -s` (dodaje `Signed-off-by:`).
-- CI musi pozostać zielone. Bądź życzliwy w recenzjach - zobacz [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- CI musi pozostać zielone. Bądź życzliwy w recenzjach - zobacz [CODE_OF_CONDUCT.md](pl-CODE_OF_CONDUCT).
 
 ## Dobre pierwsze zadania
 

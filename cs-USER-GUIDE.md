@@ -414,7 +414,7 @@ Jak otevřít jednu na PC, ve zkratce:
 
 Každá šifrovaná záloha se dodává s poznámkou **RECOVERY** obsahující přesné
 copy-paste příkazy pro Windows, macOS a Linux. Viz
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) pro úplnou sadu krok za krokem.
+[`../module/etc/RECOVERY.md`](cs-RECOVERY) pro úplnou sadu krok za krokem.
 
 Všimněte si, že SELinux kontexty, uid/gid a režimy jsou uloženy uvnitř taru a jsou
 správně znovu aplikovány, pouze když obnovujete na Androidu - na PC stále dostanete všechny své soubory,
@@ -429,7 +429,7 @@ objekt, dlouhé operace běží oddělené a vy se dotazujete na jejich průběh
 zábrany - SSAID zůstává opt-in, mutující akce zůstávají potvrzené a auditované).
 
 Pokud chcete, aby asistent spouštěl vaše zálohy a obnovy za vás, nasměrujte jej na
-[`AI-AGENTS.md`](AI-AGENTS.md), který dokumentuje úplnou řídicí plochu: command
+[`AI-AGENTS.md`](cs-AI-AGENTS), který dokumentuje úplnou řídicí plochu: command
 kontrakt, každý verb s jeho argumenty a návratovou hodnotou, a bezpečnostní pravidla, která
 agent musí respektovat.
 
@@ -476,4 +476,4 @@ formáty, otevíratelné na PC) i bez modulu.
 
 ---
 
-*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je spravována VD171. Opravy a vylepšení jsou vítány - viz [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je spravována VD171. Opravy a vylepšení jsou vítány - viz [CONTRIBUTING.md](cs-CONTRIBUTING).*

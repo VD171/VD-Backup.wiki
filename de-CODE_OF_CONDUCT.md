@@ -12,7 +12,7 @@ halte Diskussionen technisch und konstruktiv.
 - Hilf Neulingen; jeder war einmal neu.
 
 Inakzeptables Verhalten kann privat an den Maintainer gemeldet werden (siehe
-[SECURITY.md](SECURITY.md) für Kontakt). Maintainer dürfen Kommentare, Commits,
+[SECURITY.md](de-SECURITY) für Kontakt). Maintainer dürfen Kommentare, Commits,
 Issues und Beiträge entfernen, die gegen diesen Kodex verstoßen, und dürfen Wiederholungstäter sperren.
 
 Dies ist eine verdichtete, projektgerechte Anpassung des Geists des Contributor

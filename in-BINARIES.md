@@ -78,5 +78,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Pelaporan
 
 Jika ada berkas yang dikirim tidak cocok dengan sumber tercatatnya, perlakukan sebagai
-masalah keamanan dan laporkan (lihat [SECURITY.md](SECURITY.md)). Ini persis jenis
+masalah keamanan dan laporkan (lihat [SECURITY.md](in-SECURITY)). Ini persis jenis
 ketidaksesuaian yang karenanya manifes ini ada untuk membuatnya terlihat.

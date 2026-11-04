@@ -12,7 +12,7 @@ gardez les discussions techniques et constructives.
 - Aidez les nouveaux venus ; tout le monde a été débutant un jour.
 
 Les comportements inacceptables peuvent être signalés en privé au mainteneur (voir
-[SECURITY.md](SECURITY.md) pour le contact). Les mainteneurs peuvent supprimer les commentaires, commits,
+[SECURITY.md](fr-SECURITY) pour le contact). Les mainteneurs peuvent supprimer les commentaires, commits,
 issues et contributions qui enfreignent ce code, et peuvent bannir les récidivistes.
 
 Ceci est une adaptation condensée et adaptée au projet de l'esprit du Contributor

@@ -77,5 +77,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Reportando
 
 Se algum arquivo distribuído não corresponder à sua origem registrada, trate isso como um problema de
-segurança e reporte (veja [SECURITY.md](SECURITY.md)). Este é exatamente o tipo de divergência que este
+segurança e reporte (veja [SECURITY.md](pt-SECURITY)). Este é exatamente o tipo de divergência que este
 manifesto existe para tornar visível.

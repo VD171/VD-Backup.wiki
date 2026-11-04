@@ -11,7 +11,7 @@
 
 VDBackup یک **ماژول WebUI برای KernelSU/APatch/Magisk** است: اسکریپت‌های شل + یک WebUI با
 vanilla-JS + باینری‌های استاتیک به ازای هر ABI. برای قابلیت‌های اصلی هیچ اپی لازم نیست. ببینید
-[ARCHITECTURE.md](ARCHITECTURE.md) و [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](fa-ARCHITECTURE) و [docs/FILE-STRUCTURE.md](fa-FILE-STRUCTURE).
 
 این **جانشین** باز و روت-بومی **Swift Backup، Neo-Backup و
 Android-DataBackup** است - اجتماع قابلیت‌های آن‌ها زیر AGPLv3، با قابلیت وارد‌کردن
@@ -23,10 +23,10 @@ Android-DataBackup** است - اجتماع قابلیت‌های آن‌ها ز�
 
 - این پروژه طوری ساخته شده که ماشین‌خوانا باشد: هر فعل `helper.sh` یک شیء
   JSON یکتا چاپ می‌کند، موتور شل POSIX ساده است، و چیدمان فایل‌ها در
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md) مستند شده است.
+  [docs/FILE-STRUCTURE.md](fa-FILE-STRUCTURE) مستند شده است.
 - یک عامل می‌تواند **هر** محتوا و کنش ماژول را به‌صورت headless از طریق
   آن API با JSON مدیریت کند - تمام سطح کنترل، فعل‌ها و حفاظ‌های ایمنی در
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md) هستند.
+  [docs/AI-AGENTS.md](fa-AI-AGENTS) هستند.
 - وصله‌های کمک‌گرفته از هوش مصنوعی با همان شرایطی که هر وصله دیگری بررسی و پذیرفته می‌شود - بر اساس
   درستی، شفافیت و قراردادهای زیر، نه بر اساس اینکه چه کسی (یا چه چیزی) آن را نوشته است.
 - اگر VDBackup را از یک عامل اجرا می‌کنید، خروجی JSON `helper.sh` را به عنوان
@@ -69,7 +69,7 @@ Android-DataBackup** است - اجتماع قابلیت‌های آن‌ها ز�
 
 - PR‌ها را متمرکز نگه دارید. چه و چرا را توصیف کنید.
 - کامیت‌هایتان را امضا کنید (DCO): `git commit -s` (افزودن `Signed-off-by:`).
-- CI باید سبز بماند. در بررسی‌ها مهربان باشید - ببینید [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- CI باید سبز بماند. در بررسی‌ها مهربان باشید - ببینید [CODE_OF_CONDUCT.md](fa-CODE_OF_CONDUCT).
 
 ## ایشوهای خوب برای شروع
 

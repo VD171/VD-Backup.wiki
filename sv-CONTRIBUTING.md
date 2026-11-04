@@ -11,7 +11,7 @@ var saker finns och de få konventioner vi följer.
 
 VDBackup är en **KernelSU/APatch/Magisk-WebUI-modul**: shell-skript + ett vanilla-JS-
 WebUI + statiska binärer per ABI. Ingen app krävs för kärnfunktionerna. Se
-[ARCHITECTURE.md](ARCHITECTURE.md) och [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](sv-ARCHITECTURE) och [docs/FILE-STRUCTURE.md](sv-FILE-STRUCTURE).
 
 Det är den öppna, root-native **efterföljaren till Swift Backup, Neo-Backup och
 Android-DataBackup** - unionen av deras funktioner under AGPLv3, med import av
@@ -23,10 +23,10 @@ AI-assistenter och agenter är förstklassiga bidragsgivare här, inte en eftert
 
 - Projektet är byggt för att vara maskinläsbart: varje `helper.sh`-verb skriver ut ett enda
   JSON-objekt, motorn är ren POSIX-shell, och fillayouten är dokumenterad i
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](sv-FILE-STRUCTURE).
 - En agent kan administrera **varje** innehåll och åtgärd i modulen headless genom
   det där JSON-API:et - hela kontrollytan, verben och säkerhetsspärrarna finns i
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](sv-AI-AGENTS).
 - AI-assisterade patchar granskas och accepteras på samma villkor som alla andra - efter
   korrekthet, tydlighet och konventionerna nedan, inte efter vem (eller vad) som skrev dem.
 - Om du styr VDBackup från en agent, använd JSON-utdatan från `helper.sh` som
@@ -69,7 +69,7 @@ AI-assistenter och agenter är förstklassiga bidragsgivare här, inte en eftert
 
 - Håll PR:er fokuserade. Beskriv vad och varför.
 - Signera av dina commits (DCO): `git commit -s` (lägger till `Signed-off-by:`).
-- CI måste förbli grön. Var vänlig i granskningar - se [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- CI måste förbli grön. Var vänlig i granskningar - se [CODE_OF_CONDUCT.md](sv-CODE_OF_CONDUCT).
 
 ## Bra första-ärenden
 

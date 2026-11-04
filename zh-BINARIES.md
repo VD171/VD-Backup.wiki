@@ -67,5 +67,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 
 ## 报告
 
-如果任何随附的文件与其记录的来源不匹配，请将其视为安全问题并报告（见 [SECURITY.md](SECURITY.md)）。
+如果任何随附的文件与其记录的来源不匹配，请将其视为安全问题并报告（见 [SECURITY.md](zh-SECURITY)）。
 这正是此清单存在的目的所要暴露的那类差异。

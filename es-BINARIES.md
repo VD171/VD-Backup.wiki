@@ -75,5 +75,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Informar
 
 Si algún archivo incluido no coincide con su fuente registrada, trátalo como un problema de
-seguridad e infórmalo (consulta [SECURITY.md](SECURITY.md)). Esta es exactamente la clase de
+seguridad e infórmalo (consulta [SECURITY.md](es-SECURITY)). Esta es exactamente la clase de
 discrepancia que este manifiesto existe para hacer visible.

@@ -11,7 +11,7 @@ où se trouvent les choses et les quelques conventions que nous suivons.
 
 VDBackup est un **module WebUI KernelSU/APatch/Magisk** : scripts shell + une
 WebUI en vanilla-JS + binaires statiques par ABI. Aucune application n'est requise pour les fonctionnalités principales. Voir
-[ARCHITECTURE.md](ARCHITECTURE.md) et [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](fr-ARCHITECTURE) et [docs/FILE-STRUCTURE.md](fr-FILE-STRUCTURE).
 
 C'est le **successeur** ouvert et root-natif de **Swift Backup, Neo-Backup et
 Android-DataBackup** - l'union de leurs fonctionnalités sous AGPLv3, avec l'import des
@@ -23,10 +23,10 @@ Les assistants et agents IA sont des contributeurs de premier plan ici, pas une 
 
 - Le projet est conçu pour être lisible par les machines : chaque verbe de `helper.sh` affiche un seul
   objet JSON, le moteur est du pur shell POSIX, et l'organisation des fichiers est documentée dans
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](fr-FILE-STRUCTURE).
 - Un agent peut administrer **chaque** contenu et action du module sans interface via
   cette API JSON - la surface de contrôle complète, les verbes et les garde-fous sont dans
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](fr-AI-AGENTS).
 - Les patches assistés par IA sont examinés et acceptés aux mêmes conditions que les autres - selon
   l'exactitude, la clarté et les conventions ci-dessous, et non selon qui (ou quoi) les a écrits.
 - Si vous pilotez VDBackup depuis un agent, utilisez la sortie JSON de `helper.sh` comme
@@ -69,7 +69,7 @@ Les assistants et agents IA sont des contributeurs de premier plan ici, pas une 
 
 - Gardez les PR ciblées. Décrivez quoi et pourquoi.
 - Signez vos commits (DCO) : `git commit -s` (ajoute `Signed-off-by:`).
-- La CI doit rester verte. Soyez bienveillant dans les revues - voir [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- La CI doit rester verte. Soyez bienveillant dans les revues - voir [CODE_OF_CONDUCT.md](fr-CODE_OF_CONDUCT).
 
 ## Bonnes premières issues
 

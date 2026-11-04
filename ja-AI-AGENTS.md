@@ -146,9 +146,9 @@ config フィールドの `network_policy` は、クラウド転送が使える�
 - JSON の出力を真実の源として扱ってください。`ok`/`code` を確認し、`progress` を poll し、
   推測するのではなく `ERR_*` コードを表に出してください。
 
-内部については [ARCHITECTURE.md](../ARCHITECTURE.md) と
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) を参照してください。
+内部については [ARCHITECTURE.md](ja-ARCHITECTURE) と
+[FILE-STRUCTURE.md](ja-FILE-STRUCTURE) を参照してください。
 
 ---
 
-*このドキュメントは Claude (Anthropic) で生成され、VD171 が保守しています。訂正や改善を歓迎します - [CONTRIBUTING.md](../CONTRIBUTING.md) を参照してください。*
+*このドキュメントは Claude (Anthropic) で生成され、VD171 が保守しています。訂正や改善を歓迎します - [CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。*

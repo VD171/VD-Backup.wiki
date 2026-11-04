@@ -389,7 +389,7 @@ PC で開くには、手短に言うと:
 
 すべての暗号化 backup には、Windows, macOS, Linux 向けの正確なコピペコマンドを含む **RECOVERY**
 のメモが同梱されています。完全な手順キットは
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) を参照してください。
+[`../module/etc/RECOVERY.md`](ja-RECOVERY) を参照してください。
 
 SELinux context, uid/gid, modes は tar の内部に保存され、Android で復元したときにのみ正しく再適用
 されることに注意してください - PC では、ファイルはすべて手に入りますが、Android 固有の所有権が強制
@@ -404,7 +404,7 @@ VDBackup は、人だけでなく AI アシスタントやエージェントに�
 変更を伴う操作は確認され audit されたままです)。
 
 アシスタントに backup と復元を代行させたい場合は、
-[`AI-AGENTS.md`](AI-AGENTS.md) を指し示してください。そこには完全な制御面が文書化されています:
+[`AI-AGENTS.md`](ja-AI-AGENTS) を指し示してください。そこには完全な制御面が文書化されています:
 コマンド契約、引数と戻り値を伴うすべての verb、そしてエージェントが守らなければならない安全ルール。
 
 ## 13. トラブルシューティングと FAQ
@@ -448,4 +448,4 @@ KernelSU / APatch / Magisk マネージャーから、他のモジュールと�
 
 ---
 
-*このドキュメントは Claude (Anthropic) で生成され、VD171 が保守しています。訂正や改善を歓迎します - [CONTRIBUTING.md](../CONTRIBUTING.md) を参照してください。*
+*このドキュメントは Claude (Anthropic) で生成され、VD171 が保守しています。訂正や改善を歓迎します - [CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。*

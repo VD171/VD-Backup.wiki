@@ -393,7 +393,7 @@ PC에서 하나를 여는 방법, 요약하면:
 
 모든 암호화된 백업에는 Windows, macOS, Linux용의 정확한 복사-붙여넣기 명령이 담긴 **RECOVERY**
 노트가 함께 제공됩니다. 전체 단계별 키트는
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md)를 참고하세요.
+[`../module/etc/RECOVERY.md`](ko-RECOVERY)를 참고하세요.
 
 SELinux 컨텍스트, uid/gid, modes는 tar 안에 저장되며 Android에서 복원할 때에만 제대로 다시
 적용된다는 점에 유의하세요 - PC에서는 여전히 모든 파일을 얻지만, Android 특유의 소유권이
@@ -408,7 +408,7 @@ VDBackup은 사람뿐 아니라 AI 어시스턴트와 에이전트에게도 친�
 유지되고, 변경 동작은 확인되고 감사되는 상태로 유지됩니다).
 
 어시스턴트가 당신을 위해 백업과 복원을 실행하길 원한다면, 전체 제어 표면을 문서화한
-[`AI-AGENTS.md`](AI-AGENTS.md)로 그것을 겨누세요: 명령 계약, 각 동사와 그 인자 및 반환값,
+[`AI-AGENTS.md`](ko-AI-AGENTS)로 그것을 겨누세요: 명령 계약, 각 동사와 그 인자 및 반환값,
 그리고 에이전트가 반드시 지켜야 할 안전 규칙.
 
 ## 13. Troubleshooting and FAQ
@@ -451,4 +451,4 @@ VDBackup은 사람뿐 아니라 AI 어시스턴트와 에이전트에게도 친�
 
 ---
 
-*이 문서는 Claude (Anthropic)로 생성되었으며 VD171이 관리합니다. 수정과 개선을 환영합니다 - [CONTRIBUTING.md](../CONTRIBUTING.md)를 참고하세요.*
+*이 문서는 Claude (Anthropic)로 생성되었으며 VD171이 관리합니다. 수정과 개선을 환영합니다 - [CONTRIBUTING.md](ko-CONTRIBUTING)를 참고하세요.*

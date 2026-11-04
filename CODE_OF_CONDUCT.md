@@ -12,7 +12,7 @@ keep discussions technical and constructive.
 - Help newcomers; everyone was new once.
 
 Unacceptable behavior can be reported privately to the maintainer (see
-[SECURITY.md](SECURITY.md) for contact). Maintainers may remove comments, commits,
+[SECURITY.md](SECURITY) for contact). Maintainers may remove comments, commits,
 issues and contributions that violate this code, and may ban repeat offenders.
 
 This is a condensed, project-appropriate adaptation of the spirit of the Contributor

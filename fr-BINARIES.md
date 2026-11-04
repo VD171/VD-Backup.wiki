@@ -77,5 +77,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Signalement
 
 Si un fichier livré ne correspond pas à sa source enregistrée, traitez cela comme un problème de
-sécurité et signalez-le (voir [SECURITY.md](SECURITY.md)). C'est exactement le genre d'écart que
+sécurité et signalez-le (voir [SECURITY.md](fr-SECURITY)). C'est exactement le genre d'écart que
 ce manifeste existe pour rendre visible.

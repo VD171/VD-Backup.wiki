@@ -413,7 +413,7 @@ Untuk membuka satu di PC, singkatnya:
 
 Setiap backup terenkripsi disertai catatan **RECOVERY** berisi perintah salin-tempel
 yang persis untuk Windows, macOS dan Linux. Lihat
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) untuk kit langkah-demi-langkah yang lengkap.
+[`../module/etc/RECOVERY.md`](in-RECOVERY) untuk kit langkah-demi-langkah yang lengkap.
 
 Perhatikan bahwa konteks SELinux, uid/gid dan mode disimpan di dalam tar dan hanya
 diterapkan ulang dengan benar saat Anda merestore di Android - di PC Anda tetap mendapat semua file Anda,
@@ -428,7 +428,7 @@ tunggal, operasi panjang berjalan terlepas dan Anda poll kemajuannya, dan pengam
 berlaku - SSAID tetap opt-in, tindakan yang mengubah tetap dikonfirmasi dan diaudit).
 
 Jika Anda ingin asisten menjalankan backup dan restore untuk Anda, arahkan ke
-[`AI-AGENTS.md`](AI-AGENTS.md), yang mendokumentasikan seluruh permukaan kendali: kontrak
+[`AI-AGENTS.md`](in-AI-AGENTS), yang mendokumentasikan seluruh permukaan kendali: kontrak
 perintah, setiap verb dengan argumen dan nilai kembaliannya, dan aturan keamanan yang harus
 dipatuhi agen.
 
@@ -476,4 +476,4 @@ standar, dapat dibuka di PC) bahkan tanpa modul.
 
 ---
 
-*Dokumentasi ini dihasilkan dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan - lihat [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Dokumentasi ini dihasilkan dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan - lihat [CONTRIBUTING.md](in-CONTRIBUTING).*

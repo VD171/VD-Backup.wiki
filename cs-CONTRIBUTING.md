@@ -11,7 +11,7 @@ vám řekne, kde co leží, a popisuje těch pár konvencí, které dodržujeme.
 
 VDBackup je **KernelSU/APatch/Magisk WebUI modul**: shellové skripty + vanilla-JS
 WebUI + statické binárky pro každé ABI. Pro hlavní funkce není potřeba žádná aplikace. Viz
-[ARCHITECTURE.md](ARCHITECTURE.md) a [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](cs-ARCHITECTURE) a [docs/FILE-STRUCTURE.md](cs-FILE-STRUCTURE).
 
 Je to otevřený, root-native **nástupce Swift Backup, Neo-Backup a
 Android-DataBackup** - sjednocení jejich funkcí pod licencí AGPLv3, s importem
@@ -23,10 +23,10 @@ AI asistenti a agenti jsou zde plnohodnotnými přispěvateli, nikoli dodatečno
 
 - Projekt je postaven tak, aby byl strojově čitelný: každé sloveso `helper.sh` vypíše jediný
   JSON objekt, engine je obyčejný POSIX shell a rozložení souborů je zdokumentováno v
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](cs-FILE-STRUCTURE).
 - Agent může spravovat **každý** obsah a akci modulu bezhlavě (headless) přes
   tohle JSON API - kompletní řídicí plocha, slovesa a bezpečnostní mantinely jsou v
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](cs-AI-AGENTS).
 - Záplaty vytvořené s pomocí AI jsou posuzovány a přijímány za stejných podmínek jako jakékoli jiné - podle
   správnosti, srozumitelnosti a níže uvedených konvencí, nikoli podle toho, kdo (nebo co) je napsal.
 - Pokud řídíte VDBackup z agenta, používejte jako smlouvu JSON výstup `helper.sh`;
@@ -69,7 +69,7 @@ AI asistenti a agenti jsou zde plnohodnotnými přispěvateli, nikoli dodatečno
 
 - Udržujte PR zaměřené. Popište co a proč.
 - Podepište své commity (DCO): `git commit -s` (přidá `Signed-off-by:`).
-- CI musí zůstat zelená. Buďte v recenzích laskaví - viz [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- CI musí zůstat zelená. Buďte v recenzích laskaví - viz [CODE_OF_CONDUCT.md](cs-CODE_OF_CONDUCT).
 
 ## Dobré první issues
 

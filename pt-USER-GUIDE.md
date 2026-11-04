@@ -430,7 +430,7 @@ Para abrir um num PC, em resumo:
 
 Todo backup criptografado vem com uma nota **RECOVERY** contendo os comandos exatos
 de copiar-colar para Windows, macOS e Linux. Veja
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) para o kit completo, passo a passo.
+[`../module/etc/RECOVERY.md`](pt-RECOVERY) para o kit completo, passo a passo.
 
 Note que contextos SELinux, uid/gid e modos são guardados dentro do tar e só são
 reaplicados corretamente quando você restaura no Android - num PC você ainda recebe todos os seus
@@ -445,7 +445,7 @@ operações longas rodam destacadas e você faz poll do progresso delas, e os me
 se aplicam - SSAID fica opt-in, ações mutáveis ficam confirmadas e auditadas).
 
 Se você quer que um assistente rode seus backups e restaurações para você, aponte-o para
-[`AI-AGENTS.md`](AI-AGENTS.md), que documenta toda a superfície de controle: o contrato
+[`AI-AGENTS.md`](pt-AI-AGENTS), que documenta toda a superfície de controle: o contrato
 de comando, todo verbo com seus argumentos e valor de retorno, e as regras de segurança que um
 agente deve respeitar.
 
@@ -492,4 +492,4 @@ padrão, abríveis num PC) mesmo sem o módulo.
 
 ---
 
-*Esta documentação foi gerada com Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas - veja [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Esta documentação foi gerada com Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas - veja [CONTRIBUTING.md](pt-CONTRIBUTING).*

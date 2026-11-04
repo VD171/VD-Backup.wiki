@@ -12,7 +12,7 @@ mantén las discusiones técnicas y constructivas.
 - Ayuda a los recién llegados; todos fueron nuevos alguna vez.
 
 El comportamiento inaceptable se puede reportar de forma privada al mantenedor (ver
-[SECURITY.md](SECURITY.md) para el contacto). Los mantenedores pueden eliminar comentarios, commits,
+[SECURITY.md](es-SECURITY) para el contacto). Los mantenedores pueden eliminar comentarios, commits,
 issues y contribuciones que violen este código, y pueden banear a reincidentes.
 
 Esta es una adaptación condensada y apropiada para el proyecto del espíritu del Contributor

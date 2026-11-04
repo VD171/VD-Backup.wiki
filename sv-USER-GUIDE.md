@@ -429,7 +429,7 @@ För att öppna en på en PC, i korthet:
 
 Varje krypterad säkerhetskopia levereras med en **RECOVERY**-notis som innehåller de exakta
 klistra-in-kommandona för Windows, macOS och Linux. Se
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) för det fullständiga, steg-för-steg-kitet.
+[`../module/etc/RECOVERY.md`](sv-RECOVERY) för det fullständiga, steg-för-steg-kitet.
 
 Observera att SELinux-kontexter, uid/gid och lägen lagras inuti tar:en och återtillämpas
 endast korrekt när du återställer på Android - på en PC får du fortfarande alla dina filer,
@@ -444,7 +444,7 @@ objekt, långa operationer körs frikopplat och du pollar deras förlopp, och sa
 räcken gäller - SSAID förblir opt-in, muterande åtgärder förblir bekräftade och granskade).
 
 Om du vill att en assistent ska köra dina säkerhetskopior och återställningar åt dig, rikta den mot
-[`AI-AGENTS.md`](AI-AGENTS.md), som dokumenterar hela kontrollytan: kommando-
+[`AI-AGENTS.md`](sv-AI-AGENTS), som dokumenterar hela kontrollytan: kommando-
 kontraktet, varje verb med dess argument och returvärde, och säkerhetsreglerna en
 agent måste respektera.
 
@@ -491,4 +491,4 @@ format, öppningsbara på en PC) även utan modulen.
 
 ---
 
-*Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna - se [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna - se [CONTRIBUTING.md](sv-CONTRIBUTING).*

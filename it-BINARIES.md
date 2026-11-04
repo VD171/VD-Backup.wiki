@@ -75,5 +75,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Segnalazione
 
 Se un file incluso non corrisponde alla sua sorgente registrata, trattalo come un problema di
-sicurezza e segnalalo (vedi [SECURITY.md](SECURITY.md)). Questo è esattamente il tipo di
+sicurezza e segnalalo (vedi [SECURITY.md](it-SECURITY)). Questo è esattamente il tipo di
 discrepanza che questo manifest esiste per rendere visibile.

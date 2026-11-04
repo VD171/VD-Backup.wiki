@@ -11,7 +11,7 @@ tasarlanmıştır. Bu kılavuz, işlerin nerede durduğunu ve izlediğimiz birka
 
 VDBackup bir **KernelSU/APatch/Magisk WebUI modülüdür**: shell betikleri + vanilla-JS
 WebUI + ABI başına statik ikili dosyalar. Çekirdek özellikler için bir uygulama gerekmez. Bakınız
-[ARCHITECTURE.md](ARCHITECTURE.md) ve [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](tr-ARCHITECTURE) ve [docs/FILE-STRUCTURE.md](tr-FILE-STRUCTURE).
 
 Bu, **Swift Backup, Neo-Backup ve Android-DataBackup**'ın açık, root-yerel
 **halefidir** - özelliklerinin AGPLv3 altında birleşimi ve insanların taşınabilmesi için
@@ -23,10 +23,10 @@ Yapay zeka asistanları ve ajanları burada sonradan akla gelen değil, birinci 
 
 - Proje makinece okunabilir olacak şekilde kurulmuştur: her `helper.sh` fiili tek bir
   JSON nesnesi yazdırır, motor düz POSIX shell'dir ve dosya düzeni
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md) içinde belgelenmiştir.
+  [docs/FILE-STRUCTURE.md](tr-FILE-STRUCTURE) içinde belgelenmiştir.
 - Bir ajan, modülün **her** içeriğini ve eylemini bu JSON API aracılığıyla başsız olarak
   yönetebilir - tam kontrol yüzeyi, fiiller ve güvenlik korkulukları
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md) içindedir.
+  [docs/AI-AGENTS.md](tr-AI-AGENTS) içindedir.
 - Yapay zeka destekli yamalar, diğerleriyle aynı koşullarda - kim (ya da ne) yazdığına
   göre değil, doğruluk, netlik ve aşağıdaki kurallara göre incelenip kabul edilir.
 - VDBackup'ı bir ajandan sürüyorsanız sözleşme olarak `helper.sh`'nin JSON çıktısını
@@ -69,7 +69,7 @@ Yapay zeka asistanları ve ajanları burada sonradan akla gelen değil, birinci 
 
 - PR'leri odaklı tutun. Neyi ve nedenini açıklayın.
 - Commit'lerinizi imzalayın (DCO): `git commit -s` (`Signed-off-by:` ekler).
-- CI yeşil kalmalı. İncelemelerde nazik olun - bkz. [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- CI yeşil kalmalı. İncelemelerde nazik olun - bkz. [CODE_OF_CONDUCT.md](tr-CODE_OF_CONDUCT).
 
 ## İyi ilk konular
 

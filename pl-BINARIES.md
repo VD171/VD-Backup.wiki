@@ -77,5 +77,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Zgłaszanie
 
 Jeśli jakikolwiek dostarczony plik nie zgadza się ze swoim zapisanym źródłem, potraktuj to jako problem
-bezpieczeństwa i zgłoś go (zobacz [SECURITY.md](SECURITY.md)). To jest dokładnie ten rodzaj rozbieżności, który ten
+bezpieczeństwa i zgłoś go (zobacz [SECURITY.md](pl-SECURITY)). To jest dokładnie ten rodzaj rozbieżności, który ten
 manifest istnieje, aby uczynić widocznym.

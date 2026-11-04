@@ -11,7 +11,7 @@
 
 VDBackup - это **WebUI-модуль KernelSU/APatch/Magisk**: shell-скрипты + WebUI на vanilla-JS
 + статические бинарники для каждого ABI. Для основных функций приложение не требуется. См.
-[ARCHITECTURE.md](ARCHITECTURE.md) и [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](ru-ARCHITECTURE) и [docs/FILE-STRUCTURE.md](ru-FILE-STRUCTURE).
 
 Это открытый, root-нативный **преемник Swift Backup, Neo-Backup и
 Android-DataBackup** - объединение их функций под AGPLv3, с импортом существующих
@@ -23,10 +23,10 @@ Android-DataBackup** - объединение их функций под AGPLv3,
 
 - Проект создан машиночитаемым: каждый глагол `helper.sh` печатает единственный
   JSON-объект, движок - это обычный POSIX shell, а раскладка файлов задокументирована в
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](ru-FILE-STRUCTURE).
 - Агент может администрировать **любой** контент и действие модуля headless через
   этот JSON API - вся поверхность управления, глаголы и предохранители описаны в
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](ru-AI-AGENTS).
 - Патчи, созданные с помощью ИИ, рассматриваются и принимаются на тех же условиях, что и любые другие - по
   корректности, ясности и соглашениям ниже, а не по тому, кто (или что) их написал.
 - Если вы управляете VDBackup из агента, используйте JSON-вывод `helper.sh` как
@@ -69,7 +69,7 @@ Android-DataBackup** - объединение их функций под AGPLv3,
 
 - Держите PR сфокусированными. Описывайте что и зачем.
 - Подписывайте свои коммиты (DCO): `git commit -s` (добавляет `Signed-off-by:`).
-- CI должен оставаться зелёным. Будьте доброжелательны в ревью - см. [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- CI должен оставаться зелёным. Будьте доброжелательны в ревью - см. [CODE_OF_CONDUCT.md](ru-CODE_OF_CONDUCT).
 
 ## Хорошие первые задачи
 

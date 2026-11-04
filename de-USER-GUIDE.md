@@ -432,7 +432,7 @@ Um eines auf einem PC zu öffnen, kurz gesagt:
 
 Jedes verschlüsselte Backup wird mit einer **RECOVERY**-Notiz ausgeliefert, die die exakten
 Copy-Paste-Befehle für Windows, macOS und Linux enthält. Siehe
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) für das vollständige, schrittweise Kit.
+[`../module/etc/RECOVERY.md`](de-RECOVERY) für das vollständige, schrittweise Kit.
 
 Beachte, dass SELinux-Kontexte, uid/gid und Modi im tar gespeichert sind und nur dann richtig
 wieder angewendet werden, wenn du auf Android wiederherstellst - auf einem PC bekommst du
@@ -448,7 +448,7 @@ Fortschritt per Polling ab, und dieselben Sicherheitsleitplanken gelten - SSAID 
 mutierende Aktionen bleiben bestätigt und auditiert).
 
 Wenn du möchtest, dass ein Assistent deine Backups und Wiederherstellungen für dich ausführt,
-verweise ihn auf [`AI-AGENTS.md`](AI-AGENTS.md), das die vollständige Steuerungsoberfläche
+verweise ihn auf [`AI-AGENTS.md`](de-AI-AGENTS), das die vollständige Steuerungsoberfläche
 dokumentiert: den Befehlsvertrag, jedes Verb mit seinen Argumenten und seinem Rückgabewert und
 die Sicherheitsregeln, die ein Agent beachten muss.
 
@@ -497,4 +497,4 @@ lösche dieses Verzeichnis nach der Deinstallation manuell; andernfalls bleiben 
 
 ---
 
-*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen - siehe [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen - siehe [CONTRIBUTING.md](de-CONTRIBUTING).*

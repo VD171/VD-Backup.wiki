@@ -430,7 +430,7 @@ dưới dạng `<item>.tar.zst` (hoặc `.tar.gz` / `.tar.lz4`), tùy chọn có
 
 Mỗi bản sao lưu đã mã hóa đi kèm một ghi chú **RECOVERY** chứa các lệnh sao chép-dán chính
 xác cho Windows, macOS và Linux. Xem
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) để biết bộ công cụ đầy đủ, từng bước.
+[`../module/etc/RECOVERY.md`](vi-RECOVERY) để biết bộ công cụ đầy đủ, từng bước.
 
 Lưu ý rằng các ngữ cảnh SELinux, uid/gid và chế độ được lưu bên trong tar và chỉ được áp
 dụng lại đúng cách khi bạn khôi phục trên Android - trên một PC bạn vẫn nhận được tất cả các
@@ -446,7 +446,7 @@ cùng các lan can an toàn áp dụng - SSAID vẫn opt-in, các hành động 
 nhận và kiểm toán).
 
 Nếu bạn muốn một trợ lý chạy các bản sao lưu và khôi phục cho bạn, hãy hướng nó tới
-[`AI-AGENTS.md`](AI-AGENTS.md), tài liệu này ghi lại toàn bộ bề mặt điều khiển: giao kèo
+[`AI-AGENTS.md`](vi-AI-AGENTS), tài liệu này ghi lại toàn bộ bề mặt điều khiển: giao kèo
 lệnh, mỗi động từ với các đối số và giá trị trả về của nó, và các quy tắc an toàn mà một tác
 nhân phải tôn trọng.
 
@@ -496,4 +496,4 @@ một PC) ngay cả khi không có mô-đun.
 
 ---
 
-*Tài liệu này được tạo với Claude (Anthropic) và được VD171 duy trì. Hoan nghênh các chỉnh sửa và cải tiến - xem [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Tài liệu này được tạo với Claude (Anthropic) và được VD171 duy trì. Hoan nghênh các chỉnh sửa và cải tiến - xem [CONTRIBUTING.md](vi-CONTRIBUTING).*

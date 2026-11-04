@@ -11,7 +11,7 @@ you where things live and the few conventions we follow.
 
 VDBackup is a **KernelSU/APatch/Magisk WebUI module**: shell scripts + a vanilla-JS
 WebUI + per-ABI static binaries. No app is required for the core features. See
-[ARCHITECTURE.md](ARCHITECTURE.md) and [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](ARCHITECTURE) and [docs/FILE-STRUCTURE.md](FILE-STRUCTURE).
 
 It is the open, root-native **successor to Swift Backup, Neo-Backup and
 Android-DataBackup** - the union of their features under AGPLv3, with import of
@@ -23,10 +23,10 @@ AI assistants and agents are first-class contributors here, not an afterthought.
 
 - The project is built to be machine-readable: every `helper.sh` verb prints a single
   JSON object, the engine is plain POSIX shell, and the file layout is documented in
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](FILE-STRUCTURE).
 - An agent can administer **every** content and action of the module headlessly through
   that JSON API - the full control surface, verbs and safety rails are in
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](AI-AGENTS).
 - AI-assisted patches are reviewed and accepted on the same terms as any other - by
   correctness, clarity and the conventions below, not by who (or what) wrote them.
 - If you drive VDBackup from an agent, use the JSON output of `helper.sh` as the
@@ -69,7 +69,7 @@ AI assistants and agents are first-class contributors here, not an afterthought.
 
 - Keep PRs focused. Describe what and why.
 - Sign off your commits (DCO): `git commit -s` (adds `Signed-off-by:`).
-- CI must stay green. Be kind in reviews - see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- CI must stay green. Be kind in reviews - see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT).
 
 ## Good first issues
 

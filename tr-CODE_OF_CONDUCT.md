@@ -12,7 +12,7 @@ tartışmaları teknik ve yapıcı tutun.
 - Yeni gelenlere yardım edin; herkes bir zamanlar yeniydi.
 
 Kabul edilemez davranışlar bakımcıya özel olarak bildirilebilir (iletişim için
-[SECURITY.md](SECURITY.md) dosyasına bakın). Bakımcılar bu kuralları ihlal eden yorumları,
+[SECURITY.md](tr-SECURITY) dosyasına bakın). Bakımcılar bu kuralları ihlal eden yorumları,
 commit'leri, konuları ve katkıları kaldırabilir ve tekrar suç işleyenleri yasaklayabilir.
 
 Bu, Contributor Covenant'ın ruhunun özetlenmiş, projeye uygun bir uyarlamasıdır.

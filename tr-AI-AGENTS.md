@@ -144,9 +144,9 @@ işler için. Yerel hedefler asla kapılanmaz.
 - JSON çıktısını gerçeğin kaynağı olarak ele alın; `ok`/`code`'u kontrol edin, `progress`'i
   yoklayın ve tahmin etmek yerine `ERR_*` kodlarını yüzeye çıkarın.
 
-Dahili yapı için [ARCHITECTURE.md](../ARCHITECTURE.md) ve
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) dosyalarına bakın.
+Dahili yapı için [ARCHITECTURE.md](tr-ARCHITECTURE) ve
+[FILE-STRUCTURE.md](tr-FILE-STRUCTURE) dosyalarına bakın.
 
 ---
 
-*Bu belge Claude (Anthropic) ile oluşturuldu ve VD171 tarafından sürdürülüyor. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır - bkz. [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Bu belge Claude (Anthropic) ile oluşturuldu ve VD171 tarafından sürdürülüyor. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır - bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).*

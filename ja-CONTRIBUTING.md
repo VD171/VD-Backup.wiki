@@ -11,7 +11,7 @@
 
 VDBackup は **KernelSU/APatch/Magisk WebUI モジュール** です。シェルスクリプト + バニラ JS の
 WebUI + ABI ごとの静的バイナリで構成されます。コア機能にアプリは不要です。
-[ARCHITECTURE.md](ARCHITECTURE.md) と [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md) を参照してください。
+[ARCHITECTURE.md](ja-ARCHITECTURE) と [docs/FILE-STRUCTURE.md](ja-FILE-STRUCTURE) を参照してください。
 
 これは、オープンでルートネイティブな **Swift Backup、Neo-Backup、Android-DataBackup の後継** です。
 それらの機能を AGPLv3 のもとに統合し、既存の Neo-Backup および Android-DataBackup バックアップの
@@ -23,10 +23,10 @@ AI アシスタントやエージェントは、ここでは後付けではな�
 
 - このプロジェクトは機械可読であるように作られています。すべての `helper.sh` の verb は単一の
   JSON オブジェクトを出力し、エンジンは素の POSIX シェルで、ファイル配置は
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md) に文書化されています。
+  [docs/FILE-STRUCTURE.md](ja-FILE-STRUCTURE) に文書化されています。
 - エージェントは、その JSON API を通じてモジュールの **すべて** のコンテンツとアクションを
   ヘッドレスで管理できます。完全な制御面、verb、安全ガードは
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md) にあります。
+  [docs/AI-AGENTS.md](ja-AI-AGENTS) にあります。
 - AI 支援によるパッチは、他のあらゆるパッチと同じ基準でレビュー・受理されます。すなわち、
   誰が（あるいは何が）書いたかではなく、正確さ、明快さ、そして以下の慣習によって判断されます。
 - エージェントから VDBackup を操作する場合は、`helper.sh` の JSON 出力を
@@ -69,7 +69,7 @@ AI アシスタントやエージェントは、ここでは後付けではな�
 
 - PR は焦点を絞ってください。何を、なぜ変更したかを記述します。
 - コミットをサインオフ（DCO）：`git commit -s`（`Signed-off-by:` を追加します）。
-- CI はグリーンを保つ必要があります。レビューでは親切に。[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) を参照してください。
+- CI はグリーンを保つ必要があります。レビューでは親切に。[CODE_OF_CONDUCT.md](ja-CODE_OF_CONDUCT) を参照してください。
 
 ## 初心者向けの課題（Good first issues）
 

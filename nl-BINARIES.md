@@ -78,5 +78,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Melden
 
 Als een meegeleverd bestand niet overeenkomt met de vastgelegde bron, behandel het dan als een
-beveiligingsprobleem en meld het (zie [SECURITY.md](SECURITY.md)). Dit is precies het soort
+beveiligingsprobleem en meld het (zie [SECURITY.md](nl-SECURITY)). Dit is precies het soort
 discrepantie dat dit manifest bestaat om zichtbaar te maken.

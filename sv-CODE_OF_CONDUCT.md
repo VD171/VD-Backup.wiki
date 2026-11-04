@@ -12,7 +12,7 @@ håll diskussionerna tekniska och konstruktiva.
 - Hjälp nykomlingar; alla var nya en gång.
 
 Oacceptabelt beteende kan rapporteras privat till underhållaren (se
-[SECURITY.md](SECURITY.md) för kontakt). Underhållare kan ta bort kommentarer, commits,
+[SECURITY.md](sv-SECURITY) för kontakt). Underhållare kan ta bort kommentarer, commits,
 ärenden och bidrag som bryter mot den här koden, och kan banna återfallsförbrytare.
 
 Detta är en kortfattad, projektanpassad anpassning av andan i Contributor

@@ -77,5 +77,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Reporting
 
 If any shipped file does not match its recorded source, treat it as a security issue and
-report it (see [SECURITY.md](SECURITY.md)). This is exactly the kind of discrepancy this
+report it (see [SECURITY.md](SECURITY)). This is exactly the kind of discrepancy this
 manifest exists to make visible.

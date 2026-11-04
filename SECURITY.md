@@ -33,4 +33,4 @@ soon as we can and credit you if you wish.
   does not reveal root or an unlocked bootloader.
 - Every prebuilt binary and library is traceable to a pinned public upstream with a
   recorded SHA-256, and the manifest ships on-device, so the bundled payload can be
-  audited and reproduced. See [docs/BINARIES.md](docs/BINARIES.md).
+  audited and reproduced. See [docs/BINARIES.md](BINARIES).

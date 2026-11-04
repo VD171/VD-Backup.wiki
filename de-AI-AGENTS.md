@@ -145,9 +145,9 @@ Aufträge. Lokale Ziele werden nie eingeschränkt.
 - Behandle die JSON-Ausgabe als Quelle der Wahrheit; prüfe `ok`/`code`, frage `progress` per
   Polling ab und gib `ERR_*`-Codes aus, statt zu raten.
 
-Siehe [ARCHITECTURE.md](../ARCHITECTURE.md) und
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) für die Interna.
+Siehe [ARCHITECTURE.md](de-ARCHITECTURE) und
+[FILE-STRUCTURE.md](de-FILE-STRUCTURE) für die Interna.
 
 ---
 
-*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen - siehe [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen - siehe [CONTRIBUTING.md](de-CONTRIBUTING).*

@@ -77,5 +77,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Báo cáo
 
 Nếu bất kỳ tệp được đi kèm nào không khớp với nguồn đã ghi của nó, hãy coi đó là một vấn đề bảo mật
-và báo cáo nó (xem [SECURITY.md](SECURITY.md)). Đây chính là loại sai lệch mà bản kê này tồn tại để
+và báo cáo nó (xem [SECURITY.md](vi-SECURITY)). Đây chính là loại sai lệch mà bản kê này tồn tại để
 làm cho nó hiển thị rõ.

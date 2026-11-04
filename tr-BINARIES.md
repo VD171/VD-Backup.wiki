@@ -81,5 +81,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Raporlama
 
 Sevk edilen herhangi bir dosya kayıtlı kaynağıyla eşleşmezse, bunu bir güvenlik sorunu
-olarak değerlendirin ve bildirin (bkz. [SECURITY.md](SECURITY.md)). Bu, tam olarak bu
+olarak değerlendirin ve bildirin (bkz. [SECURITY.md](tr-SECURITY)). Bu, tam olarak bu
 manifestin görünür kılmak için var olduğu türden bir tutarsızlıktır.

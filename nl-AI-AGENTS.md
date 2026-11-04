@@ -144,9 +144,9 @@ taken. Lokale bestemmingen worden nooit beperkt.
 - Behandel de JSON-uitvoer als de bron van waarheid; controleer `ok`/`code`, pol `progress` en
   toon `ERR_*`-codes in plaats van te gokken.
 
-Zie [ARCHITECTURE.md](../ARCHITECTURE.md) en
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) voor de interne werking.
+Zie [ARCHITECTURE.md](nl-ARCHITECTURE) en
+[FILE-STRUCTURE.md](nl-FILE-STRUCTURE) voor de interne werking.
 
 ---
 
-*Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom - zie [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom - zie [CONTRIBUTING.md](nl-CONTRIBUTING).*

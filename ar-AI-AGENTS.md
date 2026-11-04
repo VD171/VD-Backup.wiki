@@ -144,9 +144,9 @@ Mirror، نسخ/استعادة لقطة `restic` البعيدة، استعادة
 - عامِل مخرجات JSON بوصفها مصدر الحقيقة؛ افحص `ok`/`code`، واستطلع `progress`،
   واعرض رموز `ERR_*` بدلا من التخمين.
 
-انظر [ARCHITECTURE.md](../ARCHITECTURE.md) و
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) للاطلاع على التفاصيل الداخلية.
+انظر [ARCHITECTURE.md](ar-ARCHITECTURE) و
+[FILE-STRUCTURE.md](ar-FILE-STRUCTURE) للاطلاع على التفاصيل الداخلية.
 
 ---
 
-*أُنشئت هذه الوثائق بمساعدة Claude (Anthropic) ويتولى صيانتها VD171. التصحيحات والتحسينات مرحب بها - انظر [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*أُنشئت هذه الوثائق بمساعدة Claude (Anthropic) ويتولى صيانتها VD171. التصحيحات والتحسينات مرحب بها - انظر [CONTRIBUTING.md](ar-CONTRIBUTING).*

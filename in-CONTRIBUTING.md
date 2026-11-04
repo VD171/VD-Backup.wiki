@@ -11,7 +11,7 @@ Anda di mana segala sesuatu berada dan beberapa konvensi yang kami ikuti.
 
 VDBackup adalah **modul WebUI KernelSU/APatch/Magisk**: skrip shell + WebUI
 vanilla-JS + biner statis per-ABI. Tidak ada aplikasi yang diperlukan untuk fitur inti. Lihat
-[ARCHITECTURE.md](ARCHITECTURE.md) dan [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](in-ARCHITECTURE) dan [docs/FILE-STRUCTURE.md](in-FILE-STRUCTURE).
 
 Ia adalah **penerus** terbuka dan root-native dari **Swift Backup, Neo-Backup, dan
 Android-DataBackup** - gabungan fitur-fitur mereka di bawah AGPLv3, dengan impor backup
@@ -23,10 +23,10 @@ Asisten dan agen AI adalah kontributor kelas satu di sini, bukan sekadar pelengk
 
 - Proyek ini dibuat agar dapat dibaca mesin: setiap verb `helper.sh` mencetak satu
   objek JSON, mesinnya adalah shell POSIX biasa, dan tata letak berkas didokumentasikan di
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](in-FILE-STRUCTURE).
 - Sebuah agen dapat mengelola **setiap** konten dan aksi modul secara headless melalui
   JSON API itu - permukaan kendali lengkap, verb dan pengaman keselamatan ada di
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](in-AI-AGENTS).
 - Patch dengan bantuan AI ditinjau dan diterima dengan syarat yang sama seperti lainnya - berdasarkan
   kebenaran, kejelasan dan konvensi di bawah ini, bukan berdasarkan siapa (atau apa) yang menulisnya.
 - Jika Anda menjalankan VDBackup dari sebuah agen, gunakan keluaran JSON `helper.sh` sebagai
@@ -69,7 +69,7 @@ Asisten dan agen AI adalah kontributor kelas satu di sini, bukan sekadar pelengk
 
 - Jaga PR tetap fokus. Jelaskan apa dan mengapa.
 - Sign off commit Anda (DCO): `git commit -s` (menambahkan `Signed-off-by:`).
-- CI harus tetap hijau. Bersikaplah baik dalam ulasan - lihat [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- CI harus tetap hijau. Bersikaplah baik dalam ulasan - lihat [CODE_OF_CONDUCT.md](in-CODE_OF_CONDUCT).
 
 ## Good first issue
 

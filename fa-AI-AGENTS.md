@@ -153,9 +153,9 @@ Full با `rclone`/Drive، همگام‌سازی Mirror، پشتیبان/باز�
 - خروجی JSON را سرچشمه حقیقت بدانید؛ `ok`/`code` را بررسی کنید، `progress` را
   پرس‌وجو کنید، و به‌جای حدس‌زدن کدهای `ERR_*` را نمایان کنید.
 
-برای درون‌مایه‌ها [ARCHITECTURE.md](../ARCHITECTURE.md) و
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) را ببینید.
+برای درون‌مایه‌ها [ARCHITECTURE.md](fa-ARCHITECTURE) و
+[FILE-STRUCTURE.md](fa-FILE-STRUCTURE) را ببینید.
 
 ---
 
-*این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگه‌داری می‌شود. تصحیح‌ها و بهبودها خوشامد است - [CONTRIBUTING.md](../CONTRIBUTING.md) را ببینید.*
+*این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگه‌داری می‌شود. تصحیح‌ها و بهبودها خوشامد است - [CONTRIBUTING.md](fa-CONTRIBUTING) را ببینید.*

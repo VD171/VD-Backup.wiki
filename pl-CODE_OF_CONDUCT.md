@@ -12,7 +12,7 @@ utrzymuj dyskusje techniczne oraz konstruktywne.
 - Pomagaj nowym; każdy kiedyś był nowy.
 
 Niedopuszczalne zachowania można zgłaszać prywatnie opiekunowi (zobacz
-[SECURITY.md](SECURITY.md), aby uzyskać kontakt). Opiekunowie mogą usuwać komentarze, commity,
+[SECURITY.md](pl-SECURITY), aby uzyskać kontakt). Opiekunowie mogą usuwać komentarze, commity,
 zgłoszenia i wkłady, które naruszają ten kodeks, a także mogą banować powtarzających się sprawców.
 
 To skondensowana, dopasowana do projektu adaptacja ducha Contributor

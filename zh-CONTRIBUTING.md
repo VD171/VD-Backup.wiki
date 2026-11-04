@@ -11,7 +11,7 @@
 
 VDBackup 是一个 **KernelSU/APatch/Magisk WebUI 模块**：shell 脚本 + 纯 JS
 WebUI + 按 ABI 分的静态二进制文件。核心功能不需要任何应用。参见
-[ARCHITECTURE.md](ARCHITECTURE.md) 和 [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md)。
+[ARCHITECTURE.md](zh-ARCHITECTURE) 和 [docs/FILE-STRUCTURE.md](zh-FILE-STRUCTURE)。
 
 它是开放的、root 原生的 **Swift Backup、Neo-Backup 和
 Android-DataBackup 的继任者** - 在 AGPLv3 下将它们的功能合并起来，并支持导入
@@ -23,10 +23,10 @@ AI 助手和智能体在这里是一等的贡献者，而非事后补充。
 
 - 本项目设计为机器可读：每个 `helper.sh` 动词都打印一个单独的
   JSON 对象，引擎是纯 POSIX shell，文件布局记录在
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md) 中。
+  [docs/FILE-STRUCTURE.md](zh-FILE-STRUCTURE) 中。
 - 智能体可以通过该 JSON API 无界面地管理模块的**每一项**内容和动作 -
   完整的控制面、动词和安全护栏都在
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md) 中。
+  [docs/AI-AGENTS.md](zh-AI-AGENTS) 中。
 - AI 辅助的补丁与其他补丁按同样的标准审查和接受 - 依据
   正确性、清晰度和下面的约定，而不是由谁（或什么）编写。
 - 如果你从智能体驱动 VDBackup，请使用 `helper.sh` 的 JSON 输出作为
@@ -69,7 +69,7 @@ AI 助手和智能体在这里是一等的贡献者，而非事后补充。
 
 - 保持 PR 聚焦。说明做了什么以及为什么。
 - 为你的提交签署（DCO）：`git commit -s`（添加 `Signed-off-by:`）。
-- CI 必须保持通过。在审查中保持友善 - 参见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
+- CI 必须保持通过。在审查中保持友善 - 参见 [CODE_OF_CONDUCT.md](zh-CODE_OF_CONDUCT)。
 
 ## 适合新手的 issue
 

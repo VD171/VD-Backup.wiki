@@ -12,7 +12,7 @@ udržujte diskuze technické a konstruktivní.
 - Pomáhejte nováčkům; každý byl jednou nový.
 
 Nepřijatelné chování lze soukromě nahlásit správci (kontakt viz
-[SECURITY.md](SECURITY.md)). Správci mohou odstranit komentáře, commity,
+[SECURITY.md](cs-SECURITY)). Správci mohou odstranit komentáře, commity,
 issues a příspěvky, které porušují tento kodex, a mohou zablokovat opakované narušitele.
 
 Toto je zhuštěná adaptace ducha Contributor Covenant přizpůsobená projektu.

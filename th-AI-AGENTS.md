@@ -141,9 +141,9 @@ backup/restore snapshot `restic` ระยะไกล, การ restore แบ
 - จงถือเอาเอาต์พุต JSON เป็นแหล่งความจริง ตรวจ `ok`/`code`, poll `progress`,
   และแสดงรหัส `ERR_*` ออกมาแทนที่จะเดา
 
-ดู [ARCHITECTURE.md](../ARCHITECTURE.md) และ
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) สำหรับรายละเอียดภายใน
+ดู [ARCHITECTURE.md](th-ARCHITECTURE) และ
+[FILE-STRUCTURE.md](th-FILE-STRUCTURE) สำหรับรายละเอียดภายใน
 
 ---
 
-*เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและปรับปรุง - ดู [CONTRIBUTING.md](../CONTRIBUTING.md)*
+*เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและปรับปรุง - ดู [CONTRIBUTING.md](th-CONTRIBUTING)*

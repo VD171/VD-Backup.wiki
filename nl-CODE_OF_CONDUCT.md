@@ -12,7 +12,7 @@ houd discussies technisch en constructief.
 - Help nieuwkomers; iedereen was ooit nieuw.
 
 Onaanvaardbaar gedrag kan privé worden gemeld aan de beheerder (zie
-[SECURITY.md](SECURITY.md) voor contact). Beheerders mogen opmerkingen, commits,
+[SECURITY.md](nl-SECURITY) voor contact). Beheerders mogen opmerkingen, commits,
 issues en bijdragen verwijderen die deze code schenden, en mogen herhaalde overtreders bannen.
 
 Dit is een verkorte, projectpassende aanpassing van de geest van de Contributor

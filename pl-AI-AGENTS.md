@@ -143,9 +143,9 @@ Cele lokalne nigdy nie są ograniczane.
 - Traktuj wyjście JSON jako źródło prawdy; sprawdzaj `ok`/`code`, odpytuj `progress`,
   i uwidaczniaj kody `ERR_*` zamiast zgadywać.
 
-Zobacz [ARCHITECTURE.md](../ARCHITECTURE.md) i
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) dla wewnętrznych szczegółów.
+Zobacz [ARCHITECTURE.md](pl-ARCHITECTURE) i
+[FILE-STRUCTURE.md](pl-FILE-STRUCTURE) dla wewnętrznych szczegółów.
 
 ---
 
-*Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane - zobacz [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane - zobacz [CONTRIBUTING.md](pl-CONTRIBUTING).*

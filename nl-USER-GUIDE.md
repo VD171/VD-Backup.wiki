@@ -437,7 +437,7 @@ Om er een op een pc te openen, kort gezegd:
 
 Elke versleutelde backup wordt geleverd met een **RECOVERY**-notitie die de exacte
 kopieer-plak-commando's voor Windows, macOS en Linux bevat. Zie
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) voor de volledige, stap-voor-stap-kit.
+[`../module/etc/RECOVERY.md`](nl-RECOVERY) voor de volledige, stap-voor-stap-kit.
 
 Merk op dat SELinux-contexten, uid/gid en modi binnen de tar worden opgeslagen en alleen
 correct opnieuw worden toegepast wanneer je op Android herstelt - op een pc krijg je nog steeds
@@ -453,7 +453,7 @@ veiligheidsrails gelden - SSAID blijft opt-in, muterende acties blijven bevestig
 geaudit).
 
 Als je wilt dat een assistent je backups en herstelbewerkingen voor je uitvoert, wijs hem dan
-naar [`AI-AGENTS.md`](AI-AGENTS.md), dat het volledige besturingsoppervlak documenteert: het
+naar [`AI-AGENTS.md`](nl-AI-AGENTS), dat het volledige besturingsoppervlak documenteert: het
 commandocontract, elk verb met zijn argumenten en retourwaarde, en de veiligheidsregels die
 een agent moet respecteren.
 
@@ -501,4 +501,4 @@ een pc) ook zonder de module.
 
 ---
 
-*Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom - zie [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom - zie [CONTRIBUTING.md](nl-CONTRIBUTING).*

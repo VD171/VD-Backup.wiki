@@ -414,7 +414,7 @@ Per aprirne uno su un PC, in breve :
 
 Ogni backup cifrato viene fornito con una nota **RECOVERY** contenente gli esatti comandi
 da copiare e incollare per Windows, macOS e Linux. Vedi
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md) per il kit completo, passo dopo passo.
+[`../module/etc/RECOVERY.md`](it-RECOVERY) per il kit completo, passo dopo passo.
 
 Nota che i contesti SELinux, uid/gid e modi sono memorizzati all'interno del tar e vengono
 riapplicati correttamente solo quando ripristini su Android - su un PC ottieni comunque tutti i tuoi file,
@@ -429,7 +429,7 @@ le operazioni lunghe vengono eseguite staccate e ne interroghi l'avanzamento, e 
 protezioni - il SSAID resta opt-in, le azioni mutanti restano confermate e auditate).
 
 Se vuoi che un assistente esegua i tuoi backup e ripristini per te, indirizzalo a
-[`AI-AGENTS.md`](AI-AGENTS.md), che documenta l'intera superficie di controllo : il contratto di
+[`AI-AGENTS.md`](it-AI-AGENTS), che documenta l'intera superficie di controllo : il contratto di
 comando, ogni verbo con i suoi argomenti e il suo valore di ritorno, e le regole di sicurezza che un
 agente deve rispettare.
 
@@ -477,4 +477,4 @@ standard, apribili su un PC) anche senza il modulo.
 
 ---
 
-*Questa documentazione è stata generata con Claude (Anthropic) ed è mantenuta da VD171. Correzioni e miglioramenti sono benvenuti - vedi [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Questa documentazione è stata generata con Claude (Anthropic) ed è mantenuta da VD171. Correzioni e miglioramenti sono benvenuti - vedi [CONTRIBUTING.md](it-CONTRIBUTING).*

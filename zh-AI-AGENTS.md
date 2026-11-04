@@ -134,9 +134,9 @@ config 字段 `network_policy` 控制云端传输可使用哪种连接：`any`�
 - 把 JSON 输出当作真实来源；检查 `ok`/`code`，轮询 `progress`，并把 `ERR_*` 代码呈现出来，
   而不是靠猜测。
 
-内部实现请参见 [ARCHITECTURE.md](../ARCHITECTURE.md) 和
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md)。
+内部实现请参见 [ARCHITECTURE.md](zh-ARCHITECTURE) 和
+[FILE-STRUCTURE.md](zh-FILE-STRUCTURE)。
 
 ---
 
-*本文档由 Claude (Anthropic) 生成，并由 VD171 维护。欢迎提出修正与改进 - 参见 [CONTRIBUTING.md](../CONTRIBUTING.md)。*
+*本文档由 Claude (Anthropic) 生成，并由 VD171 维护。欢迎提出修正与改进 - 参见 [CONTRIBUTING.md](zh-CONTRIBUTING)。*

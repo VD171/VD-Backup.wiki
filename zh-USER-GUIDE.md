@@ -357,7 +357,7 @@ SSAID 是每个应用的 `ANDROID_ID` - 一个某些应用会读取的设备级�
 
 每个加密备份都附带一份 **RECOVERY** 说明，内含适用于 Windows、macOS 和 Linux 的确切可复制
 粘贴命令。完整的分步工具包请参见
-[`../module/etc/RECOVERY.md`](../module/etc/RECOVERY.md)。
+[`../module/etc/RECOVERY.md`](zh-RECOVERY)。
 
 请注意 SELinux 上下文、uid/gid 和模式存储在 tar 内部，只有在你于 Android 上恢复时才会被正确
 重新应用 - 在 PC 上你仍会得到你的全部文件，只是不会强制 Android 特有的所有权。
@@ -370,7 +370,7 @@ VDBackup 的构建不仅对人友好，也对 AI 助手和智能体友好。WebU
 SSAID 保持选用，变更性操作保持需确认且被审计）。
 
 如果你想让助手替你运行备份和恢复，把它指向
-[`AI-AGENTS.md`](AI-AGENTS.md)，其中记录了完整的控制面：命令约定、每个动词及其参数和返回值，
+[`AI-AGENTS.md`](zh-AI-AGENTS)，其中记录了完整的控制面：命令约定、每个动词及其参数和返回值，
 以及智能体必须遵守的安全规则。
 
 ## 13. Troubleshooting and FAQ
@@ -410,4 +410,4 @@ SSAID 保持选用，变更性操作保持需确认且被审计）。
 
 ---
 
-*本文档由 Claude (Anthropic) 生成，并由 VD171 维护。欢迎提出修正与改进 - 参见 [CONTRIBUTING.md](../CONTRIBUTING.md)。*
+*本文档由 Claude (Anthropic) 生成，并由 VD171 维护。欢迎提出修正与改进 - 参见 [CONTRIBUTING.md](zh-CONTRIBUTING)。*

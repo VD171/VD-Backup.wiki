@@ -11,7 +11,7 @@ dove si trovano le cose e le poche convenzioni che seguiamo.
 
 VDBackup è un **modulo WebUI per KernelSU/APatch/Magisk**: script shell + una
 WebUI in vanilla JS + binari statici per ABI. Nessuna app è richiesta per le funzionalità principali. Vedi
-[ARCHITECTURE.md](ARCHITECTURE.md) e [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](it-ARCHITECTURE) e [docs/FILE-STRUCTURE.md](it-FILE-STRUCTURE).
 
 È il **successore** aperto e root-native di **Swift Backup, Neo-Backup e
 Android-DataBackup** - l'unione delle loro funzionalità sotto AGPLv3, con l'importazione dei backup
@@ -23,10 +23,10 @@ Gli assistenti e gli agenti IA sono qui contributori di prima classe, non un rip
 
 - Il progetto è costruito per essere leggibile dalle macchine: ogni verbo di `helper.sh` stampa un singolo
   oggetto JSON, il motore è pura shell POSIX e la disposizione dei file è documentata in
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](it-FILE-STRUCTURE).
 - Un agente può amministrare **ogni** contenuto e azione del modulo in modo headless attraverso
   quell'API JSON - l'intera superficie di controllo, i verbi e le protezioni di sicurezza sono in
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](it-AI-AGENTS).
 - Le patch assistite da IA vengono riviste e accettate alle stesse condizioni di qualsiasi altra - per
   correttezza, chiarezza e le convenzioni qui sotto, non per chi (o cosa) le ha scritte.
 - Se guidi VDBackup da un agente, usa l'output JSON di `helper.sh` come
@@ -69,7 +69,7 @@ Gli assistenti e gli agenti IA sono qui contributori di prima classe, non un rip
 
 - Mantieni le PR focalizzate. Descrivi cosa e perché.
 - Firma i tuoi commit (DCO): `git commit -s` (aggiunge `Signed-off-by:`).
-- La CI deve restare verde. Sii gentile nelle revisioni - vedi [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- La CI deve restare verde. Sii gentile nelle revisioni - vedi [CODE_OF_CONDUCT.md](it-CODE_OF_CONDUCT).
 
 ## Buone prime issue
 

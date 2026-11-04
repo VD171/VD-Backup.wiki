@@ -12,7 +12,7 @@ giữ cho các cuộc thảo luận mang tính kỹ thuật và xây dựng.
 - Giúp đỡ người mới; ai cũng từng là người mới.
 
 Hành vi không thể chấp nhận có thể được báo cáo riêng cho người bảo trì (xem
-[SECURITY.md](SECURITY.md) để biết cách liên hệ). Người bảo trì có thể gỡ bỏ các bình luận, commit,
+[SECURITY.md](vi-SECURITY) để biết cách liên hệ). Người bảo trì có thể gỡ bỏ các bình luận, commit,
 issue và đóng góp vi phạm quy tắc này, và có thể cấm những người tái phạm.
 
 Đây là một bản điều chỉnh cô đọng, phù hợp với dự án, theo tinh thần của Contributor

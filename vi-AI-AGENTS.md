@@ -143,9 +143,9 @@ cục bộ không bao giờ bị chặn.
 - Hãy coi đầu ra JSON là nguồn sự thật; kiểm tra `ok`/`code`, thăm dò `progress`, và đưa ra các
   mã `ERR_*` thay vì đoán.
 
-Xem [ARCHITECTURE.md](../ARCHITECTURE.md) và
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) để biết các chi tiết nội bộ.
+Xem [ARCHITECTURE.md](vi-ARCHITECTURE) và
+[FILE-STRUCTURE.md](vi-FILE-STRUCTURE) để biết các chi tiết nội bộ.
 
 ---
 
-*Tài liệu này được tạo với Claude (Anthropic) và được VD171 duy trì. Hoan nghênh các chỉnh sửa và cải tiến - xem [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Tài liệu này được tạo với Claude (Anthropic) và được VD171 duy trì. Hoan nghênh các chỉnh sửa và cải tiến - xem [CONTRIBUTING.md](vi-CONTRIBUTING).*

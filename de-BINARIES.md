@@ -78,5 +78,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Melden
 
 Wenn eine mitgelieferte Datei nicht zu ihrer erfassten Quelle passt, behandeln Sie es als
-Sicherheitsproblem und melden Sie es (siehe [SECURITY.md](SECURITY.md)). Genau diese Art von
+Sicherheitsproblem und melden Sie es (siehe [SECURITY.md](de-SECURITY)). Genau diese Art von
 Abweichung soll dieses Manifest sichtbar machen.

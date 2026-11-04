@@ -11,7 +11,7 @@ mọi thứ nằm ở đâu và một vài quy ước mà chúng tôi tuân theo
 
 VDBackup là một **module WebUI cho KernelSU/APatch/Magisk**: các script shell + một WebUI
 vanilla-JS + các binary tĩnh theo từng ABI. Không cần ứng dụng nào cho các tính năng cốt lõi. Xem
-[ARCHITECTURE.md](ARCHITECTURE.md) và [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](vi-ARCHITECTURE) và [docs/FILE-STRUCTURE.md](vi-FILE-STRUCTURE).
 
 Đây là bản **kế thừa mở, chạy root-native của Swift Backup, Neo-Backup và
 Android-DataBackup** - sự hợp nhất các tính năng của chúng dưới giấy phép AGPLv3, kèm khả năng nhập
@@ -23,10 +23,10 @@ Các trợ lý và tác nhân AI là những người đóng góp hạng nhất 
 
 - Dự án được xây dựng để máy có thể đọc được: mỗi verb của `helper.sh` in ra một đối tượng
   JSON duy nhất, engine là shell POSIX thuần, và bố cục tập tin được ghi lại trong
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](vi-FILE-STRUCTURE).
 - Một tác nhân có thể quản trị **mọi** nội dung và hành động của module theo kiểu headless thông qua
   API JSON đó - toàn bộ bề mặt điều khiển, các verb và các thanh chắn an toàn nằm trong
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](vi-AI-AGENTS).
 - Các bản vá có AI hỗ trợ được xét duyệt và chấp nhận theo cùng điều kiện như bất kỳ bản vá nào khác - theo
   tính đúng đắn, sự rõ ràng và các quy ước bên dưới, không phải theo ai (hay cái gì) đã viết chúng.
 - Nếu bạn điều khiển VDBackup từ một tác nhân, hãy dùng đầu ra JSON của `helper.sh` làm
@@ -69,7 +69,7 @@ Các trợ lý và tác nhân AI là những người đóng góp hạng nhất 
 
 - Giữ PR tập trung. Mô tả cái gì và vì sao.
 - Ký nhận (sign off) các commit của bạn (DCO): `git commit -s` (thêm `Signed-off-by:`).
-- CI phải luôn xanh. Hãy tử tế trong các lần review - xem [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- CI phải luôn xanh. Hãy tử tế trong các lần review - xem [CODE_OF_CONDUCT.md](vi-CODE_OF_CONDUCT).
 
 ## Các issue tốt để bắt đầu
 

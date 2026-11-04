@@ -143,9 +143,9 @@ Lokální cíle nejsou nikdy omezeny.
 - Považujte JSON výstup za zdroj pravdy; kontrolujte `ok`/`code`, dotazujte se na `progress`,
   a vynášejte `ERR_*` kódy místo hádání.
 
-Viz [ARCHITECTURE.md](../ARCHITECTURE.md) a
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) pro vnitřnosti.
+Viz [ARCHITECTURE.md](cs-ARCHITECTURE) a
+[FILE-STRUCTURE.md](cs-FILE-STRUCTURE) pro vnitřnosti.
 
 ---
 
-*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je spravována VD171. Opravy a vylepšení jsou vítány - viz [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je spravována VD171. Opravy a vylepšení jsou vítány - viz [CONTRIBUTING.md](cs-CONTRIBUTING).*

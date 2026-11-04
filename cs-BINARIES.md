@@ -74,5 +74,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Hlášení
 
 Pokud některý dodaný soubor neodpovídá svému zaznamenanému zdroji, považujte to za bezpečnostní
-problém a nahlaste jej (viz [SECURITY.md](SECURITY.md)). To je přesně ten druh nesrovnalosti, který tento
+problém a nahlaste jej (viz [SECURITY.md](cs-SECURITY)). To je přesně ten druh nesrovnalosti, který tento
 manifest existuje proto, aby jej učinil viditelným.

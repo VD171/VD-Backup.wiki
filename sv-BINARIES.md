@@ -77,5 +77,5 @@ sh /data/adb/modules/vdbackup/helper.sh provenance '' | jq .
 ## Rapportering
 
 Om någon levererad fil inte matchar sin registrerade källa, behandla det som ett säkerhetsproblem och
-rapportera det (se [SECURITY.md](SECURITY.md)). Det är precis den sorts avvikelse som detta
+rapportera det (se [SECURITY.md](sv-SECURITY)). Det är precis den sorts avvikelse som detta
 manifest finns till för att göra synlig.

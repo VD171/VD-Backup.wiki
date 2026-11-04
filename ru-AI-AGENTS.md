@@ -143,9 +143,9 @@ token) или опциональное приложение-компаньон (
 - Считайте вывод JSON источником истины; проверяйте `ok`/`code`, опрашивайте `progress`,
   и выводите коды `ERR_*` вместо того, чтобы гадать.
 
-См. [ARCHITECTURE.md](../ARCHITECTURE.md) и
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) для внутренних деталей.
+См. [ARCHITECTURE.md](ru-ARCHITECTURE) и
+[FILE-STRUCTURE.md](ru-FILE-STRUCTURE) для внутренних деталей.
 
 ---
 
-*Эта документация была сгенерирована с помощью Claude (Anthropic) и сопровождается VD171. Исправления и улучшения приветствуются - см. [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*Эта документация была сгенерирована с помощью Claude (Anthropic) и сопровождается VD171. Исправления и улучшения приветствуются - см. [CONTRIBUTING.md](ru-CONTRIBUTING).*

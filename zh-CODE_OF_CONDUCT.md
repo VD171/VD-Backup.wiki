@@ -12,7 +12,7 @@
 - 帮助新人；每个人都曾是新手。
 
 不可接受的行为可以私下向维护者报告（联系方式见
-[SECURITY.md](SECURITY.md)）。维护者可以删除违反本准则的评论、提交、
+[SECURITY.md](zh-SECURITY)）。维护者可以删除违反本准则的评论、提交、
 issue 和贡献，并可以封禁屡次违规者。
 
 这是对 Contributor Covenant 精神的一个浓缩的、适合本项目的改编。

@@ -12,7 +12,7 @@ mantieni le discussioni tecniche e costruttive.
 - Aiuta i nuovi arrivati; tutti sono stati nuovi una volta.
 
 I comportamenti inaccettabili possono essere segnalati privatamente al manutentore (vedi
-[SECURITY.md](SECURITY.md) per i contatti). I manutentori possono rimuovere commenti, commit,
+[SECURITY.md](it-SECURITY) per i contatti). I manutentori possono rimuovere commenti, commit,
 issue e contributi che violano questo codice, e possono bandire i trasgressori recidivi.
 
 Questo è un adattamento condensato e appropriato al progetto dello spirito del Contributor

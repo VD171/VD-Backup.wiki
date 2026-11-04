@@ -12,7 +12,7 @@ jaga diskusi tetap teknis dan konstruktif.
 - Bantu pendatang baru; semua orang pernah menjadi baru.
 
 Perilaku yang tidak dapat diterima dapat dilaporkan secara pribadi kepada maintainer (lihat
-[SECURITY.md](SECURITY.md) untuk kontak). Maintainer boleh menghapus komentar, commit,
+[SECURITY.md](in-SECURITY) untuk kontak). Maintainer boleh menghapus komentar, commit,
 issue dan kontribusi yang melanggar kode ini, dan boleh memblokir pelanggar berulang.
 
 Ini adalah adaptasi ringkas dan sesuai-proyek dari semangat Contributor

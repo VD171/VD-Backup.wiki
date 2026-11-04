@@ -144,9 +144,9 @@ Local destinations are never gated.
 - Treat the JSON output as the source of truth; check `ok`/`code`, poll `progress`,
   and surface `ERR_*` codes rather than guessing.
 
-See [ARCHITECTURE.md](../ARCHITECTURE.md) and
-[FILE-STRUCTURE.md](FILE-STRUCTURE.md) for the internals.
+See [ARCHITECTURE.md](ARCHITECTURE) and
+[FILE-STRUCTURE.md](FILE-STRUCTURE) for the internals.
 
 ---
 
-*This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome - see [CONTRIBUTING.md](../CONTRIBUTING.md).*
+*This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome - see [CONTRIBUTING.md](CONTRIBUTING).*

@@ -11,7 +11,7 @@ dónde vive cada cosa y las pocas convenciones que seguimos.
 
 VDBackup es un **módulo WebUI de KernelSU/APatch/Magisk**: scripts de shell + una WebUI
 en vanilla-JS + binarios estáticos por ABI. No se requiere ninguna aplicación para las funciones principales. Ver
-[ARCHITECTURE.md](ARCHITECTURE.md) y [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](es-ARCHITECTURE) y [docs/FILE-STRUCTURE.md](es-FILE-STRUCTURE).
 
 Es el **sucesor** abierto y root-native de **Swift Backup, Neo-Backup y
 Android-DataBackup** - la unión de sus funciones bajo AGPLv3, con importación de
@@ -23,10 +23,10 @@ Los asistentes y agentes de IA son colaboradores de primera clase aquí, no una 
 
 - El proyecto está construido para ser legible por máquina: cada verbo de `helper.sh` imprime un único
   objeto JSON, el motor es shell POSIX puro, y la disposición de archivos está documentada en
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](es-FILE-STRUCTURE).
 - Un agente puede administrar **todo** el contenido y acción del módulo de forma headless a través de
   esa API JSON - la superficie de control completa, los verbos y las barreras de seguridad están en
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](es-AI-AGENTS).
 - Los parches asistidos por IA se revisan y aceptan en los mismos términos que cualquier otro - por
   corrección, claridad y las convenciones de abajo, no por quién (o qué) los escribió.
 - Si manejas VDBackup desde un agente, usa la salida JSON de `helper.sh` como el
@@ -69,7 +69,7 @@ Los asistentes y agentes de IA son colaboradores de primera clase aquí, no una 
 
 - Mantén los PRs enfocados. Describe qué y por qué.
 - Firma tus commits (DCO): `git commit -s` (añade `Signed-off-by:`).
-- La CI debe permanecer en verde. Sé amable en las revisiones - ver [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- La CI debe permanecer en verde. Sé amable en las revisiones - ver [CODE_OF_CONDUCT.md](es-CODE_OF_CONDUCT).
 
 ## Buenas primeras tareas
 

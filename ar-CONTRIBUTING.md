@@ -11,7 +11,7 @@
 
 VDBackup هو **وحدة WebUI لـ KernelSU/APatch/Magisk**: نصوص صدفية + واجهة
 WebUI بـ vanilla-JS + ملفات تنفيذية ساكنة لكل ABI. لا حاجة إلى تطبيق للميزات الأساسية. انظر
-[ARCHITECTURE.md](ARCHITECTURE.md) و[docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+[ARCHITECTURE.md](ar-ARCHITECTURE) و[docs/FILE-STRUCTURE.md](ar-FILE-STRUCTURE).
 
 إنه **الخليفة** المفتوح والأصيل في صلاحية الجذر لـ **Swift Backup وNeo-Backup و
 Android-DataBackup** - اتحاد ميزاتها تحت رخصة AGPLv3، مع استيراد
@@ -23,10 +23,10 @@ Android-DataBackup** - اتحاد ميزاتها تحت رخصة AGPLv3، مع �
 
 - بُني المشروع ليكون قابلا للقراءة آليا: كل فعل في `helper.sh` يطبع كائن
   JSON واحدا، والمحرك صدفة POSIX خالصة، وتخطيط الملفات موثق في
-  [docs/FILE-STRUCTURE.md](docs/FILE-STRUCTURE.md).
+  [docs/FILE-STRUCTURE.md](ar-FILE-STRUCTURE).
 - يستطيع الوكيل أن يدير **كل** محتوى وفعل في الوحدة بلا واجهة من خلال
   واجهة JSON تلك - سطح التحكم الكامل والأفعال وحواجز الأمان موجودة في
-  [docs/AI-AGENTS.md](docs/AI-AGENTS.md).
+  [docs/AI-AGENTS.md](ar-AI-AGENTS).
 - تُراجع الرقع المدعومة بالذكاء الاصطناعي وتُقبل بالشروط ذاتها كأي رقعة أخرى - بحسب
   الصحة والوضوح والأعراف أدناه، لا بحسب من (أو ما) كتبها.
 - إذا كنت تقود VDBackup من وكيل، فاستخدم مخرجات JSON لـ `helper.sh`
@@ -69,7 +69,7 @@ Android-DataBackup** - اتحاد ميزاتها تحت رخصة AGPLv3، مع �
 
 - أبقِ طلبات السحب مركزة. صِف ما ولماذا.
 - وقّع التزاماتك (DCO): `git commit -s` (يضيف `Signed-off-by:`).
-- يجب أن تبقى CI خضراء. كن لطيفا في المراجعات - انظر [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- يجب أن تبقى CI خضراء. كن لطيفا في المراجعات - انظر [CODE_OF_CONDUCT.md](ar-CODE_OF_CONDUCT).
 
 ## مسائل أولى جيدة
 
