@@ -85,3 +85,5 @@ Nói ngắn gọn: bất cứ thứ gì VDBackup từng ghi, mọi VDBackup tron
 Về thiết kế kỹ thuật đầy đủ (định dạng kho lưu trữ, lược đồ siêu dữ liệu, các pipeline, mã hóa,
 đích đến, trình nhập) những người bảo trì giữ các ghi chú thiết kế chi tiết; tệp này là
 bản tổng quan hướng tới người đóng góp.
+
+*Tài liệu này được tạo với Claude (Anthropic) và được VD171 duy trì. Hoan nghênh các chỉnh sửa và cải tiến - xem [CONTRIBUTING.md](vi-CONTRIBUTING).*

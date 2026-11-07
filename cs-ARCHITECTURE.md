@@ -85,3 +85,5 @@ povolena; nové schopnosti se přidávají za `format_version` a nová, přidáv
 Pro úplný technický návrh (formát archivu, schéma metadat, pipeline, kryptografie,
 cíle, importéry) udržují správci podrobné návrhové poznámky; tento soubor je přehled
 určený přispěvatelům.
+
+*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je spravována VD171. Opravy a vylepšení jsou vítány - viz [CONTRIBUTING.md](cs-CONTRIBUTING).*

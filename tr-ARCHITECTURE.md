@@ -85,3 +85,5 @@ yasaktır; yeni yetenekler `format_version` ve yeni, eklenen alanların arkasın
 Tam teknik tasarım için (arşiv biçimi, üst veri şeması, pipeline'lar, kripto,
 hedefler, içe aktarıcılar) bakımcılar ayrıntılı tasarım notları tutar; bu dosya,
 katkıda bulunanlara yönelik genel bakıştır.
+
+*Bu belge Claude (Anthropic) ile oluşturuldu ve VD171 tarafından sürdürülüyor. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır - bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).*

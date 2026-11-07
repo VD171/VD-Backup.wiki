@@ -85,3 +85,5 @@ allowed; new capabilities are added behind `format_version` and new, additive fi
 For the full technical design (archive format, metadata schema, pipelines, crypto,
 destinations, importers) the maintainers keep detailed design notes; this file is the
 contributor-facing overview.
+
+*This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome - see [CONTRIBUTING.md](CONTRIBUTING).*

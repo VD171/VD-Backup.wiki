@@ -85,3 +85,5 @@ VDBackup は root WebUI モジュールです。3 つの層で構成されてい
 完全な技術設計(アーカイブフォーマット、メタデータスキーマ、パイプライン、暗号、
 destinations、importers)については、メンテナが詳細な設計ノートを保持しています。このファイルは
 コントリビューター向けの概要です。
+
+*このドキュメントは Claude (Anthropic) で生成され、VD171 が保守しています。訂正や改善を歓迎します - [CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。*

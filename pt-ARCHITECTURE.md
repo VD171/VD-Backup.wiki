@@ -86,3 +86,5 @@ permitido; novas capacidades são adicionadas atrás de `format_version` e de no
 Para o design técnico completo (formato de archive, schema de metadados, pipelines, cripto,
 destinos, importadores) os mantenedores guardam notas de design detalhadas; este arquivo é a
 visão geral voltada aos colaboradores.
+
+*Esta documentação foi gerada com Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas - veja [CONTRIBUTING.md](pt-CONTRIBUTING).*
