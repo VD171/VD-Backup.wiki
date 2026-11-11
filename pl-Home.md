@@ -4,7 +4,7 @@
 
 # VDBackup
 
-Pełna kopia zapasowa i przywracanie aplikacji oraz danych jako root - w całości sterowane przez WebUI.
+Pełna kopia zapasowa i przywracanie aplikacji oraz danych jako root, w całości sterowane przez WebUI.
 
 ## Dokumentacja
 
@@ -13,7 +13,7 @@ Pełna kopia zapasowa i przywracanie aplikacji oraz danych jako root - w całoś
 - [[Architektura|pl-ARCHITECTURE]]
 - [[Struktura plików|pl-FILE-STRUCTURE]]
 - [[Dołączone pliki binarne: pochodzenie i audyt|pl-BINARIES]]
-- [[VDBackup - odzyskiwanie kopii zapasowej na komputerze (Windows / macOS / Linux)|pl-RECOVERY]]
+- [[VDBackup, odzyskiwanie kopii zapasowej na komputerze (Windows / macOS / Linux)|pl-RECOVERY]]
 - [[Changelog|pl-CHANGELOG]]
 - [[Współtworzenie VDBackup|pl-CONTRIBUTING]]
 - [[Kodeks postępowania|pl-CODE_OF_CONDUCT]]

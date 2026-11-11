@@ -4,7 +4,7 @@
 
 # VDBackup
 
-สำรองและกู้คืนแอปและข้อมูลอย่างครบถ้วนในสิทธิ์ root - ควบคุมทั้งหมดผ่าน WebUI.
+สำรองและกู้คืนแอปและข้อมูลอย่างครบถ้วนในสิทธิ์ root, ควบคุมทั้งหมดผ่าน WebUI.
 
 ## เอกสารประกอบ
 
@@ -13,7 +13,7 @@
 - [[สถาปัตยกรรม|th-ARCHITECTURE]]
 - [[โครงสร้างไฟล์|th-FILE-STRUCTURE]]
 - [[ไบนารีที่มาพร้อม: ที่มาและการตรวจสอบ|th-BINARIES]]
-- [[VDBackup - การกู้คืน backup บน PC (Windows / macOS / Linux)|th-RECOVERY]]
+- [[VDBackup, การกู้คืน backup บน PC (Windows / macOS / Linux)|th-RECOVERY]]
 - [[Changelog|th-CHANGELOG]]
 - [[การร่วมพัฒนา VDBackup|th-CONTRIBUTING]]
 - [[จรรยาบรรณ|th-CODE_OF_CONDUCT]]

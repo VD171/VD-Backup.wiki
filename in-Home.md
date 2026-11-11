@@ -4,7 +4,7 @@
 
 # VDBackup
 
-Pencadangan dan pemulihan penuh aplikasi & data sebagai root - sepenuhnya dikendalikan dari sebuah WebUI.
+Pencadangan dan pemulihan penuh aplikasi & data sebagai root, sepenuhnya dikendalikan dari sebuah WebUI.
 
 ## Dokumentasi
 
@@ -13,7 +13,7 @@ Pencadangan dan pemulihan penuh aplikasi & data sebagai root - sepenuhnya dikend
 - [[Arsitektur|in-ARCHITECTURE]]
 - [[Struktur berkas|in-FILE-STRUCTURE]]
 - [[Biner terpaket: asal-usul dan audit|in-BINARIES]]
-- [[VDBackup - memulihkan backup di PC (Windows / macOS / Linux)|in-RECOVERY]]
+- [[VDBackup, memulihkan backup di PC (Windows / macOS / Linux)|in-RECOVERY]]
 - [[Changelog|in-CHANGELOG]]
 - [[Berkontribusi ke VDBackup|in-CONTRIBUTING]]
 - [[Kode Etik|in-CODE_OF_CONDUCT]]

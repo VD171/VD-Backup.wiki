@@ -4,7 +4,7 @@
 
 # VDBackup
 
-Úplné zálohování a obnova aplikací a dat jako root - plně ovládané přes WebUI.
+Úplné zálohování a obnova aplikací a dat jako root, plně ovládané přes WebUI.
 
 ## Dokumentace
 
@@ -13,7 +13,7 @@
 - [[Architektura|cs-ARCHITECTURE]]
 - [[Struktura souborů|cs-FILE-STRUCTURE]]
 - [[Přibalené binární soubory: původ a audit|cs-BINARIES]]
-- [[VDBackup - obnova zálohy na PC (Windows / macOS / Linux)|cs-RECOVERY]]
+- [[VDBackup, obnova zálohy na PC (Windows / macOS / Linux)|cs-RECOVERY]]
 - [[Changelog|cs-CHANGELOG]]
 - [[Přispívání do VDBackup|cs-CONTRIBUTING]]
 - [[Kodex chování|cs-CODE_OF_CONDUCT]]

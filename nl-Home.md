@@ -4,7 +4,7 @@
 
 # VDBackup
 
-Volledige back-up en herstel van apps en gegevens als root - volledig aangestuurd vanuit een WebUI.
+Volledige back-up en herstel van apps en gegevens als root, volledig aangestuurd vanuit een WebUI.
 
 ## Documentatie
 
@@ -13,7 +13,7 @@ Volledige back-up en herstel van apps en gegevens als root - volledig aangestuur
 - [[Architectuur|nl-ARCHITECTURE]]
 - [[Bestandsstructuur|nl-FILE-STRUCTURE]]
 - [[Meegeleverde binaries: herkomst en audit|nl-BINARIES]]
-- [[VDBackup - een backup herstellen op een pc (Windows / macOS / Linux)|nl-RECOVERY]]
+- [[VDBackup, een backup herstellen op een pc (Windows / macOS / Linux)|nl-RECOVERY]]
 - [[Changelog|nl-CHANGELOG]]
 - [[Bijdragen aan VDBackup|nl-CONTRIBUTING]]
 - [[Gedragscode|nl-CODE_OF_CONDUCT]]

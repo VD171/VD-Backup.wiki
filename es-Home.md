@@ -4,7 +4,7 @@
 
 # VDBackup
 
-Copia de seguridad y restauración completas de apps y datos como root - gestionadas por completo desde una WebUI.
+Copia de seguridad y restauración completas de apps y datos como root, gestionadas por completo desde una WebUI.
 
 ## Documentación
 
@@ -13,7 +13,7 @@ Copia de seguridad y restauración completas de apps y datos como root - gestion
 - [[Arquitectura|es-ARCHITECTURE]]
 - [[Estructura de archivos|es-FILE-STRUCTURE]]
 - [[Binarios incluidos: procedencia y auditoría|es-BINARIES]]
-- [[VDBackup - recuperar un backup en un PC (Windows / macOS / Linux)|es-RECOVERY]]
+- [[VDBackup, recuperar un backup en un PC (Windows / macOS / Linux)|es-RECOVERY]]
 - [[Changelog|es-CHANGELOG]]
 - [[Contribuir a VDBackup|es-CONTRIBUTING]]
 - [[Código de conducta|es-CODE_OF_CONDUCT]]

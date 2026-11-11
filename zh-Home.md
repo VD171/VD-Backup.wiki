@@ -4,7 +4,7 @@
 
 # VDBackup
 
-以 root 身份完整备份和还原应用与数据 - 完全通过 WebUI 操作。
+以 root 身份完整备份和还原应用与数据, 完全通过 WebUI 操作。
 
 ## 文档
 
@@ -13,7 +13,7 @@
 - [[架构|zh-ARCHITECTURE]]
 - [[文件结构|zh-FILE-STRUCTURE]]
 - [[捆绑的二进制文件：来历与审计|zh-BINARIES]]
-- [[VDBackup - 在 PC 上恢复备份（Windows / macOS / Linux）|zh-RECOVERY]]
+- [[VDBackup, 在 PC 上恢复备份（Windows / macOS / Linux）|zh-RECOVERY]]
 - [[更新日志|zh-CHANGELOG]]
 - [[为 VDBackup 做贡献|zh-CONTRIBUTING]]
 - [[行为准则|zh-CODE_OF_CONDUCT]]

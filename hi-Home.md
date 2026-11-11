@@ -4,7 +4,7 @@
 
 # VDBackup
 
-रूट के रूप में पूर्ण ऐप और डेटा बैकअप तथा पुनर्स्थापना - पूरी तरह एक WebUI से संचालित।
+रूट के रूप में पूर्ण ऐप और डेटा बैकअप तथा पुनर्स्थापना, पूरी तरह एक WebUI से संचालित।
 
 ## दस्तावेज़ीकरण
 
@@ -13,7 +13,7 @@
 - [[आर्किटेक्चर|hi-ARCHITECTURE]]
 - [[File structure|hi-FILE-STRUCTURE]]
 - [[बंडल की गई बाइनरी: उद्गम और ऑडिट|hi-BINARIES]]
-- [[VDBackup - एक PC पर एक backup recover करें (Windows / macOS / Linux)|hi-RECOVERY]]
+- [[VDBackup, एक PC पर एक backup recover करें (Windows / macOS / Linux)|hi-RECOVERY]]
 - [[Changelog|hi-CHANGELOG]]
 - [[VDBackup में योगदान|hi-CONTRIBUTING]]
 - [[आचार संहिता|hi-CODE_OF_CONDUCT]]
