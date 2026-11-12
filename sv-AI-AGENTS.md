@@ -373,6 +373,8 @@ detta verb.
 Se [ARCHITECTURE.md](sv-ARCHITECTURE) och
 [FILE-STRUCTURE.md](sv-FILE-STRUCTURE) för interna detaljer.
 
+<!-- doc-footer -->
+
 ---
 
-*Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna, se [CONTRIBUTING.md](sv-CONTRIBUTING).*
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._

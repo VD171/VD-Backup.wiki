@@ -377,6 +377,8 @@ nunca por este verbo.
 Veja [ARCHITECTURE.md](pt-ARCHITECTURE) e
 [FILE-STRUCTURE.md](pt-FILE-STRUCTURE) para os detalhes internos.
 
+<!-- doc-footer -->
+
 ---
 
-*Esta documentação foi gerada com Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas, veja [CONTRIBUTING.md](pt-CONTRIBUTING).*
+> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING)._

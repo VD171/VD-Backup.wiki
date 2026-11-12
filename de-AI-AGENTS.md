@@ -384,6 +384,8 @@ von diesem Verb.
 Siehe [ARCHITECTURE.md](de-ARCHITECTURE) und
 [FILE-STRUCTURE.md](de-FILE-STRUCTURE) für die Interna.
 
+<!-- doc-footer -->
+
 ---
 
-*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen, siehe [CONTRIBUTING.md](de-CONTRIBUTING).*
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

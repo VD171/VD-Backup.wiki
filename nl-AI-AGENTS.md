@@ -381,6 +381,8 @@ nooit door dit werkwoord.
 Zie [ARCHITECTURE.md](nl-ARCHITECTURE) en
 [FILE-STRUCTURE.md](nl-FILE-STRUCTURE) voor de interne werking.
 
+<!-- doc-footer -->
+
 ---
 
-*Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom, zie [CONTRIBUTING.md](nl-CONTRIBUTING).*
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

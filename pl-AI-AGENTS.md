@@ -376,6 +376,8 @@ menedżer roota (KernelSU / APatch / Magisk) poprzez `updateJson` modułu, nigdy
 Zobacz [ARCHITECTURE.md](pl-ARCHITECTURE) i
 [FILE-STRUCTURE.md](pl-FILE-STRUCTURE) dla wewnętrznych szczegółów.
 
+<!-- doc-footer -->
+
 ---
 
-*Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane, zobacz [CONTRIBUTING.md](pl-CONTRIBUTING).*
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._

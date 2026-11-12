@@ -18,4 +18,8 @@ issues et contributions qui enfreignent ce code, et peuvent bannir les récidivi
 Ceci est une adaptation condensée et adaptée au projet de l'esprit du Contributor
 Covenant.
 
-*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues, voir [CONTRIBUTING.md](fr-CONTRIBUTING).*
+<!-- doc-footer -->
+
+---
+
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

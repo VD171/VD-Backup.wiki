@@ -18,3 +18,9 @@
 ## 참고
 
 리뷰어가 알아야 할 사항.
+
+<!-- doc-footer -->
+
+---
+
+> _이 문서는 Claude (Anthropic)로 생성되었으며 VD171이 유지 관리합니다. 수정 및 개선을 환영합니다. [CONTRIBUTING.md](ko-CONTRIBUTING)를 참조하세요._

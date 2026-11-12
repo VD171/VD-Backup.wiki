@@ -376,6 +376,8 @@ verb.
 See [ARCHITECTURE.md](ARCHITECTURE) and
 [FILE-STRUCTURE.md](FILE-STRUCTURE) for the internals.
 
+<!-- doc-footer -->
+
 ---
 
-*This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome, see [CONTRIBUTING.md](CONTRIBUTING).*
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

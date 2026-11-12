@@ -80,4 +80,8 @@ Si un fichier livré ne correspond pas à sa source enregistrée, traitez cela c
 sécurité et signalez-le (voir [SECURITY.md](fr-SECURITY)). C'est exactement le genre d'écart que
 ce manifeste existe pour rendre visible.
 
-*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues, voir [CONTRIBUTING.md](fr-CONTRIBUTING).*
+<!-- doc-footer -->
+
+---
+
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

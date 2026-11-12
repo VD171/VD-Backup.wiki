@@ -361,6 +361,8 @@ VDBackup เอง (ผนึกด้วย SHA-256 พร้อมชุด RE
 ดู [ARCHITECTURE.md](th-ARCHITECTURE) และ
 [FILE-STRUCTURE.md](th-FILE-STRUCTURE) สำหรับรายละเอียดภายใน
 
+<!-- doc-footer -->
+
 ---
 
-*เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและปรับปรุง, ดู [CONTRIBUTING.md](th-CONTRIBUTING)*
+> _เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง ดู [CONTRIBUTING.md](th-CONTRIBUTING)_

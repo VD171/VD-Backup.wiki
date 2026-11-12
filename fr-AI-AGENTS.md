@@ -383,6 +383,8 @@ elle-même est effectuée par votre gestionnaire root (KernelSU / APatch / Magis
 Voir [ARCHITECTURE.md](fr-ARCHITECTURE) et
 [FILE-STRUCTURE.md](fr-FILE-STRUCTURE) pour les détails internes.
 
+<!-- doc-footer -->
+
 ---
 
-*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues, voir [CONTRIBUTING.md](fr-CONTRIBUTING).*
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

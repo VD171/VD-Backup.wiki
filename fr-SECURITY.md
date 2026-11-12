@@ -41,4 +41,8 @@ que possible et vous créditerons si vous le souhaitez.
   avec un SHA-256 enregistré, et le manifeste est embarqué sur l'appareil, de sorte que la charge
   fournie peut être auditée et reproduite. Voir [BINARIES.md](fr-BINARIES).
 
-*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues, voir [CONTRIBUTING.md](fr-CONTRIBUTING).*
+<!-- doc-footer -->
+
+---
+
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

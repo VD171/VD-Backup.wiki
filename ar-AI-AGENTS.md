@@ -362,6 +362,8 @@ Mirror، نسخ/استعادة لقطة `restic` البعيدة، استعادة
 انظر [ARCHITECTURE.md](ar-ARCHITECTURE) و
 [FILE-STRUCTURE.md](ar-FILE-STRUCTURE) للاطلاع على التفاصيل الداخلية.
 
+<!-- doc-footer -->
+
 ---
 
-*أُنشئت هذه الوثائق بمساعدة Claude (Anthropic) ويتولى صيانتها VD171. التصحيحات والتحسينات مرحب بها, انظر [CONTRIBUTING.md](ar-CONTRIBUTING).*
+> _تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING)._

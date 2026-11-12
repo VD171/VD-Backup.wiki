@@ -376,6 +376,8 @@ verba ini.
 Lihat [ARCHITECTURE.md](in-ARCHITECTURE) dan
 [FILE-STRUCTURE.md](in-FILE-STRUCTURE) untuk internalnya.
 
+<!-- doc-footer -->
+
 ---
 
-*Dokumentasi ini dihasilkan dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan, lihat [CONTRIBUTING.md](in-CONTRIBUTING).*
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._
