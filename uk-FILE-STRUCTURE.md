@@ -1,0 +1,76 @@
+> **Languages:** [English](FILE-STRUCTURE) · [العربية](FILE-STRUCTURE) · [Čeština](FILE-STRUCTURE) · [Deutsch](FILE-STRUCTURE) · [Español](FILE-STRUCTURE) · [فارسی](FILE-STRUCTURE) · [Français](FILE-STRUCTURE) · [हिन्दी](FILE-STRUCTURE) · [Bahasa Indonesia](FILE-STRUCTURE) · [Italiano](FILE-STRUCTURE) · [日本語](FILE-STRUCTURE) · [한국어](FILE-STRUCTURE) · [Nederlands](FILE-STRUCTURE) · [Polski](FILE-STRUCTURE) · [Português](FILE-STRUCTURE) · [Русский](FILE-STRUCTURE) · [Svenska](FILE-STRUCTURE) · [ไทย](FILE-STRUCTURE) · [Türkçe](FILE-STRUCTURE) · Українська · [Tiếng Việt](FILE-STRUCTURE) · [中文](FILE-STRUCTURE)
+
+---
+
+# Структура файлів
+
+Коментована карта репозиторію, щоб ви знали, з чого почати.
+
+```
+VD-Backup/
+├── module/                         # the flashable module (this IS the zip root)
+│   ├── module.prop                 # id, name, version (v1.0, v1.01...), versionCode, author
+│   ├── customize.sh                # install: guards, seed config, set permissions
+│   ├── service.sh                  # boot hook: waits for boot, starts the scheduler
+│   ├── uninstall.sh                # keeps user data, removes only transient state
+│   ├── sepolicy.rule               # SELinux rules (none needed yet)
+│   ├── update.json                 # in-app updater manifest
+│   ├── scripts/                    # shell backend (dispatcher + detached engine)
+│   │   ├── helper.sh               # WebUI command dispatcher (verb -> JSON)
+│   │   └── worker.sh               # detached backup/restore engine (survives UI close)
+│   ├── META-INF/.../update-binary  # standard installer stub (Magisk/KernelSU/APatch)
+│   ├── bin/<abi>/                  # per-ABI static binaries (tar, zstd, rclone, ...)
+│   │   ├── arm64-v8a/  armeabi-v7a/  x86/  x86_64/
+│   ├── etc/                        # notify.sh, authorize-landing.html (OAuth), RECOVERY.md, vdbackup_helper.dex, companion.apk
+│   └── webroot/                    # the WebUI
+│       ├── index.html              # layout (tabs: Apps, Backups, Destinations, Settings)
+│       ├── scripts.js              # app logic + root bridge (execCommand/helper)
+│       ├── i18n.js                 # translation engine (I18N.t / apply / init / set)
+│       ├── styles.css              # dark theme
+│       ├── config.json             # WebUI manifest (title, icon, strict CSP, no network)
+│       ├── assets/                 # logo-icon.svg, logo-wordmark.svg
+│       └── lang/                   # en.js (fallback) + en.json + 20 more <code>.json
+├── README.md + README.<code>.md    # English + the 21 standard languages
+├── CHANGELOG.md                    # English only
+├── CONTRIBUTING.md                 # how to contribute
+├── CODE_OF_CONDUCT.md              # contributor code of conduct
+├── SECURITY.md                     # security policy + how to report
+├── LICENSE                         # GNU AGPL-3.0-or-later
+├── docs/                           # all public docs (expanded below)
+├── tools/screenshots/              # dev harness: renders the WebUI -> docs/screenshots (not shipped)
+└── .github/
+    ├── workflows/ci.yml            # build/sanity on every push & PR
+    ├── workflows/VD-Backup.yml     # manual release (workflow_dispatch)
+    ├── scripts/version.sh          # version bump (v1.0 -> v1.01 ...) + update.json
+    ├── scripts/build_bin.sh        # build the per-ABI static binaries
+    ├── ISSUE_TEMPLATE/             # bug / feature templates
+    └── PULL_REQUEST_TEMPLATE.md
+```
+
+## З чого почати
+
+- **WebUI/UX або переклади:** `module/webroot/` (і `lang/`).
+- **Логіка резервного копіювання/відновлення:** `module/scripts/helper.sh` і `module/scripts/worker.sh`.
+- **Пакування/CI:** `.github/`.
+
+## Документація (docs/)
+
+```
+docs/                               # all public documentation
+├── USER-GUIDE.md                   # end-user guide
+├── ARCHITECTURE.md                 # how VDBackup works internally
+├── FILE-STRUCTURE.md               # this file
+├── BINARIES.md                     # bundled binaries: origin, version, sha256
+├── AI-AGENTS.md                    # notes for AI agents working on the repo
+├── <code>/                         # 20 translations (ar cs de es fa fr hi in it ja ko nl pl pt ru sv th tr vi zh)
+│   ├── USER-GUIDE.md  ARCHITECTURE.md  FILE-STRUCTURE.md  BINARIES.md  AI-AGENTS.md
+│   ├── CHANGELOG.md  SECURITY.md  CODE_OF_CONDUCT.md  CONTRIBUTING.md
+│   └── RECOVERY.md  bug_report.md  feature_request.md  PULL_REQUEST_TEMPLATE.md
+└── screenshots/<code>/             # generated WebUI screenshots, per language
+```
+
+<!-- doc-footer -->
+
+---
+
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._

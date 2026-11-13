@@ -6,6 +6,29 @@
 
 Tutte le modifiche rilevanti di VDBackup sono documentate qui. Solo in inglese.
 
+## v1.07
+
+Affidabilità:
+
+- Un backup in corso ora esce dal gruppo di processi dell'app, così l'app freezer e il phantom-process killer di Android non possono metterlo in pausa né terminarlo quando mandi l'app in secondo piano o la chiudi. I backup non presidiati e pianificati si completano in modo affidabile, ampliando il lavoro sul processo distaccato della v1.05.
+
+Ripristino:
+
+- Il ripristino dei permessi di un'app ora funziona sulle ROM personalizzate. I permessi di runtime revocati vengono riapplicati per UID, non solo per pacchetto, così le modalità di permesso per UID in stile LineageOS tornano correttamente. Anche la policy di accesso alla rete salvata di un'app ripristinata (il suo consenso a dati mobili e Wi-Fi) viene riapplicata, in entrambi i layout di netpolicy.xml, annidato e piatto, presenti su Android 16 e 17.
+
+Impostazioni:
+
+- Ora puoi scegliere, per singola app, di eseguire il backup e il ripristino anche della sua policy di accesso alla rete.
+- L'esportazione delle impostazioni, e qualsiasi backup cifrato, ora falliscono con un messaggio chiaro e specifico quando la cifratura non può essere eseguita su questo dispositivo, invece di un errore di trasferimento generico. L'app segnala anche la disponibilità della cifratura al caricamento.
+
+Interfaccia:
+
+- Trascinare il cursore della scala dell'interfaccia nelle Impostazioni non passa più a un'altra scheda.
+
+Lingue:
+
+- Aggiunto l'ucraino, portando l'interfaccia e la documentazione a 22 lingue.
+
 ## v1.06
 
 Ripristino:

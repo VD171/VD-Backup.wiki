@@ -291,6 +291,22 @@
 - [[tr-bug_report]]
 - [[tr-feature_request]]
 
+## uk
+
+- [[uk-AI-AGENTS]]
+- [[uk-ARCHITECTURE]]
+- [[uk-BINARIES]]
+- [[uk-CHANGELOG]]
+- [[uk-CODE_OF_CONDUCT]]
+- [[uk-CONTRIBUTING]]
+- [[uk-FILE-STRUCTURE]]
+- [[uk-PULL_REQUEST_TEMPLATE]]
+- [[uk-RECOVERY]]
+- [[uk-SECURITY]]
+- [[uk-USER-GUIDE]]
+- [[uk-bug_report]]
+- [[uk-feature_request]]
+
 ## vi
 
 - [[vi-AI-AGENTS]]
