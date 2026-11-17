@@ -22,3 +22,9 @@ root 権限によるアプリとデータの完全なバックアップと復元
 すべての言語: [[Languages]]
 
 > このウィキはリポジトリの docs/ フォルダーから生成されます。
+
+<!-- doc-footer -->
+
+---
+
+> _このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正や改善を歓迎します。[CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。_

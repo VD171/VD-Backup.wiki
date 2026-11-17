@@ -22,3 +22,9 @@ Pencadangan dan pemulihan penuh aplikasi & data sebagai root, sepenuhnya dikenda
 Semua bahasa: [[Languages]]
 
 > Wiki ini dihasilkan dari folder docs/ di repositori.
+
+<!-- doc-footer -->
+
+---
+
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._

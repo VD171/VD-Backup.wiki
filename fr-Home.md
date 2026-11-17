@@ -22,3 +22,9 @@ Sauvegarde et restauration complètes des applis et des données en root, pilot�
 Toutes les langues: [[Languages]]
 
 > Ce wiki est généré à partir du dossier docs/ du dépôt.
+
+<!-- doc-footer -->
+
+---
+
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

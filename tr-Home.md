@@ -22,3 +22,9 @@ Root ile tam uygulama ve veri yedekleme ve geri yükleme, tamamen bir WebUI üze
 Tüm diller: [[Languages]]
 
 > Bu viki, deponun docs/ klasöründen oluşturulur.
+
+<!-- doc-footer -->
+
+---
+
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

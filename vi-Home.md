@@ -22,3 +22,9 @@ Sao lưu và khôi phục đầy đủ ứng dụng và dữ liệu với quyề
 Tất cả ngôn ngữ: [[Languages]]
 
 > Wiki này được tạo từ thư mục docs/ trong kho lưu trữ.
+
+<!-- doc-footer -->
+
+---
+
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

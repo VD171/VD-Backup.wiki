@@ -22,3 +22,9 @@ Copia de seguridad y restauración completas de apps y datos como root, gestiona
 Todos los idiomas: [[Languages]]
 
 > Esta wiki se genera a partir de la carpeta docs/ del repositorio.
+
+<!-- doc-footer -->
+
+---
+
+> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING)._

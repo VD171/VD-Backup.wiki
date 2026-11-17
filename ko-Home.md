@@ -22,3 +22,9 @@ root 권한으로 앱과 데이터를 완전하게 백업하고 복원, 모든 �
 모든 언어: [[Languages]]
 
 > 이 위키는 저장소의 docs/ 폴더에서 생성됩니다.
+
+<!-- doc-footer -->
+
+---
+
+> _이 문서는 Claude (Anthropic)로 생성되었으며 VD171이 유지 관리합니다. 수정 및 개선을 환영합니다. [CONTRIBUTING.md](ko-CONTRIBUTING)를 참조하세요._

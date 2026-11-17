@@ -22,3 +22,9 @@ Backup e restauração completos de apps e dados como root, conduzidos inteirame
 Todos os idiomas: [[Languages]]
 
 > Esta wiki é gerada a partir da pasta docs/ do repositório.
+
+<!-- doc-footer -->
+
+---
+
+> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING)._

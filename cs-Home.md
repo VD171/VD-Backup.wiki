@@ -22,3 +22,9 @@
 Všechny jazyky: [[Languages]]
 
 > Tato wiki se generuje ze složky docs/ v repozitáři.
+
+<!-- doc-footer -->
+
+---
+
+> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING)._
