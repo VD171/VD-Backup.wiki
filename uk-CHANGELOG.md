@@ -1,4 +1,4 @@
-> **Languages:** [English](CHANGELOG) · [العربية](CHANGELOG) · [Čeština](CHANGELOG) · [Deutsch](CHANGELOG) · [Español](CHANGELOG) · [فارسی](CHANGELOG) · [Français](CHANGELOG) · [हिन्दी](CHANGELOG) · [Bahasa Indonesia](CHANGELOG) · [Italiano](CHANGELOG) · [日本語](CHANGELOG) · [한국어](CHANGELOG) · [Nederlands](CHANGELOG) · [Polski](CHANGELOG) · [Português](CHANGELOG) · [Русский](CHANGELOG) · [Svenska](CHANGELOG) · [ไทย](CHANGELOG) · [Türkçe](CHANGELOG) · Українська · [Tiếng Việt](CHANGELOG) · [中文](CHANGELOG)
+**Languages:** [English](CHANGELOG) | [العربية](ar-CHANGELOG) | [Čeština](cs-CHANGELOG) | [Deutsch](de-CHANGELOG) | [Español](es-CHANGELOG) | [فارسی](fa-CHANGELOG) | [Français](fr-CHANGELOG) | [हिन्दी](hi-CHANGELOG) | [Bahasa Indonesia](id-CHANGELOG) | [Italiano](it-CHANGELOG) | [日本語](ja-CHANGELOG) | [한국어](ko-CHANGELOG) | [Nederlands](nl-CHANGELOG) | [Polski](pl-CHANGELOG) | [Português](pt-CHANGELOG) | [Русский](ru-CHANGELOG) | [Svenska](sv-CHANGELOG) | [ไทย](th-CHANGELOG) | [Türkçe](tr-CHANGELOG) |  | [Tiếng Việt](vi-CHANGELOG) | [中文](zh-CHANGELOG)
 
 ---
 
@@ -333,4 +333,4 @@ WebUI:
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

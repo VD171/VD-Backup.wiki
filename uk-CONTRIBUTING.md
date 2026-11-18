@@ -1,4 +1,4 @@
-> **Languages:** [English](CONTRIBUTING) · [العربية](CONTRIBUTING) · [Čeština](CONTRIBUTING) · [Deutsch](CONTRIBUTING) · [Español](CONTRIBUTING) · [فارسی](CONTRIBUTING) · [Français](CONTRIBUTING) · [हिन्दी](CONTRIBUTING) · [Bahasa Indonesia](CONTRIBUTING) · [Italiano](CONTRIBUTING) · [日本語](CONTRIBUTING) · [한국어](CONTRIBUTING) · [Nederlands](CONTRIBUTING) · [Polski](CONTRIBUTING) · [Português](CONTRIBUTING) · [Русский](CONTRIBUTING) · [Svenska](CONTRIBUTING) · [ไทย](CONTRIBUTING) · [Türkçe](CONTRIBUTING) · Українська · [Tiếng Việt](CONTRIBUTING) · [中文](CONTRIBUTING)
+**Languages:** [English](CONTRIBUTING) | [العربية](ar-CONTRIBUTING) | [Čeština](cs-CONTRIBUTING) | [Deutsch](de-CONTRIBUTING) | [Español](es-CONTRIBUTING) | [فارسی](fa-CONTRIBUTING) | [Français](fr-CONTRIBUTING) | [हिन्दी](hi-CONTRIBUTING) | [Bahasa Indonesia](id-CONTRIBUTING) | [Italiano](it-CONTRIBUTING) | [日本語](ja-CONTRIBUTING) | [한국어](ko-CONTRIBUTING) | [Nederlands](nl-CONTRIBUTING) | [Polski](pl-CONTRIBUTING) | [Português](pt-CONTRIBUTING) | [Русский](ru-CONTRIBUTING) | [Svenska](sv-CONTRIBUTING) | [ไทย](th-CONTRIBUTING) | [Türkçe](tr-CONTRIBUTING) |  | [Tiếng Việt](vi-CONTRIBUTING) | [中文](zh-CONTRIBUTING)
 
 ---
 
@@ -11,7 +11,7 @@
 
 VDBackup: це **WebUI-модуль для KernelSU/APatch/Magisk**: shell-скрипти + WebUI на
 чистому JS + статичні бінарники для кожного ABI. Для основних функцій застосунок не потрібен. Див.
-[ARCHITECTURE.md](ARCHITECTURE) і [docs/FILE-STRUCTURE.md](FILE-STRUCTURE).
+[ARCHITECTURE.md](uk-ARCHITECTURE) і [docs/FILE-STRUCTURE.md](uk-FILE-STRUCTURE).
 
 Це відкритий, root-native **наступник Swift Backup, Neo-Backup та
 Android-DataBackup**: об'єднання їхніх функцій під ліцензією AGPLv3, з імпортом наявних
@@ -23,16 +23,16 @@ Android-DataBackup**: об'єднання їхніх функцій під лі�
 
 - Проєкт зроблено придатним для читання машинами: кожне дієслово `helper.sh` виводить єдиний
   об'єкт JSON, рушій: це звичайний POSIX shell, а структуру файлів задокументовано в
-  [docs/FILE-STRUCTURE.md](FILE-STRUCTURE).
+  [docs/FILE-STRUCTURE.md](uk-FILE-STRUCTURE).
 - Агент може керувати **кожним** вмістом та дією модуля безголово через
   цей JSON API: повну поверхню керування, дієслова та запобіжники описано в
-  [docs/AI-AGENTS.md](AI-AGENTS).
+  [docs/AI-AGENTS.md](uk-AI-AGENTS).
 - Патчі, створені за допомогою ШІ, рецензуються й приймаються на тих самих умовах, що й будь-які
   інші: за правильністю, ясністю та домовленостями нижче, а не за тим, хто (чи що) їх написав.
 - Якщо ви керуєте VDBackup з агента, використовуйте вивід JSON `helper.sh` як
   контракт; не скрейпте WebUI.
 - Однакова планка для всіх: справжні функції ніколи не послаблюються, секрети та дані пристрою
-  ніколи не потрапляють у репозиторій (див. строгий [.gitignore](.gitignore)), а дії, що
+  ніколи не потрапляють у репозиторій (див. строгий [.gitignore](https://github.com/VD171/VD-Backup/blob/main/.gitignore)), а дії, що
   змінюють стан, лишаються підтвердженими та зафіксованими в аудиті.
 
 ## Налаштування для розробки
@@ -69,7 +69,7 @@ Android-DataBackup**: об'єднання їхніх функцій під лі�
 
 - Тримайте PR сфокусованими. Опишіть, що і чому.
 - Підписуйте свої коміти (DCO): `git commit -s` (додає `Signed-off-by:`).
-- CI має лишатися зеленим. Будьте доброзичливими в рецензіях; див. [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT).
+- CI має лишатися зеленим. Будьте доброзичливими в рецензіях; див. [CODE_OF_CONDUCT.md](uk-CODE_OF_CONDUCT).
 
 ## Гарні перші issue
 
@@ -80,4 +80,4 @@ Android-DataBackup**: об'єднання їхніх функцій під лі�
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

@@ -112,21 +112,21 @@
 - [[hi-bug_report]]
 - [[hi-feature_request]]
 
-## in
+## id
 
-- [[in-AI-AGENTS]]
-- [[in-ARCHITECTURE]]
-- [[in-BINARIES]]
-- [[in-CHANGELOG]]
-- [[in-CODE_OF_CONDUCT]]
-- [[in-CONTRIBUTING]]
-- [[in-FILE-STRUCTURE]]
-- [[in-PULL_REQUEST_TEMPLATE]]
-- [[in-RECOVERY]]
-- [[in-SECURITY]]
-- [[in-USER-GUIDE]]
-- [[in-bug_report]]
-- [[in-feature_request]]
+- [[id-AI-AGENTS]]
+- [[id-ARCHITECTURE]]
+- [[id-BINARIES]]
+- [[id-CHANGELOG]]
+- [[id-CODE_OF_CONDUCT]]
+- [[id-CONTRIBUTING]]
+- [[id-FILE-STRUCTURE]]
+- [[id-PULL_REQUEST_TEMPLATE]]
+- [[id-RECOVERY]]
+- [[id-SECURITY]]
+- [[id-USER-GUIDE]]
+- [[id-bug_report]]
+- [[id-feature_request]]
 
 ## it
 

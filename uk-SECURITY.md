@@ -1,4 +1,4 @@
-> **Languages:** [English](SECURITY) · [العربية](SECURITY) · [Čeština](SECURITY) · [Deutsch](SECURITY) · [Español](SECURITY) · [فارسی](SECURITY) · [Français](SECURITY) · [हिन्दी](SECURITY) · [Bahasa Indonesia](SECURITY) · [Italiano](SECURITY) · [日本語](SECURITY) · [한국어](SECURITY) · [Nederlands](SECURITY) · [Polski](SECURITY) · [Português](SECURITY) · [Русский](SECURITY) · [Svenska](SECURITY) · [ไทย](SECURITY) · [Türkçe](SECURITY) · Українська · [Tiếng Việt](SECURITY) · [中文](SECURITY)
+**Languages:** [English](SECURITY) | [العربية](ar-SECURITY) | [Čeština](cs-SECURITY) | [Deutsch](de-SECURITY) | [Español](es-SECURITY) | [فارسی](fa-SECURITY) | [Français](fr-SECURITY) | [हिन्दी](hi-SECURITY) | [Bahasa Indonesia](id-SECURITY) | [Italiano](it-SECURITY) | [日本語](ja-SECURITY) | [한국어](ko-SECURITY) | [Nederlands](nl-SECURITY) | [Polski](pl-SECURITY) | [Português](pt-SECURITY) | [Русский](ru-SECURITY) | [Svenska](sv-SECURITY) | [ไทย](th-SECURITY) | [Türkçe](tr-SECURITY) |  | [Tiếng Việt](vi-SECURITY) | [中文](zh-SECURITY)
 
 ---
 
@@ -38,10 +38,10 @@ VDBackup працює з правами root і обробляє ваші дан
   відхиляється, і жоден файл не розпаковується, доки весь архів не пройде перевірку.
 - Кожен попередньо зібраний бінарник і бібліотека простежуються до зафіксованого публічного upstream із
   записаним SHA-256, а маніфест постачається на пристрої, тож вбудований вміст можна
-  перевірити й відтворити. Див. [BINARIES.md](BINARIES).
+  перевірити й відтворити. Див. [BINARIES.md](uk-BINARIES).
 
 <!-- doc-footer -->
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

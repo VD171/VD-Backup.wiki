@@ -1,4 +1,4 @@
-> **Languages:** [English](RECOVERY) · [العربية](RECOVERY) · [Čeština](RECOVERY) · [Deutsch](RECOVERY) · [Español](RECOVERY) · [فارسی](RECOVERY) · [Français](RECOVERY) · [हिन्दी](RECOVERY) · [Bahasa Indonesia](RECOVERY) · [Italiano](RECOVERY) · [日本語](RECOVERY) · [한국어](RECOVERY) · [Nederlands](RECOVERY) · [Polski](RECOVERY) · [Português](RECOVERY) · [Русский](RECOVERY) · [Svenska](RECOVERY) · [ไทย](RECOVERY) · [Türkçe](RECOVERY) · Українська · [Tiếng Việt](RECOVERY) · [中文](RECOVERY)
+**Languages:** [English](RECOVERY) | [العربية](ar-RECOVERY) | [Čeština](cs-RECOVERY) | [Deutsch](de-RECOVERY) | [Español](es-RECOVERY) | [فارسی](fa-RECOVERY) | [Français](fr-RECOVERY) | [हिन्दी](hi-RECOVERY) | [Bahasa Indonesia](id-RECOVERY) | [Italiano](it-RECOVERY) | [日本語](ja-RECOVERY) | [한국어](ko-RECOVERY) | [Nederlands](nl-RECOVERY) | [Polski](pl-RECOVERY) | [Português](pt-RECOVERY) | [Русский](ru-RECOVERY) | [Svenska](sv-RECOVERY) | [ไทย](th-RECOVERY) | [Türkçe](tr-RECOVERY) |  | [Tiếng Việt](vi-RECOVERY) | [中文](zh-RECOVERY)
 
 ---
 
@@ -73,4 +73,4 @@ zstd -d base.apk.zst            # -> base.apk  (звичайний встано�
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._
