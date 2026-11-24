@@ -1,4 +1,4 @@
-**Languages:** [English](bug_report) | [العربية](ar-bug_report) | [Čeština](cs-bug_report) | [Deutsch](de-bug_report) | [Español](es-bug_report) | [فارسی](fa-bug_report) | [Français](fr-bug_report) | हिन्दी | [Bahasa Indonesia](id-bug_report) | [Italiano](it-bug_report) | [日本語](ja-bug_report) | [한국어](ko-bug_report) | [Nederlands](nl-bug_report) | [Polski](pl-bug_report) | [Português](pt-bug_report) | [Русский](ru-bug_report) | [Svenska](sv-bug_report) | [ไทย](th-bug_report) | [Türkçe](tr-bug_report) | [](uk-bug_report) | [Tiếng Việt](vi-bug_report) | [中文](zh-bug_report)
+**Languages:** [English](bug_report) | [العربية](ar-bug_report) | [Čeština](cs-bug_report) | [Deutsch](de-bug_report) | [Español](es-bug_report) | [فارسی](fa-bug_report) | [Français](fr-bug_report) | हिन्दी | [Bahasa Indonesia](id-bug_report) | [Italiano](it-bug_report) | [日本語](ja-bug_report) | [한국어](ko-bug_report) | [Nederlands](nl-bug_report) | [Polski](pl-bug_report) | [Português](pt-bug_report) | [Русский](ru-bug_report) | [Svenska](sv-bug_report) | [ไทย](th-bug_report) | [Türkçe](tr-bug_report) | [Українська](uk-bug_report) | [Tiếng Việt](vi-bug_report) | [中文](zh-bug_report)
 
 ---
 
