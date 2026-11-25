@@ -14,7 +14,7 @@ Fullständig säkerhetskopiering och återställning av appar och data som root,
 - [[Filstruktur|sv-FILE-STRUCTURE]]
 - [[Medföljande binärer: ursprung och granskning|sv-BINARIES]]
 - [[VDBackup, återskapa en säkerhetskopia på en PC (Windows / macOS / Linux)|sv-RECOVERY]]
-- [[Ändringslogg|sv-CHANGELOG]]
+- [[CHANGELOG|sv-CHANGELOG]]
 - [[Bidra till VDBackup|sv-CONTRIBUTING]]
 - [[Uppförandekod|sv-CODE_OF_CONDUCT]]
 - [[Säkerhetspolicy|sv-SECURITY]]

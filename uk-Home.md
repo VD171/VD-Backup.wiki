@@ -14,7 +14,7 @@
 - [[Структура файлів|uk-FILE-STRUCTURE]]
 - [[Вбудовані бінарники: походження та аудит|uk-BINARIES]]
 - [[VDBackup: відновлення резервної копії на ПК (Windows / macOS / Linux)|uk-RECOVERY]]
-- [[Changelog|uk-CHANGELOG]]
+- [[CHANGELOG|uk-CHANGELOG]]
 - [[Внесок у VDBackup|uk-CONTRIBUTING]]
 - [[Кодекс поведінки|uk-CODE_OF_CONDUCT]]
 - [[Політика безпеки|uk-SECURITY]]

@@ -14,7 +14,7 @@ Sauvegarde et restauration complètes des applis et des données en root, pilot�
 - [[Structure des fichiers|fr-FILE-STRUCTURE]]
 - [[Binaires inclus : provenance et audit|fr-BINARIES]]
 - [[VDBackup, récupérer un backup sur un PC (Windows / macOS / Linux)|fr-RECOVERY]]
-- [[Changelog|fr-CHANGELOG]]
+- [[CHANGELOG|fr-CHANGELOG]]
 - [[Contribuer à VDBackup|fr-CONTRIBUTING]]
 - [[Code de conduite|fr-CODE_OF_CONDUCT]]
 - [[Politique de sécurité|fr-SECURITY]]

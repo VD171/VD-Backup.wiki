@@ -14,7 +14,7 @@
 - [[File structure|hi-FILE-STRUCTURE]]
 - [[बंडल की गई बाइनरी: उद्गम और ऑडिट|hi-BINARIES]]
 - [[VDBackup, एक PC पर एक backup recover करें (Windows / macOS / Linux)|hi-RECOVERY]]
-- [[Changelog|hi-CHANGELOG]]
+- [[CHANGELOG|hi-CHANGELOG]]
 - [[VDBackup में योगदान|hi-CONTRIBUTING]]
 - [[आचार संहिता|hi-CODE_OF_CONDUCT]]
 - [[सुरक्षा नीति|hi-SECURITY]]

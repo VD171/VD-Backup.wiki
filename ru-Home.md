@@ -14,7 +14,7 @@
 - [[Структура файлов|ru-FILE-STRUCTURE]]
 - [[Встроенные двоичные файлы: происхождение и аудит|ru-BINARIES]]
 - [[VDBackup, восстановление резервной копии на ПК (Windows / macOS / Linux)|ru-RECOVERY]]
-- [[Журнал изменений|ru-CHANGELOG]]
+- [[CHANGELOG|ru-CHANGELOG]]
 - [[Вклад в VDBackup|ru-CONTRIBUTING]]
 - [[Кодекс поведения|ru-CODE_OF_CONDUCT]]
 - [[Политика безопасности|ru-SECURITY]]

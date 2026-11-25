@@ -14,7 +14,7 @@ Volledige back-up en herstel van apps en gegevens als root, volledig aangestuurd
 - [[Bestandsstructuur|nl-FILE-STRUCTURE]]
 - [[Meegeleverde binaries: herkomst en audit|nl-BINARIES]]
 - [[VDBackup, een backup herstellen op een pc (Windows / macOS / Linux)|nl-RECOVERY]]
-- [[Changelog|nl-CHANGELOG]]
+- [[CHANGELOG|nl-CHANGELOG]]
 - [[Bijdragen aan VDBackup|nl-CONTRIBUTING]]
 - [[Gedragscode|nl-CODE_OF_CONDUCT]]
 - [[Beveiligingsbeleid|nl-SECURITY]]

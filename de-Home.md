@@ -14,7 +14,7 @@ Vollständiges Sichern und Wiederherstellen von Apps und Daten als root, komplet
 - [[Dateistruktur|de-FILE-STRUCTURE]]
 - [[Mitgelieferte Binärdateien: Herkunft und Prüfung|de-BINARIES]]
 - [[VDBackup, ein Backup auf einem PC wiederherstellen (Windows / macOS / Linux)|de-RECOVERY]]
-- [[Changelog|de-CHANGELOG]]
+- [[CHANGELOG|de-CHANGELOG]]
 - [[Zu VDBackup beitragen|de-CONTRIBUTING]]
 - [[Verhaltenskodex|de-CODE_OF_CONDUCT]]
 - [[Sicherheitsrichtlinie|de-SECURITY]]

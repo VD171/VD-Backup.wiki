@@ -14,7 +14,7 @@ root 권한으로 앱과 데이터를 완전하게 백업하고 복원, 모든 �
 - [[파일 구조|ko-FILE-STRUCTURE]]
 - [[번들 바이너리: 출처와 감사|ko-BINARIES]]
 - [[VDBackup, PC에서 백업 복구하기 (Windows / macOS / Linux)|ko-RECOVERY]]
-- [[변경 이력|ko-CHANGELOG]]
+- [[CHANGELOG|ko-CHANGELOG]]
 - [[VDBackup에 기여하기|ko-CONTRIBUTING]]
 - [[행동 강령|ko-CODE_OF_CONDUCT]]
 - [[보안 정책|ko-SECURITY]]

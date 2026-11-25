@@ -14,7 +14,7 @@ Pencadangan dan pemulihan penuh aplikasi & data sebagai root, sepenuhnya dikenda
 - [[Struktur berkas|id-FILE-STRUCTURE]]
 - [[Biner terpaket: asal-usul dan audit|id-BINARIES]]
 - [[VDBackup, memulihkan backup di PC (Windows / macOS / Linux)|id-RECOVERY]]
-- [[Changelog|id-CHANGELOG]]
+- [[CHANGELOG|id-CHANGELOG]]
 - [[Berkontribusi ke VDBackup|id-CONTRIBUTING]]
 - [[Kode Etik|id-CODE_OF_CONDUCT]]
 - [[Kebijakan Keamanan|id-SECURITY]]

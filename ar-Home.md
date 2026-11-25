@@ -14,7 +14,7 @@
 - [[بنية الملفات|ar-FILE-STRUCTURE]]
 - [[الملفات الثنائية المضمّنة: المصدر والتدقيق|ar-BINARIES]]
 - [[VDBackup, استرداد نسخة احتياطية على حاسوب شخصي (Windows / macOS / Linux)|ar-RECOVERY]]
-- [[سجل التغييرات|ar-CHANGELOG]]
+- [[CHANGELOG|ar-CHANGELOG]]
 - [[المساهمة في VDBackup|ar-CONTRIBUTING]]
 - [[مدونة السلوك|ar-CODE_OF_CONDUCT]]
 - [[سياسة الأمان|ar-SECURITY]]

@@ -14,7 +14,7 @@ Root ile tam uygulama ve veri yedekleme ve geri yükleme, tamamen bir WebUI üze
 - [[Dosya yapısı|tr-FILE-STRUCTURE]]
 - [[Paketlenmiş ikili dosyalar: köken ve denetim|tr-BINARIES]]
 - [[VDBackup, bir yedeği bir PC'de kurtarma (Windows / macOS / Linux)|tr-RECOVERY]]
-- [[Değişiklik Günlüğü|tr-CHANGELOG]]
+- [[CHANGELOG|tr-CHANGELOG]]
 - [[VDBackup'a katkıda bulunma|tr-CONTRIBUTING]]
 - [[Davranış Kuralları|tr-CODE_OF_CONDUCT]]
 - [[Güvenlik Politikası|tr-SECURITY]]

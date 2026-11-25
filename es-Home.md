@@ -14,7 +14,7 @@ Copia de seguridad y restauración completas de apps y datos como root, gestiona
 - [[Estructura de archivos|es-FILE-STRUCTURE]]
 - [[Binarios incluidos: procedencia y auditoría|es-BINARIES]]
 - [[VDBackup, recuperar un backup en un PC (Windows / macOS / Linux)|es-RECOVERY]]
-- [[Changelog|es-CHANGELOG]]
+- [[CHANGELOG|es-CHANGELOG]]
 - [[Contribuir a VDBackup|es-CONTRIBUTING]]
 - [[Código de conducta|es-CODE_OF_CONDUCT]]
 - [[Política de seguridad|es-SECURITY]]

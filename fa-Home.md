@@ -14,7 +14,7 @@
 - [[ساختار فایل|fa-FILE-STRUCTURE]]
 - [[باینری‌های همراه: منشأ و ممیزی|fa-BINARIES]]
 - [[VDBackup, بازیابی یک بکاپ روی یک کامپیوتر (ویندوز / مک‌او‌اس / لینوکس)|fa-RECOVERY]]
-- [[تغییرنگار|fa-CHANGELOG]]
+- [[CHANGELOG|fa-CHANGELOG]]
 - [[مشارکت در VDBackup|fa-CONTRIBUTING]]
 - [[منشور رفتار|fa-CODE_OF_CONDUCT]]
 - [[سیاست امنیتی|fa-SECURITY]]

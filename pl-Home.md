@@ -14,7 +14,7 @@ Pełna kopia zapasowa i przywracanie aplikacji oraz danych jako root, w całośc
 - [[Struktura plików|pl-FILE-STRUCTURE]]
 - [[Dołączone pliki binarne: pochodzenie i audyt|pl-BINARIES]]
 - [[VDBackup, odzyskiwanie kopii zapasowej na komputerze (Windows / macOS / Linux)|pl-RECOVERY]]
-- [[Changelog|pl-CHANGELOG]]
+- [[CHANGELOG|pl-CHANGELOG]]
 - [[Współtworzenie VDBackup|pl-CONTRIBUTING]]
 - [[Kodeks postępowania|pl-CODE_OF_CONDUCT]]
 - [[Polityka bezpieczeństwa|pl-SECURITY]]

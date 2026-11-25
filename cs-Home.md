@@ -14,7 +14,7 @@
 - [[Struktura souborů|cs-FILE-STRUCTURE]]
 - [[Přibalené binární soubory: původ a audit|cs-BINARIES]]
 - [[VDBackup, obnova zálohy na PC (Windows / macOS / Linux)|cs-RECOVERY]]
-- [[Changelog|cs-CHANGELOG]]
+- [[CHANGELOG|cs-CHANGELOG]]
 - [[Přispívání do VDBackup|cs-CONTRIBUTING]]
 - [[Kodex chování|cs-CODE_OF_CONDUCT]]
 - [[Bezpečnostní zásady|cs-SECURITY]]

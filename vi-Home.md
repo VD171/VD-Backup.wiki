@@ -14,7 +14,7 @@ Sao lưu và khôi phục đầy đủ ứng dụng và dữ liệu với quyề
 - [[Cấu trúc tập tin|vi-FILE-STRUCTURE]]
 - [[Tệp nhị phân đi kèm: nguồn gốc và kiểm toán|vi-BINARIES]]
 - [[VDBackup, khôi phục một bản backup trên PC (Windows / macOS / Linux)|vi-RECOVERY]]
-- [[Nhật ký thay đổi|vi-CHANGELOG]]
+- [[CHANGELOG|vi-CHANGELOG]]
 - [[Đóng góp cho VDBackup|vi-CONTRIBUTING]]
 - [[Quy tắc ứng xử|vi-CODE_OF_CONDUCT]]
 - [[Chính sách bảo mật|vi-SECURITY]]

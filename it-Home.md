@@ -14,7 +14,7 @@ Backup e ripristino completi di app e dati come root, gestiti interamente da una
 - [[Struttura dei file|it-FILE-STRUCTURE]]
 - [[Binari inclusi: provenienza e audit|it-BINARIES]]
 - [[VDBackup, recuperare un backup su un PC (Windows / macOS / Linux)|it-RECOVERY]]
-- [[Changelog|it-CHANGELOG]]
+- [[CHANGELOG|it-CHANGELOG]]
 - [[Contribuire a VDBackup|it-CONTRIBUTING]]
 - [[Codice di condotta|it-CODE_OF_CONDUCT]]
 - [[Politica di sicurezza|it-SECURITY]]

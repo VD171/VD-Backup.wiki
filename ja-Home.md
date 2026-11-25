@@ -14,7 +14,7 @@ root 権限によるアプリとデータの完全なバックアップと復元
 - [[ファイル構造|ja-FILE-STRUCTURE]]
 - [[同梱バイナリ: 来歴と監査|ja-BINARIES]]
 - [[VDBackup, PC でバックアップを復元する（Windows / macOS / Linux）|ja-RECOVERY]]
-- [[Changelog|ja-CHANGELOG]]
+- [[CHANGELOG|ja-CHANGELOG]]
 - [[VDBackup へのコントリビュート|ja-CONTRIBUTING]]
 - [[行動規範|ja-CODE_OF_CONDUCT]]
 - [[セキュリティポリシー|ja-SECURITY]]
