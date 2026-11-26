@@ -4,7 +4,7 @@
 
 # VDBackup
 
-Pencadangan dan pemulihan penuh aplikasi & data sebagai root, sepenuhnya dikendalikan dari sebuah WebUI.
+Pencadangan dan pemulihan penuh aplikasi dan data sebagai root, sepenuhnya dikendalikan dari sebuah WebUI.
 
 ## Dokumentasi
 

@@ -4,7 +4,7 @@
 
 # VDBackup
 
-Full app & data backup and restore as root, driven entirely from a WebUI.
+Full app and data backup and restore as root, driven entirely from a WebUI.
 
 ## Documentation
 
