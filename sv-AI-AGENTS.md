@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](sv-AI-AGENTS) · [العربية](sv-AI-AGENTS) · [Čeština](sv-AI-AGENTS) · [Deutsch](sv-AI-AGENTS) · [Español](sv-AI-AGENTS) · [فارسی](sv-AI-AGENTS) · [Français](sv-AI-AGENTS) · [हिन्दी](sv-AI-AGENTS) · [Bahasa Indonesia](sv-AI-AGENTS) · [Italiano](sv-AI-AGENTS) · [日本語](sv-AI-AGENTS) · [한국어](sv-AI-AGENTS) · [Nederlands](sv-AI-AGENTS) · [Polski](sv-AI-AGENTS) · [Português](sv-AI-AGENTS) · [Русский](sv-AI-AGENTS) · Svenska · [ไทย](sv-AI-AGENTS) · [Türkçe](sv-AI-AGENTS) · [Українська](sv-AI-AGENTS) · [Tiếng Việt](sv-AI-AGENTS) · [中文](sv-AI-AGENTS)
+
+---
+
 # Styra VDBackup från en AI-agent
 
 VDBackup är byggt så att en AI-assistent eller agent kan administrera **varje** innehåll och
@@ -58,7 +86,7 @@ destinationer (`rclone`/`restic`/ssh) kommunicerar med nätverket.
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (återanslut efter återanslutning) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | applista / base64-ikoner i batch |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = metadatan är förseglad; `locked` = krypterad och den här enheten kan inte ens läsa listningsstubben, t.ex. en säkerhetskopia från en annan enhet - den återställs ändå med lösenfrasen) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = metadatan är förseglad; `locked` = krypterad och den här enheten kan inte ens läsa listningsstubben, t.ex. en säkerhetskopia från en annan enhet, den återställs ändå med lösenfrasen) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` anger eller rensar en säkerhetskopias egna namn (`note`) och fria `tags`, lagras i en följefil som följer med säkerhetskopian, sökbar från `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` enhetens Android-användare (fleranvändare). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` underkataloger för en sökväg (mappväljare). |
@@ -78,12 +106,14 @@ destinationer (`rclone`/`restic`/ssh) kommunicerar med nätverket.
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` återställ en sökvägs-säkerhetskopia till dess ursprungliga plats (`confirm` skyddar den, frikopplat) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` en lat nivå av /data/adb-trädet (standard `/data/adb`), för väljaren. |
 | `adb-du` | `{path}` | `{ok,size}` rekursiv byte-storlek för ett /data/adb-delträd, vid behov. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` säkerhetskopierar /data/adb - helt (utelämna `paths`) eller de valda delsökvägarna - med per-fil SELinux-/ägar-trohet, under `.adb/` (frikopplat) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` återställer en /data/adb-säkerhetskopia ÖVER det levande trädet - helt eller valda delsökvägar - med varje fils kontext bevarad (aldrig ett svepande chcon), `confirm` skyddar den (frikopplat) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` säkerhetskopierar /data/adb, helt (utelämna `paths`) eller de valda delsökvägarna, med per-fil SELinux-/ägar-trohet, under `.adb/` (frikopplat) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` återställer en /data/adb-säkerhetskopia ÖVER det levande trädet, helt eller valda delsökvägar, med varje fils kontext bevarad (aldrig ett svepande chcon), `confirm` skyddar den (frikopplat) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` säkerhetskopiorna av /data/adb-filsystemet. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` en säkerhetskopias lagrade utförliga fillista, för återställningsträdets väljare. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | montera en installerad app som en systemapp (systemlös undermodul, live via NoMount annars nästa uppstart) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | montera en installerad app som en systemapp (systemlös undermodul, live via NoMount annars nästa uppstart); `priv:true` serverar den från `/system/priv-app` och skriver dess privapp-permissions-tillåtlista automatiskt |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` en apps live installationskälla och om den är en avslöjare (en systemapp som fortfarande bär en butiksinstallerare); skrivskyddad, samma för varje användare |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` ställ in eller rensa en installerad apps registrerade installationskälla (detached). `clear` får den att se ut som en systemapp, `store` ställer in installeraren och det initierande paketet till Play Store. Paketdatabasen säkerhetskopieras först; tillämpas efter en omstart |
 | `companion-status` / `companion-install` | `{}` | status för Google Drive-companion / installation på begäran |
 | `telegram-check` | `{}` | status för Telegram-sessionen (`user` null = inte inloggad) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | Telegram-inloggning, `sign-in` returnerar `2FA_REQUIRED` om kontot har 2FA och `password` saknas |
@@ -184,6 +214,8 @@ Ett schemajobb väljer **ett** mål och en **åtgärd**:
   "package": "com.example.app",   // en app   (ELLER)
   "packages": ["com.a","com.b"],  // en uppsättning appar   (ELLER)
   "all": true,                    // alla appar, minus listan över uteslutna appar
+  "user": 0,                      // en Android-användare att säkerhetskopiera (standard 0, ägaren)
+  "users": "all",                 // ELLER flera användare: "all" (alla användare vid körning) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -202,6 +234,8 @@ vanliga `mode`/`dest`/`keep`/`items`. Ett `restore`-jobb (`action: "restore"`) �
 målapps **senaste** säkerhetskopia (eller en uttrycklig `ref`) och **skriver över appens nuvarande data
 vid varje körning**: det är avsiktligt och ett tillval, så ställ in det bara på en direkt begäran från
 användaren.
+
+Rikta in dig på användare med antingen `user` (ett enda Android-användar-id, standard 0, ägaren) eller `users`: en array av id:n, eller strängen `"all"` för att täcka varje användare som finns vid körning, så att en arbetsprofil som läggs till senare fortfarande säkerhetskopieras. Jobbet kör en säkerhetskopia per användare; anger du inget av fälten används ägaren (användare 0).
 
 ### Schemaläggningsgrindar
 
@@ -350,7 +384,7 @@ för storleken på en mapp vid behov).
 - Helt eller selektivt i båda ändar: utelämna `paths` för allt, eller skicka de valda delsökvägarna
   (relativa till /data/adb), återställningen tar samma `paths`.
 - **Per-fil-trohet:** arkivet behåller varje fils SELinux-kontext, ägare och xattrs, och återställningen
-  förlitar sig på det - den tillämpar ALDRIG ett svepande `chcon`, vilket skulle platta till /data/adb:s
+  förlitar sig på det, den tillämpar ALDRIG ett svepande `chcon`, vilket skulle platta till /data/adb:s
   heterogena kontexter och bryta root. `adb-restore` extraherar ÖVER det levande trädet, den raderar det
   aldrig.
 - Självreferens: säkerhetskopians egen utdata och modulens staging exkluderas, så en säkerhetskopia

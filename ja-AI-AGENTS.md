@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ja-AI-AGENTS) · [العربية](ja-AI-AGENTS) · [Čeština](ja-AI-AGENTS) · [Deutsch](ja-AI-AGENTS) · [Español](ja-AI-AGENTS) · [فارسی](ja-AI-AGENTS) · [Français](ja-AI-AGENTS) · [हिन्दी](ja-AI-AGENTS) · [Bahasa Indonesia](ja-AI-AGENTS) · [Italiano](ja-AI-AGENTS) · 日本語 · [한국어](ja-AI-AGENTS) · [Nederlands](ja-AI-AGENTS) · [Polski](ja-AI-AGENTS) · [Português](ja-AI-AGENTS) · [Русский](ja-AI-AGENTS) · [Svenska](ja-AI-AGENTS) · [ไทย](ja-AI-AGENTS) · [Türkçe](ja-AI-AGENTS) · [Українська](ja-AI-AGENTS) · [Tiếng Việt](ja-AI-AGENTS) · [中文](ja-AI-AGENTS)
+
+---
+
 # AI エージェントから VDBackup を操作する
 
 VDBackup は、AI アシスタントやエージェントが、人が WebUI を通じて行うのと同じように、モジュールの
@@ -60,7 +88,7 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (再接続後に再アタッチ) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | アプリ一覧 / バッチの base64 アイコン |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}`（`encrypted` = メタデータが封印されている、`locked` = 暗号化されていて、このデバイスでは一覧用スタブすら読めない、例えば別のデバイスからのバックアップ - それでもパスフレーズで復元できます） |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}`（`encrypted` = メタデータが封印されている、`locked` = 暗号化されていて、このデバイスでは一覧用スタブすら読めない、例えば別のデバイスからのバックアップ, それでもパスフレーズで復元できます） |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` バックアップのカスタム名（`note`）と自由な `tags` を設定またはクリアします。バックアップと一緒に移動するサイドカーに保存され、`list-backups` から検索できます。 |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` デバイスの Android ユーザー（マルチユーザー）. |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` パスのサブディレクトリ（フォルダ選択）. |
@@ -80,12 +108,14 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` パス backup を元の場所に復元する (`confirm` がゲートする、detached) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` /data/adb ツリーの 1 つの遅延レベル (デフォルト `/data/adb`)、picker 用。 |
 | `adb-du` | `{path}` | `{ok,size}` /data/adb の 1 つのサブツリーの再帰的なバイトサイズ、オンデマンド。 |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` /data/adb を backup する - 全体 (`paths` を省略) または選択したサブパス - ファイルごとの SELinux/所有者の忠実性を保ち、`.adb/` 配下に (detached) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` /data/adb backup を稼働中のツリーの上に復元する - 全体または選択したサブパス - 各ファイルのコンテキストを保ちつつ (一括 chcon は決してしない), `confirm` がゲートする (detached) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` /data/adb を backup する, 全体 (`paths` を省略) または選択したサブパス, ファイルごとの SELinux/所有者の忠実性を保ち、`.adb/` 配下に (detached) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` /data/adb backup を稼働中のツリーの上に復元する, 全体または選択したサブパス, 各ファイルのコンテキストを保ちつつ (一括 chcon は決してしない), `confirm` がゲートする (detached) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` /data/adb ファイルシステムの backup 群。 |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` backup の保存された詳細なファイル一覧、復元ツリーの picker 用。 |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | インストール済みアプリをシステムアプリとしてマウント (systemless サブモジュール、NoMount でライブ、なければ次回ブート) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | インストール済みアプリをシステムアプリとしてマウント (systemless サブモジュール、NoMount でライブ、なければ次回ブート); `priv:true` は `/system/priv-app` から提供し, privapp-permissions の許可リストを自動的に書き込みます |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` アプリのライブなインストール元と, それが手がかり (tell) かどうか (ストアの installer をまだ保持しているシステムアプリ); 読み取り専用で, すべてのユーザーで同じ |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` インストール済みアプリの記録されたインストール元を設定またはクリアする (detached)。`clear` はシステムアプリのように見せ, `store` は installer と呼び出し元パッケージを Play ストアに設定します。先にパッケージデータベースが backup されます; リブート後に適用 |
 | `companion-status` / `companion-install` | `{}` | Google Drive コンパニオンの状態 / オンデマンドのインストール |
 | `telegram-check` | `{}` | Telegram セッションの状態（`user` が null = 未ログイン） |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | Telegram ログイン。アカウントに 2FA があり `password` がない場合、`sign-in` は `2FA_REQUIRED` を返す |
@@ -187,6 +217,8 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
   "package": "com.example.app",   // 単一のアプリ   (または)
   "packages": ["com.a","com.b"],  // アプリの集合   (または)
   "all": true,                    // すべてのアプリ、除外アプリのリストを除く
+  "user": 0,                      // backup する Android ユーザー 1 人 (デフォルト 0, 所有者)
+  "users": "all",                 // または複数のユーザー: "all" (実行時に存在する全ユーザー) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -204,6 +236,11 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 `mode`/`dest`/`keep`/`items` を保ちます。`restore` ジョブ (`action: "restore"`) は各対象アプリの **最新** の
 backup (または明示的な `ref`) を復元し、**実行ごとにアプリの現在のデータを上書き** します, これは意図的で
 オプトインなので、ユーザーの直接の要求があるときにだけ設定してください。
+
+ユーザーは `user` (単一の Android ユーザー id、デフォルト 0, 所有者) か `users` (id の配列、または実行時に存在する
+全ユーザーを対象とする文字列 `"all"`) で指定します。これにより、あとで追加された仕事用プロファイルも引き続き
+backup されます。ジョブはユーザーごとに 1 回ずつ backup を実行します。どちらのフィールドも与えなければ所有者
+(ユーザー 0) を使います。
 
 ### スケジューラのゲーティング
 
@@ -352,7 +389,7 @@ backup / 復元します。遅延ツリー picker で操作します (`adb-list`
 - 両端で全体または選択的: すべてには `paths` を省略し、または選択したサブパスを渡します
   (/data/adb からの相対)。復元は同じ `paths` を取ります。
 - **ファイルごとの忠実性:** アーカイブは各ファイルの SELinux コンテキスト、所有者、xattrs を保持し、
-  復元はそれに依存します - 一括 `chcon` は決して適用しません。それは /data/adb の不均一なコンテキストを
+  復元はそれに依存します, 一括 `chcon` は決して適用しません。それは /data/adb の不均一なコンテキストを
   平坦化し、root を壊してしまいます。`adb-restore` は稼働中のツリーの上に展開します。決して消去しません。
 - 自己参照: backup 自身の出力とモジュールの staging は除外されるため、backup が自分自身を含むことは
   決してありません。

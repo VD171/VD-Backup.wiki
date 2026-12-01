@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](cs-ARCHITECTURE) · [العربية](cs-ARCHITECTURE) · Čeština · [Deutsch](cs-ARCHITECTURE) · [Español](cs-ARCHITECTURE) · [فارسی](cs-ARCHITECTURE) · [Français](cs-ARCHITECTURE) · [हिन्दी](cs-ARCHITECTURE) · [Bahasa Indonesia](cs-ARCHITECTURE) · [Italiano](cs-ARCHITECTURE) · [日本語](cs-ARCHITECTURE) · [한국어](cs-ARCHITECTURE) · [Nederlands](cs-ARCHITECTURE) · [Polski](cs-ARCHITECTURE) · [Português](cs-ARCHITECTURE) · [Русский](cs-ARCHITECTURE) · [Svenska](cs-ARCHITECTURE) · [ไทย](cs-ARCHITECTURE) · [Türkçe](cs-ARCHITECTURE) · [Українська](cs-ARCHITECTURE) · [Tiếng Việt](cs-ARCHITECTURE) · [中文](cs-ARCHITECTURE)
+
+---
+
 # Architektura
 
 VDBackup je rootovací modul WebUI. Má tři vrstvy: **WebUI** (to, co vidíte),
@@ -77,7 +105,7 @@ veřejného vydání dále je příslib níže absolutní:
   šifrován heslovou frází v `manifest.full.age`, takže záloha neuniká žádná metadata
   (oprávnění, název aplikace, velikosti, seznam souborů) nikomu, kdo má jen soubory;
   `manifest.json` zůstává jako malý necitlivý ukazatel, takže každá cesta typu "zde je
-  uložena záloha" stále funguje. Drobný výpisový stub je uchováván dvakrát - šifrovaný
+  uložena záloha" stále funguje. Drobný výpisový stub je uchováván dvakrát, šifrovaný
   klíčem zařízení (WebUI vypisuje rychle bez heslové fráze) a heslovou frází (záloha
   přesunutá na jiné zařízení tam zůstane vypsatelná). Adresář si ponechává svůj název
   `<package>/<timestamp>`, takže balíček je to jediné, co cesta stále prozrazuje; vše

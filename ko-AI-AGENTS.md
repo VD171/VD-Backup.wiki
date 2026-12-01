@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ko-AI-AGENTS) · [العربية](ko-AI-AGENTS) · [Čeština](ko-AI-AGENTS) · [Deutsch](ko-AI-AGENTS) · [Español](ko-AI-AGENTS) · [فارسی](ko-AI-AGENTS) · [Français](ko-AI-AGENTS) · [हिन्दी](ko-AI-AGENTS) · [Bahasa Indonesia](ko-AI-AGENTS) · [Italiano](ko-AI-AGENTS) · [日本語](ko-AI-AGENTS) · 한국어 · [Nederlands](ko-AI-AGENTS) · [Polski](ko-AI-AGENTS) · [Português](ko-AI-AGENTS) · [Русский](ko-AI-AGENTS) · [Svenska](ko-AI-AGENTS) · [ไทย](ko-AI-AGENTS) · [Türkçe](ko-AI-AGENTS) · [Українська](ko-AI-AGENTS) · [Tiếng Việt](ko-AI-AGENTS) · [中文](ko-AI-AGENTS)
+
+---
+
 # AI 에이전트에서 VDBackup 구동하기
 
 VDBackup은 AI 어시스턴트나 에이전트가 사람이 WebUI로 하는 것과 똑같이, 모듈의 **모든**
@@ -58,7 +86,7 @@ SSH-to-root 설정)을 통해 그 명령을 실행하세요. 모듈은 바이너
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (재연결 후 다시 붙기) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | 앱 목록 / 일괄 base64 아이콘 |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = 메타데이터가 봉인됨, `locked` = 암호화되어 있고 이 기기가 목록 스텁조차 읽을 수 없음, 예: 다른 기기에서 온 백업 - 그래도 암호문으로 복원됩니다) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = 메타데이터가 봉인됨, `locked` = 암호화되어 있고 이 기기가 목록 스텁조차 읽을 수 없음, 예: 다른 기기에서 온 백업, 그래도 암호문으로 복원됩니다) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` 백업의 사용자 지정 이름(`note`)과 자유 `tags`를 설정하거나 지웁니다. 백업과 함께 이동하는 사이드카에 저장되며 `list-backups`에서 검색할 수 있습니다. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` 기기의 Android 사용자(멀티 유저). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` 경로의 하위 디렉터리(폴더 선택기). |
@@ -78,12 +106,14 @@ SSH-to-root 설정)을 통해 그 명령을 실행하세요. 모듈은 바이너
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` 경로 백업을 원래 위치로 복원 (`confirm`이 이를 막음, detached) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` /data/adb 트리의 한 지연 레벨 (기본 `/data/adb`), 선택기용. |
 | `adb-du` | `{path}` | `{ok,size}` /data/adb 하위 트리 하나의 재귀적 바이트 크기, 요청 시. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` /data/adb 백업 - 전체 (`paths` 생략) 또는 선택한 하위 경로 - 파일별 SELinux/소유자 충실도로, `.adb/` 아래 (detached) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` /data/adb 백업을 살아 있는 트리 위에 복원 - 전체 또는 선택한 하위 경로 - 각 파일의 컨텍스트를 유지하며 (전면적 chcon은 절대 아님), `confirm`이 이를 막음 (detached) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` /data/adb 백업, 전체 (`paths` 생략) 또는 선택한 하위 경로, 파일별 SELinux/소유자 충실도로, `.adb/` 아래 (detached) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` /data/adb 백업을 살아 있는 트리 위에 복원, 전체 또는 선택한 하위 경로, 각 파일의 컨텍스트를 유지하며 (전면적 chcon은 절대 아님), `confirm`이 이를 막음 (detached) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` /data/adb 파일 시스템 백업. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` 백업의 저장된 상세 파일 목록, 복원 트리 선택기용. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | 설치된 앱을 시스템 앱으로 마운트 (시스템리스 서브모듈, NoMount로 라이브, 아니면 다음 부팅 시) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | 설치된 앱을 시스템 앱으로 마운트 (시스템리스 서브모듈, NoMount로 라이브, 아니면 다음 부팅 시); `priv:true`는 `/system/priv-app`에서 제공하고 privapp-permissions 허용 목록을 자동으로 기록합니다 |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` 앱의 실시간 설치 출처와 그것이 단서인지 여부(여전히 스토어 설치자를 지닌 시스템 앱); 읽기 전용이며 모든 사용자에게 동일 |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` 설치된 앱의 기록된 설치 출처를 설정하거나 지웁니다 (detached). `clear`는 시스템 앱처럼 보이게 만들고, `store`는 installer와 초기 패키지를 Play Store로 설정합니다. 패키지 데이터베이스가 먼저 백업됩니다; 재부팅 후에 적용 |
 | `companion-status` / `companion-install` | `{}` | Google Drive 컴패니언 상태 / 온디맨드 설치 |
 | `telegram-check` | `{}` | Telegram 세션 상태 (`user`가 null = 미로그인) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | Telegram 로그인, 계정에 2FA가 있고 `password`가 없으면 `sign-in`이 `2FA_REQUIRED` 반환 |
@@ -183,6 +213,8 @@ config에서, 설치 시점에 installer를 Play Store로 설정)와 `"deep_spoo
   "package": "com.example.app",   // 단일 앱   (또는)
   "packages": ["com.a","com.b"],  // 앱 집합   (또는)
   "all": true,                    // 모든 앱, 제외 앱 목록 제외
+  "user": 0,                      // 백업할 Android 사용자 1명 (기본값 0, 소유자)
+  "users": "all",                 // 또는 여러 사용자: "all" (실행 시점의 모든 사용자) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -200,6 +232,10 @@ config에서, 설치 시점에 installer를 Play Store로 설정)와 `"deep_spoo
 `mode`/`dest`/`keep`/`items`를 유지합니다. `restore` 작업(`action: "restore"`)은 각 대상 앱의
 **가장 최근** 백업(또는 명시적 `ref`)을 복원하며 **매 실행마다 앱의 현재 데이터를 덮어씁니다** -
 이는 의도적이고 옵트인이므로, 사용자의 직접 요청이 있을 때만 설정하세요.
+
+사용자는 `user`(단일 Android 사용자 id, 기본값 0, 소유자) 또는 `users`(id의 배열, 또는 실행 시점에 존재하는
+모든 사용자를 포함하는 문자열 `"all"`)로 지정합니다. 그래서 나중에 추가된 직장 프로필도 여전히 백업됩니다.
+작업은 사용자마다 한 번씩 백업을 실행하며, 두 필드 중 어느 것도 주지 않으면 소유자(사용자 0)를 사용합니다.
 
 ### 스케줄러 게이팅
 
@@ -343,7 +379,7 @@ Mirror 복원)은 먼저 활성 전송 수단을 확인하고, 일치하지 않�
 - 양쪽 끝에서 전체 또는 선택적: 모든 것에는 `paths`를 생략하거나, 선택한 하위 경로를 전달합니다
   (/data/adb 기준 상대). 복원은 동일한 `paths`를 취합니다.
 - **파일별 충실도:** 아카이브는 각 파일의 SELinux 컨텍스트, 소유자, xattrs를 보존하며, 복원은
-  그것에 의존합니다 - 전면적 `chcon`을 절대 적용하지 않습니다. 그것은 /data/adb의 이질적인
+  그것에 의존합니다, 전면적 `chcon`을 절대 적용하지 않습니다. 그것은 /data/adb의 이질적인
   컨텍스트를 평탄화하고 root를 망가뜨립니다. `adb-restore`는 살아 있는 트리 위에 추출합니다, 결코
   지우지 않습니다.
 - 자기 참조: 백업 자신의 출력과 모듈의 staging은 제외되므로, 백업이 자기 자신을 포함하는 일은

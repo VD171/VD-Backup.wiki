@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](cs-AI-AGENTS) · [العربية](cs-AI-AGENTS) · Čeština · [Deutsch](cs-AI-AGENTS) · [Español](cs-AI-AGENTS) · [فارسی](cs-AI-AGENTS) · [Français](cs-AI-AGENTS) · [हिन्दी](cs-AI-AGENTS) · [Bahasa Indonesia](cs-AI-AGENTS) · [Italiano](cs-AI-AGENTS) · [日本語](cs-AI-AGENTS) · [한국어](cs-AI-AGENTS) · [Nederlands](cs-AI-AGENTS) · [Polski](cs-AI-AGENTS) · [Português](cs-AI-AGENTS) · [Русский](cs-AI-AGENTS) · [Svenska](cs-AI-AGENTS) · [ไทย](cs-AI-AGENTS) · [Türkçe](cs-AI-AGENTS) · [Українська](cs-AI-AGENTS) · [Tiếng Việt](cs-AI-AGENTS) · [中文](cs-AI-AGENTS)
+
+---
+
 # Ovládání VDBackup z AI agenta
 
 VDBackup je navržen tak, aby AI asistent nebo agent mohl spravovat **veškerý** obsah a
@@ -58,7 +86,7 @@ cíle (`rclone`/`restic`/ssh) komunikují se sítí.
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (znovupřipojení po opětovném připojení) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | seznam aplikací / dávkové base64 ikony |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = metadata jsou zapečetěná; `locked` = šifrovaná a toto zařízení nedokáže přečíst ani výpisový stub, např. záloha z jiného zařízení - stále se obnoví s heslovou frází) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = metadata jsou zapečetěná; `locked` = šifrovaná a toto zařízení nedokáže přečíst ani výpisový stub, např. záloha z jiného zařízení, stále se obnoví s heslovou frází) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` nastaví nebo zruší vlastní název zálohy (`note`) a volné `tags`, uloženo v průvodním souboru, který cestuje se zálohou, prohledatelné z `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` uživatelé Androidu v zařízení (více uživatelů). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` podadresáře cesty (výběr složky). |
@@ -78,12 +106,14 @@ cíle (`rclone`/`restic`/ssh) komunikují se sítí.
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` obnoví zálohu cesty na její původní umístění (`confirm` to chrání, oddělené) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` jedna líná úroveň stromu /data/adb (výchozí `/data/adb`), pro výběr. |
 | `adb-du` | `{path}` | `{ok,size}` rekurzivní velikost v bajtech jednoho podstromu /data/adb, na vyžádání. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` zálohuje /data/adb - celé (vynechte `paths`) nebo zvolené pod-cesty - s věrností SELinux/vlastníka po souborech, pod `.adb/` (oddělené) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` obnoví zálohu /data/adb PŘES živý strom - celý nebo zvolené pod-cesty - se zachováním kontextu každého souboru (nikdy plošný chcon), `confirm` to chrání (oddělené) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` zálohuje /data/adb, celé (vynechte `paths`) nebo zvolené pod-cesty, s věrností SELinux/vlastníka po souborech, pod `.adb/` (oddělené) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` obnoví zálohu /data/adb PŘES živý strom, celý nebo zvolené pod-cesty, se zachováním kontextu každého souboru (nikdy plošný chcon), `confirm` to chrání (oddělené) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` zálohy souborového systému /data/adb. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` uložený podrobný výpis souborů zálohy, pro výběr stromu obnovy. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | připojí nainstalovanou aplikaci jako systémovou (bezsystémový podmodul, živě přes NoMount, jinak při příštím bootu) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | připojí nainstalovanou aplikaci jako systémovou (bezsystémový podmodul, živě přes NoMount, jinak při příštím bootu); `priv:true` jej podává z `/system/priv-app` a automaticky zapíše jeho seznam povolení privapp-permissions |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` živý zdroj instalace aplikace a zda je prozrazujícím znakem (systémová aplikace stále nesoucí instalátor obchodu); jen pro čtení, stejné pro každého uživatele |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` nastaví nebo vymaže zaznamenaný zdroj instalace nainstalované aplikace (detached). `clear` způsobí, že vypadá jako systémová aplikace, `store` nastaví instalátor a iniciující balíček na Play Store. Databáze balíčků se nejprve zálohuje; projeví se po restartu |
 | `companion-status` / `companion-install` | `{}` | stav společníka Google Drive / instalace na vyžádání |
 | `telegram-check` | `{}` | stav relace Telegramu (`user` null = nepřihlášen) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | přihlášení k Telegramu, `sign-in` vrací `2FA_REQUIRED`, pokud účet má 2FA a chybí `password` |
@@ -184,6 +214,8 @@ Naplánovaná úloha volí **jeden** cíl a jednu **akci**:
   "package": "com.example.app",   // jedna aplikace   (NEBO)
   "packages": ["com.a","com.b"],  // sada aplikací   (NEBO)
   "all": true,                    // všechny aplikace, bez seznamu vyloučených aplikací
+  "user": 0,                      // jeden uživatel Androidu k záloze (výchozí 0, vlastník)
+  "users": "all",                 // NEBO více uživatelů: "all" (každý uživatel v době běhu) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -202,6 +234,11 @@ ponechává obvyklé `mode`/`dest`/`keep`/`items`. Úloha `restore` (`action: "r
 **nejnovější** zálohu každé cílové aplikace (nebo explicitní `ref`) a **přepíše aktuální data
 aplikace při každém běhu**: je záměrná a volitelná, takže ji nastavte jen na přímou žádost
 uživatele.
+
+Cílové uživatele zadejte buď přes `user` (jedno ID uživatele Androidu, výchozí 0, vlastník)
+nebo `users`: pole ID, případně řetězec `"all"` pro pokrytí každého uživatele přítomného
+v době běhu, takže pracovní profil přidaný později se stále zálohuje. Úloha spustí jednu
+zálohu na uživatele; nezadáte-li ani jedno pole, použije se vlastník (uživatel 0).
 
 ### Brány plánovače
 
@@ -350,7 +387,7 @@ pro velikost složky na vyžádání).
 - Celé nebo výběrové na obou koncích: vynechte `paths` pro vše, nebo předejte zvolené pod-cesty
   (relativní k /data/adb), obnova bere stejné `paths`.
 - **Věrnost po souborech:** archiv zachovává kontext SELinux, vlastníka a xattrs každého souboru a
-  obnova se na to spoléhá - NIKDY neaplikuje plošný `chcon`, který by zploštil heterogenní
+  obnova se na to spoléhá, NIKDY neaplikuje plošný `chcon`, který by zploštil heterogenní
   kontexty /data/adb a rozbil root. `adb-restore` rozbaluje PŘES živý strom, nikdy jej nemaže.
 - Sebereference: vlastní výstup zálohy a staging modulu jsou vyloučeny, takže záloha nikdy
   neobsahuje sebe sama.

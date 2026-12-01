@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](zh-FILE-STRUCTURE) · [العربية](zh-FILE-STRUCTURE) · [Čeština](zh-FILE-STRUCTURE) · [Deutsch](zh-FILE-STRUCTURE) · [Español](zh-FILE-STRUCTURE) · [فارسی](zh-FILE-STRUCTURE) · [Français](zh-FILE-STRUCTURE) · [हिन्दी](zh-FILE-STRUCTURE) · [Bahasa Indonesia](zh-FILE-STRUCTURE) · [Italiano](zh-FILE-STRUCTURE) · [日本語](zh-FILE-STRUCTURE) · [한국어](zh-FILE-STRUCTURE) · [Nederlands](zh-FILE-STRUCTURE) · [Polski](zh-FILE-STRUCTURE) · [Português](zh-FILE-STRUCTURE) · [Русский](zh-FILE-STRUCTURE) · [Svenska](zh-FILE-STRUCTURE) · [ไทย](zh-FILE-STRUCTURE) · [Türkçe](zh-FILE-STRUCTURE) · [Українська](zh-FILE-STRUCTURE) · [Tiếng Việt](zh-FILE-STRUCTURE) · 中文
+
+---
+
 # 文件结构
 
 一份带注释的仓库地图，让你知道从哪里开始。

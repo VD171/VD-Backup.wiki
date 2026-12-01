@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](nl-AI-AGENTS) · [العربية](nl-AI-AGENTS) · [Čeština](nl-AI-AGENTS) · [Deutsch](nl-AI-AGENTS) · [Español](nl-AI-AGENTS) · [فارسی](nl-AI-AGENTS) · [Français](nl-AI-AGENTS) · [हिन्दी](nl-AI-AGENTS) · [Bahasa Indonesia](nl-AI-AGENTS) · [Italiano](nl-AI-AGENTS) · [日本語](nl-AI-AGENTS) · [한국어](nl-AI-AGENTS) · Nederlands · [Polski](nl-AI-AGENTS) · [Português](nl-AI-AGENTS) · [Русский](nl-AI-AGENTS) · [Svenska](nl-AI-AGENTS) · [ไทย](nl-AI-AGENTS) · [Türkçe](nl-AI-AGENTS) · [Українська](nl-AI-AGENTS) · [Tiếng Việt](nl-AI-AGENTS) · [中文](nl-AI-AGENTS)
+
+---
+
 # VDBackup aansturen vanuit een AI-agent
 
 VDBackup is zo gebouwd dat een AI-assistent of -agent **elke** inhoud en actie van de
@@ -58,7 +86,7 @@ backup/restore, alleen cloudbestemmingen (`rclone`/`restic`/ssh) praten met het 
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (opnieuw aanhaken na herverbinden) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | app-lijst / batch base64-pictogrammen |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = de metadata is verzegeld; `locked` = versleuteld en dit apparaat kan zelfs de listing-stub niet lezen, bv. een backup van een ander apparaat - het wordt nog steeds hersteld met de wachtwoordzin) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = de metadata is verzegeld; `locked` = versleuteld en dit apparaat kan zelfs de listing-stub niet lezen, bv. een backup van een ander apparaat, het wordt nog steeds hersteld met de wachtwoordzin) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` stelt de eigen naam van een back-up (`note`) en vrije `tags` in of wist ze, opgeslagen in een begeleidend bestand dat met de back-up meereist, doorzoekbaar vanuit `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` Android-gebruikers van het apparaat (multi-user). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` submappen van een pad (mapkiezer). |
@@ -78,12 +106,14 @@ backup/restore, alleen cloudbestemmingen (`rclone`/`restic`/ssh) praten met het 
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` herstel een pad-back-up naar zijn oorspronkelijke locatie (`confirm` schermt het af, losgekoppeld) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` een luie laag van de /data/adb-boom (standaard `/data/adb`), voor de kiezer. |
 | `adb-du` | `{path}` | `{ok,size}` recursieve byte-grootte van een /data/adb-deelboom, op aanvraag. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` maakt een back-up van /data/adb - volledig (laat `paths` weg) of de gekozen sub-paden - met per-bestand SELinux-/eigenaar-trouw, onder `.adb/` (losgekoppeld) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` herstelt een /data/adb-back-up OVER de live boom - volledig of gekozen sub-paden - met behoud van de context van elk bestand (nooit een algemene chcon), `confirm` schermt het af (losgekoppeld) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` maakt een back-up van /data/adb, volledig (laat `paths` weg) of de gekozen sub-paden, met per-bestand SELinux-/eigenaar-trouw, onder `.adb/` (losgekoppeld) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` herstelt een /data/adb-back-up OVER de live boom, volledig of gekozen sub-paden, met behoud van de context van elk bestand (nooit een algemene chcon), `confirm` schermt het af (losgekoppeld) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` de /data/adb-bestandssysteem-back-ups. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` de opgeslagen uitgebreide bestandslijst van een back-up, voor de herstel-boomkiezer. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | koppel een geïnstalleerde app als system-app aan (systemless submodule, live via NoMount anders volgende boot) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | koppel een geïnstalleerde app als system-app aan (systemless submodule, live via NoMount anders volgende boot); `priv:true` serveert hem vanuit `/system/priv-app` en schrijft zijn privapp-permissions-allowlist automatisch weg |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` de live installatiebron van een app en of het een verrader is (een system-app die nog steeds een store-installer draagt); alleen-lezen, voor elke gebruiker gelijk |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` stelt de geregistreerde installatiebron van een geïnstalleerde app in of wist deze (losgekoppeld). `clear` laat hem op een system-app lijken, `store` stelt het installatieprogramma en het initiërende pakket in op de Play Store. De pakketdatabase wordt eerst geback-upt; van kracht na een herstart |
 | `companion-status` / `companion-install` | `{}` | status / on-demand-installatie van de Google Drive-begeleider |
 | `telegram-check` | `{}` | status van de Telegram-sessie (`user` null = niet ingelogd) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | Telegram-login, `sign-in` geeft `2FA_REQUIRED` als het account 2FA heeft en `password` ontbreekt |
@@ -186,6 +216,8 @@ Een geplande taak kiest **één** doel en een **actie**:
   "package": "com.example.app",   // één app   (OF)
   "packages": ["com.a","com.b"],  // een set apps   (OF)
   "all": true,                    // alle apps, minus de uitgesloten-apps-lijst
+  "user": 0,                      // één Android-gebruiker om te back-uppen (standaard 0, de eigenaar)
+  "users": "all",                 // OF meerdere gebruikers: "all" (elke gebruiker op het moment van uitvoeren) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -204,6 +236,11 @@ de gebruikelijke `mode`/`dest`/`keep`/`items`. Een `restore`-taak (`action: "res
 **meest recente** backup van elke doel-app (of een expliciete `ref`) en **overschrijft bij elke run de
 huidige gegevens van de app**: het is bewust en opt-in, dus stel het alleen in op een direct verzoek
 van de gebruiker.
+
+Richt je op gebruikers met ofwel `user` (één Android-gebruikers-id, standaard 0, de eigenaar) of
+`users`: een array van id's, of de tekenreeks `"all"` om elke gebruiker te dekken die op het moment van
+uitvoeren aanwezig is, zodat een later toegevoegd werkprofiel nog steeds wordt geback-upt. De taak draait
+één back-up per gebruiker; geef geen van beide velden en hij gebruikt de eigenaar (gebruiker 0).
 
 ### Scheduler-gating
 
@@ -356,7 +393,7 @@ keer, `adb-du` voor de grootte van een map op aanvraag).
 - Volledig of selectief aan beide kanten: laat `paths` weg voor alles, of geef de gekozen sub-paden
   (relatief aan /data/adb), het herstel neemt dezelfde `paths`.
 - **Per-bestand-trouw:** het archief behoudt de SELinux-context, eigenaar en xattrs van elk bestand, en
-  het herstel vertrouwt daarop - het past NOOIT een algemene `chcon` toe, die de heterogene contexten
+  het herstel vertrouwt daarop, het past NOOIT een algemene `chcon` toe, die de heterogene contexten
   van /data/adb zou platslaan en root zou breken. `adb-restore` extraheert OVER de live boom, het wist
   die nooit.
 - Zelfreferentie: de eigen uitvoer van de back-up en de staging van de module worden uitgesloten, zodat

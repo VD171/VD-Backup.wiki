@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** English · [العربية](AI-AGENTS) · [Čeština](AI-AGENTS) · [Deutsch](AI-AGENTS) · [Español](AI-AGENTS) · [فارسی](AI-AGENTS) · [Français](AI-AGENTS) · [हिन्दी](AI-AGENTS) · [Bahasa Indonesia](AI-AGENTS) · [Italiano](AI-AGENTS) · [日本語](AI-AGENTS) · [한국어](AI-AGENTS) · [Nederlands](AI-AGENTS) · [Polski](AI-AGENTS) · [Português](AI-AGENTS) · [Русский](AI-AGENTS) · [Svenska](AI-AGENTS) · [ไทย](AI-AGENTS) · [Türkçe](AI-AGENTS) · [Українська](AI-AGENTS) · [Tiếng Việt](AI-AGENTS) · [中文](AI-AGENTS)
+
+---
+
 # Driving VDBackup from an AI agent
 
 VDBackup is built so an AI assistant or agent can administer **every** content and
@@ -59,7 +87,7 @@ destinations (`rclone`/`restic`/ssh) talk to the network.
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (reattach after reconnecting) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | app list / batch base64 icons |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = the metadata is sealed; `locked` = encrypted and this device cannot read even the listing stub, e.g. a backup from another device - it still restores with the passphrase) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = the metadata is sealed; `locked` = encrypted and this device cannot read even the listing stub, e.g. a backup from another device, it still restores with the passphrase) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` set or clear a backup's custom name (`note`) and free `tags`, stored in a sidecar that travels with the backup, searchable from `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` the device's Android users (multi-user). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` sub-directories of a path (the folder picker). |
@@ -85,7 +113,9 @@ destinations (`rclone`/`restic`/ssh) talk to the network.
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` the /data/adb filesystem backups. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` a backup's stored verbose file listing, for the restore tree picker. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | mount an installed app as a system app (systemless sub-module, live via NoMount else next boot) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | mount an installed app as a system app (systemless sub-module, live via NoMount else next boot); `priv:true` serves it from `/system/priv-app` and writes its privapp-permissions allowlist automatically |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` an app's live install source and whether it is a tell (a system app still carrying a store installer); read-only, same for every user |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` set or clear an installed app's recorded install source (detached). `clear` makes it look like a system app, `store` sets the installer and initiating package to the Play Store. The package database is backed up first; applies after a reboot |
 | `companion-status` / `companion-install` | `{}` | Google Drive companion status / on-demand install |
 | `telegram-check` | `{}` | `{ok,user,channel}` (a `null` user means not logged in), Telegram session status |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | Telegram login, `sign-in` returns `2FA_REQUIRED` if the account has 2FA and no `password` was given |
@@ -187,6 +217,8 @@ A schedule job picks **one** target and an **action**:
   "package": "com.example.app",   // one app   (OR)
   "packages": ["com.a","com.b"],  // a set of apps   (OR)
   "all": true,                    // all apps, minus the excluded-apps list
+  "user": 0,                      // one Android user to back up (default 0, the owner)
+  "users": "all",                 // OR several users: "all" (every user at run time) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -205,6 +237,11 @@ keeps the usual `mode`/`dest`/`keep`/`items`. A `restore` job (`action: "restore
 restores each target app's **latest** backup (or an explicit `ref`) and **overwrites the
 app's current data on every run**: it is deliberate and opt-in, so set it only on a
 direct user request.
+
+Target **users** with either `user` (a single Android user id, default 0, the owner) or
+`users`: an array of ids, or the string `"all"` to cover every user present at run time, so
+a work profile added later is still backed up. The job runs one backup per user; give neither
+field and it uses the owner (user 0).
 
 ### Scheduler gating
 

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](pl-USER-GUIDE) · [العربية](pl-USER-GUIDE) · [Čeština](pl-USER-GUIDE) · [Deutsch](pl-USER-GUIDE) · [Español](pl-USER-GUIDE) · [فارسی](pl-USER-GUIDE) · [Français](pl-USER-GUIDE) · [हिन्दी](pl-USER-GUIDE) · [Bahasa Indonesia](pl-USER-GUIDE) · [Italiano](pl-USER-GUIDE) · [日本語](pl-USER-GUIDE) · [한국어](pl-USER-GUIDE) · [Nederlands](pl-USER-GUIDE) · Polski · [Português](pl-USER-GUIDE) · [Русский](pl-USER-GUIDE) · [Svenska](pl-USER-GUIDE) · [ไทย](pl-USER-GUIDE) · [Türkçe](pl-USER-GUIDE) · [Українська](pl-USER-GUIDE) · [Tiếng Việt](pl-USER-GUIDE) · [中文](pl-USER-GUIDE)
+
+---
+
 # Przewodnik użytkownika VDBackup
 
 Kompletne, przyjazne przejście przez VDBackup, od instalacji modułu po utworzenie
@@ -137,20 +165,23 @@ Miej to na uwadze z dwóch powodów: kopie zajmują miejsce pod `/sdcard/VDBacku
 
 WebUI jest zorganizowane w kilka zakładek:
 
-- **Home**: przegląd startowy pokazujący liczby twoich kopii (aplikacje, kopie, foldery i zaplanowane zadania) oraz pasek pamięci, ile miejsca zajmują twoje kopie w stosunku do wolnego, ze znaczkami statusu, kopiowaniem hashów i ścieżek do schowka oraz akcją **Check for updates**.
-- **Apps**: lista zainstalowanych aplikacji (użytkownika i systemowych), każda pokazana ze swoją prawdziwą
+- **Home**: przegląd startowy pokazujący liczby twoich kopii (aplikacje, kopie, foldery i zaplanowane zadania) oraz pasek pamięci, ile miejsca zajmują twoje kopie w stosunku do wolnego, ze znaczkami statusu, kopiowaniem hashów i ścieżek do schowka oraz akcją **Sprawdź aktualizacje**.
+- **Aplikacje**: lista zainstalowanych aplikacji (użytkownika i systemowych), każda pokazana ze swoją prawdziwą
   nazwą, nazwą pakietu i ikoną (ikony ładują się leniwie i są cachowane, więc lista
   pozostaje responsywna). Przycisk w wierszu tworzy kopię aplikacji, dotknięcie wiersza otwiera
-  historię kopii tej aplikacji, gdzie możesz przywrócić dowolną wcześniejszą kopię.
-- **Backups**: kopie, które już masz, każda pokazująca nazwę aplikacji w jednej linii i
+  historię kopii tej aplikacji, gdzie możesz przywrócić dowolną wcześniejszą kopię. Listę możesz filtrować
+  według **stanu kopii**, bez kopii, z kopią lub zaktualizowane od ostatniej kopii, a każdy wiersz ma małą
+  odznakę dla swojego stanu, dzięki czemu aplikacje, które wciąż potrzebują kopii, albo świeżej po
+  aktualizacji, łatwo znaleźć.
+- **Kopie**: kopie, które już masz, każda pokazująca nazwę aplikacji w jednej linii i
   pakiet w następnej. Dotknij kopii, aby zobaczyć jej pełne szczegóły (wersja, data, rozmiar,
   dołączone elementy, liczby uprawnień oraz urządzenie, z którego pochodzi). Tu również
   przywracasz, uruchamiasz restore-test, usuwasz kopię lub importujesz kopie z Neo-Backup lub
   Android-DataBackup.
-- **Destinations**: zarządzaj, dokąd trafiają kopie: magazyn lokalny plus dowolne zdalne
+- **Cele**: zarządzaj, dokąd trafiają kopie: magazyn lokalny plus dowolne zdalne
   cele, które dodasz (zobacz [sekcja 7](#7-cele-lokalne-i-zdalne)). Możesz tu
   przetestować cel, zanim na nim polegniesz.
-- **Settings**: przełącznik motywu jasny/ciemny, selektor koloru akcentu (gotowe ustawienia,
+- **Ustawienia**: przełącznik motywu jasny/ciemny, selektor koloru akcentu (gotowe ustawienia,
   własny kolor lub reset), selektor języka (interfejs jest renderowany od prawej do lewej dla
   języka arabskiego i perskiego), suwak skali interfejsu, który przeciągasz, aby przeskalować
   cały interfejs (nagłówek, treść i dolna nawigacja razem) od 85% do 120% (100% jest domyślne), do ekranów o różnej
@@ -159,7 +190,7 @@ WebUI jest zorganizowane w kilka zakładek:
   przesyłów chmurowych (zobacz [sekcja 7](#7-cele-lokalne-i-zdalne)), automatyczna kopia i lista wykluczonych
   aplikacji, opcja źródła instalacji, klucz
   szyfrowania oraz planowanie. Ustawienia wł/wył używają przełączników w stylu Androida.
-- **About**: wersja, linki, projekty siostrzane (See also), manifest audytu dołączonych plików binarnych oraz akcja **Check for updates**, która zgłasza, czy opublikowano nowszą wersję (wraz z jej informacjami o wydaniu). Każdą aktualizację instalujesz przez swojego menedżera roota, tak samo jak flashowałeś moduł.
+- **O aplikacji**: wersja, linki, projekty siostrzane (See also), manifest audytu dołączonych plików binarnych oraz akcja **Sprawdź aktualizacje**, która zgłasza, czy opublikowano nowszą wersję (wraz z jej informacjami o wydaniu). Każdą aktualizację instalujesz przez swojego menedżera roota, tak samo jak flashowałeś moduł.
 
 Aplikacja sama też sprawdza nowszą wersję przy każdym otwarciu (najwyżej raz na godzinę) i pokazuje baner aktualizacji tylko, gdy jest dostępna, milczy, gdy jest aktualna lub offline.
 
@@ -177,7 +208,7 @@ się rozpocznie i zakończy, tak czy inaczej karta postępu w aplikacji jest nie
 
 ## 5. Tworzenie kopii
 
-Podstawowy przepływ: otwórz **Apps**, wybierz aplikację, zaznacz, co dołączyć, wybierz tryb,
+Podstawowy przepływ: otwórz **Aplikacje**, wybierz aplikację, zaznacz, co dołączyć, wybierz tryb,
 ustaw kompresję i (opcjonalnie) szyfrowanie, a następnie uruchom. Postęp pojawia się na żywo, a
 powiadomienie mówi ci, kiedy jest gotowe.
 
@@ -209,18 +240,18 @@ własność uid/gid, tryby plików, atrybuty rozszerzone (xattr) i capabilities.
 
 ### 5.2 Tryby kopii: Full, Snapshot, Mirror
 
-VDBackup oferuje trzy tryby. WebUI wstępnie wybiera **Full**, co jest właściwym wyborem
+VDBackup oferuje trzy tryby. WebUI wstępnie wybiera **Pełna**, co jest właściwym wyborem
 dla większości osób.
 
-- **Full**: kompletna, samowystarczalna, przenośna kopia zapisana jako `tar.zst` (lub
+- **Pełna**: kompletna, samowystarczalna, przenośna kopia zapisana jako `tar.zst` (lub
   wybrana przez ciebie kompresja). Każde uruchomienie tworzy samodzielną kopię, którą możesz skopiować
   gdziekolwiek i otworzyć na PC. Najlepsze dla: czystego, przenośnego snapshota aplikacji, który możesz
   zarchiwizować i przenosić. To domyślna i najbardziej przenośna opcja.
-- **Snapshot**: przyrostowa i wersjonowana, oparta na `restic`. Każde uruchomienie dodaje nowy
+- **Migawka**: przyrostowa i wersjonowana, oparta na `restic`. Każde uruchomienie dodaje nowy
   snapshot w punkcie czasu do repozytorium, przechowując tylko to, co się zmieniło, i
   deduplikując między snapshotami. Najlepsze dla: utrzymywania bieżącej historii aplikacji
   bez płacenia pełnym rozmiarem przy każdym uruchomieniu.
-- **Mirror**: synchronizacja 1:1 żywych danych do celu, oparta na
+- **Kopia lustrzana**: synchronizacja 1:1 żywych danych do celu, oparta na
   `rclone`/`rsync`. Utrzymuje cel identyczny z tym, co jest na urządzeniu teraz
   (zmienione pliki są kopiowane, usunięte pliki są kasowane w celu). Najlepsze
   dla: szybkiej, zawsze aktualnej kopii, na przykład do zdalnego chmurowego. Zauważ, że APK
@@ -230,7 +261,7 @@ dla większości osób.
 
 Możesz wybrać kompresję dla kopii Full:
 
-- **none**: brak kompresji (najszybsze, największe).
+- **brak**: brak kompresji (najszybsze, największe).
 - **lz4**: bardzo szybka, lekka kompresja.
 - **zstd**: domyślna, mocna równowaga szybkości i współczynnika. Możesz też wybrać poziom
   (na przykład wyższy poziom dla mniejszego pliku).
@@ -249,7 +280,7 @@ Szyfrowanie **nigdy** nie jest związane z kluczami sprzętowymi twojego urządz
 przywraca się na innym urządzeniu i otwiera na PC. (Dostępny jest też zgodny tryb zip AES-256
 dla zaszyfrowanych archiwów, które chcesz otworzyć dwuklikiem i hasłem.)
 
-Gdy kopia jest zaszyfrowana, jej **metadane również są zapieczętowane** - uprawnienia, etykieta
+Gdy kopia jest zaszyfrowana, jej **metadane również są zapieczętowane**, uprawnienia, etykieta
 aplikacji, rozmiary plików i lista plików są w całości zaszyfrowane, więc ktokolwiek zdobędzie
 same pliki (kopię z chmury, wyjętą kartę SD), niczego się z nich nie dowie. WebUI nadal
 wyświetla twoje zaszyfrowane kopie natychmiast, ponieważ mały skrawek listowania jest
@@ -292,7 +323,7 @@ jest z tego wyłączony.)
 
 ### 5.6 Kopie specjalne (wiadomości, rejestr połączeń, Wi-Fi, Bluetooth, kalendarz, tapeta, DNS, ustawienia systemowe)
 
-Pod listami aplikacji na zakładce **Backups** sekcja **Kopie specjalne** obejmuje dane
+Pod listami aplikacji na zakładce **Kopie** sekcja **Kopie specjalne** obejmuje dane
 ogólnosystemowe, które nie są powiązane z pojedynczą aplikacją. Wybierz kategorie i wykonaj ich
 kopię, są one archiwizowane z tym samym zachowaniem SELinux/xattr i opcjonalnym szyfrowaniem co
 kopie aplikacji. Kategorie to:
@@ -345,13 +376,13 @@ katalogu kopii.
 ### 5.8 Pliki systemowe (`/data/adb`)
 
 `/data/adb` to miejsce, w którym twój menedżer root przechowuje zainstalowane moduły, ich dane i
-konfigurację - samo środowisko root. VDBackup potrafi zrobić jego kopię, w całości lub w części,
+konfigurację, samo środowisko root. VDBackup potrafi zrobić jego kopię, w całości lub w części,
 abyś mógł przenieść swoją konfigurację root przez wyczyszczenie lub zmianę ROM-u.
 
 - **Całość lub wybiórczo.** Zrób kopię całego `/data/adb` albo otwórz drzewo plików i wybierz
   dokładnie te foldery i pliki, które chcesz, folder zaznaczony w połowie obejmuje tylko zaznaczone
   dzieci.
-- **Wszystko pozostaje w twoich rękach.** Drzewo jest neutralne - nic nie jest wstępnie wybrane ani
+- **Wszystko pozostaje w twoich rękach.** Drzewo jest neutralne, nic nie jest wstępnie wybrane ani
   ukryte, poza własnymi plikami roboczymi VDBackup, które w przeciwnym razie po prostu zrobiłyby
   kopię samego siebie. Kompresja i szyfrowanie to te same przenośne opcje co w każdej innej kopii.
 - **Przywracanie utrzymuje root w działaniu.** Każdy plik jest zapisywany z powrotem ze swoim
@@ -363,7 +394,7 @@ abyś mógł przenieść swoją konfigurację root przez wyczyszczenie lub zmian
 
 ## 6. Przywracanie kopii
 
-Otwórz zakładkę **Backups**, wybierz kopię, którą chcesz, i rozpocznij przywracanie. Ponieważ
+Otwórz zakładkę **Kopie**, wybierz kopię, którą chcesz, i rozpocznij przywracanie. Ponieważ
 przywracanie jest akcją destrukcyjną, VDBackup najpierw prosi cię o **potwierdzenie**, i
 zapisuje akcję w lokalnym logu audytu.
 
@@ -384,7 +415,7 @@ Przydatne opcje przywracania:
 - **Częściowe przywracanie**: przywróć tylko niektóre z elementów, które zostały skopiowane. Na przykład
   przywróć same dane aplikacji bez reinstalacji APK, lub przywróć pliki
   zapisu bez dużych OBB/media. Wybierz elementy, które chcesz, na ekranie przywracania.
-- Dla kopii **Snapshot** i **Mirror** przywracanie pobiera odpowiednio z wersjonowanego
+- Dla kopii **Migawka** i **Kopia lustrzana** przywracanie pobiera odpowiednio z wersjonowanego
   repozytorium lub z mirrorowanej kopii.
 - **Źródło instalacji**: domyślnie przywrócona aplikacja zgłasza **Sklep Play** jako swoje
   źródło instalacji (zamiast wyglądać na sideloaded), czego oczekuje większość aplikacji i
@@ -394,13 +425,13 @@ Przydatne opcje przywracania:
   źródło pakietu aplikacji wyglądają na zainstalowane z Play, edytuje on systemową bazę pakietów
   (wcześniej zarchiwizowaną) i wchodzi w życie po restarcie.
 
-**Przywracanie wsadowe.** Zakładka **Backups** ma tryb **Select**, tak samo jak zakładka Apps ma go
-do wsadowego tworzenia kopii. Włącz **Select**, zaznacz polami wyboru kopie, które chcesz, i przywróć
+**Przywracanie wsadowe.** Zakładka **Kopie** ma tryb **Wybierz**, tak samo jak zakładka Apps ma go
+do wsadowego tworzenia kopii. Włącz **Wybierz**, zaznacz polami wyboru kopie, które chcesz, i przywróć
 je wszystkie naraz. Jedno okno opcji obejmuje cały wybór, potwierdzenie nadpisania, restore-test oraz
 wybór źródła instalacji dotyczą każdej wybranej przez ciebie kopii, a są one przywracane jedna po
 drugiej.
 
-**Usuwanie kopii.** Otwórz szczegóły kopii (lub historię aplikacji) i użyj **Delete**;
+**Usuwanie kopii.** Otwórz szczegóły kopii (lub historię aplikacji) i użyj **Usuń**;
 zostaniesz poproszony o potwierdzenie, a usunięcie jest zapisywane w dzienniku aktywności.
 Możesz też ograniczyć, ile kopii zachować na aplikację (retencja), aby stare były przycinane
 automatycznie.
@@ -408,28 +439,41 @@ automatycznie.
 **Zamontuj zainstalowaną aplikację jako systemową.** Z historii kopii aplikacji **Mount as
 system** przygotowuje APK aplikacji w podmodule overlay VDBackup, aby menedżer root serwował ją
 z `/system/app` (lub `/system/priv-app`), rzeczywista partycja `/system` nigdy nie jest
-naruszana. Z **NoMount** na KernelSU stosuje się na żywo, w przeciwnym razie stosuje się po
+naruszana. Uprzywilejowana aplikacja otrzymuje też automatycznie zapisaną swoją listę dozwolonych privapp-permissions, więc jej uprzywilejowane uprawnienia są przyznawane na ROM-ach, które je egzekwują. Z **NoMount** na KernelSU stosuje się na żywo, w przeciwnym razie stosuje się po
 restarcie. Nigdy nie zależy to od tego, czy NoMount jest zainstalowany.
+
+**Ustaw lub wyczyść źródło instalacji zainstalowanej aplikacji.** Z historii kopii aplikacji
+**Źródło instalacji** otwiera okno dialogowe pokazujące, co system obecnie rejestruje jako
+instalatora aplikacji, i ostrzega, jeśli aplikacja jest sygnałem zdradzającym: aplikacja
+systemowa, która wciąż nosi instalatora ze sklepu, czego nie ma żadna prawdziwa aplikacja
+systemowa. Możesz **wyczyścić** źródło (tak, aby wyglądała jak prawdziwa aplikacja systemowa) lub
+**ustawić je na Sklep Play** (tak, aby wyglądała na zainstalowaną ze sklepu). Baza pakietów jest
+najpierw archiwizowana, a zmiana wchodzi w życie po restarcie. Wyczyszczenie źródła to naturalny
+kolejny krok po zamontowaniu aplikacji jako systemowej.
 
 ## 7. Cele: lokalne i zdalne
 
 Domyślnie kopie są zapisywane do magazynu **lokalnego** pod katalogiem stanu
-modułu. Możesz też dodać cele zdalne w zakładce **Destinations**. Dla celu lokalnego **Browse**
-otwiera selektor folderów, abyś mógł wybrać podfolder w pamięci współdzielonej (`/sdcard`) zamiast
-wpisywać ścieżkę.
+modułu. Możesz też dodać cele zdalne w zakładce **Cele**. Dla celu lokalnego **Przeglądaj**
+otwiera selektor folderów, abyś mógł wybrać podfolder zamiast wpisywać ścieżkę. Selektor pokazuje skrót
+do każdego woluminu pamięci, więc możesz robić kopię na pamięć wewnętrzną lub na wyjmowaną
+**kartę SD lub dysk USB**; cele, które nie pozostałyby zaszyfrowane w spoczynku (ścieżki systemowe takie
+jak `/data/adb`), są odrzucane. Dla celu **zdalnego** (chmura lub remote rclone) opcjonalne pole **path** to podfolder na
+remote, w którym przechowywane są kopie, na przykład `Backups/Phone`, zamiast jego katalogu głównego; zostaw
+puste, aby użyć katalogu głównego. Każda aplikacja nadal otrzymuje w nim własny folder.
 
 Transport zdalny jest obsługiwany przez dołączone narzędzia:
 
 - **rclone**: hub dla ogromnego zakresu zdalnych: **SFTP, SMB, WebDAV, FTP, S3,
   Google Drive** i 70+ innych usług.
 - **rsync** oraz pakiet **ssh/scp/sftp**: dla delta sync i zwykłych celów SSH.
-- **restic**: zaszyfrowane, deduplikowane repozytoria **Snapshot** (lokalne lub zdalne).
-- **Telegram**: twoje własne konto Telegram jako nielimitowana pamięć zdalna. Wybierz cel **Telegram**, zaloguj się raz (telefon -> kod -> hasło dwuskładnikowe, jeśli je masz), a kopie trafiają do prywatnego kanału. **Restore from Telegram** w zakładce Backups pobiera kopię z powrotem na to urządzenie, gdzie przywraca się jak każda lokalna. Przywracanie na **tym samym urządzeniu** to niezawodny przypadek (sesja zostaje na tym urządzeniu).
+- **restic**: zaszyfrowane, deduplikowane repozytoria **Migawka** (lokalne lub zdalne).
+- **Telegram**: twoje własne konto Telegram jako nielimitowana pamięć zdalna. Wybierz cel **Telegram**, zaloguj się raz (telefon -> kod -> hasło dwuskładnikowe, jeśli je masz), a kopie trafiają do prywatnego kanału. **Przywróć z Telegrama** w zakładce Backups pobiera kopię z powrotem na to urządzenie, gdzie przywraca się jak każda lokalna. Przywracanie na **tym samym urządzeniu** to niezawodny przypadek (sesja zostaje na tym urządzeniu).
 
 **Tworzenie zdalnego chmurowego (SSH niepotrzebne).** W zakładce Destinations wybierz
 typ celu **rclone** i użyj **Add cloud remote**. Możesz połączyć **dowolny backend rclone**:
 lista rozwijana oferuje popularne (**Google Drive, Dropbox, OneDrive, Box, pCloud, Mega,
-Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**) oraz opcję **Custom (advanced)**, w której wpisujesz
+Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**) oraz opcję **Niestandardowy (zaawansowane)**, w której wpisujesz
 dowolny inny typ backendu i jego parametry `key=value`. Wypełnij pola (host/user/password, lub
 na przykład klucze S3) i zapisz. Dla dostawców, którzy logują cię przez przeglądarkę (Google
 Drive, Dropbox, OneDrive, Box, pCloud), użyj przycisku **Authorize in browser**: loguje cię przez
@@ -447,7 +491,7 @@ Dwie reguły utrzymują użycie zdalnych bezpiecznym:
 
 **Polityka sieciowa (Wi-Fi vs dane mobilne).** W Settings "Cloud transfers over" pozwala ci
 ograniczyć, które połączenie mogą użyć przesyły chmurowe: **Wi-Fi i dane mobilne** (
-domyślne), **tylko Wi-Fi**, lub **tylko dane mobilne**. Gdy to ograniczysz, każdy chmurowy
+domyślne), **Tylko Wi-Fi**, lub **Tylko dane mobilne**. Gdy to ograniczysz, każdy chmurowy
 przesył, ręczny lub zaplanowany, upload lub przywracanie, najpierw sprawdza aktywne połączenie
 i odmawia działania na niewłaściwym, więc polityka tylko-Wi-Fi nigdy nie wyda danych mobilnych.
 Kopie lokalne nigdy nie są dotknięte.
@@ -483,7 +527,10 @@ definiujesz zadanie z:
 
 - **celem**: pojedyncza aplikacja, zestaw aplikacji lub **wszystkie aplikacje** (minus lista
   wykluczonych aplikacji), oraz elementami/trybem do użycia,
-- **akcją**: **Back up** (domyślna) lub **Restore latest**, która przywraca najnowszą kopię każdej
+- **użytkownikami do skopiowania**: na urządzeniu z więcej niż jednym użytkownikiem wybierz konkretnych
+  użytkowników lub **Wszyscy użytkownicy** (co obejmuje też użytkownika dodanego później, na przykład profil
+  służbowy); zadanie wykonuje wtedy jedną kopię na użytkownika,
+- **akcją**: **Utwórz kopię** (domyślna) lub **Przywróć najnowszą**, która przywraca najnowszą kopię każdej
   aplikacji docelowej,
 - celem (miejscem docelowym),
 - **harmonogramem w stylu cron**: co godzinę, codziennie lub co tydzień, o wybranej przez ciebie porze (HH:MM),
@@ -504,7 +551,7 @@ przy następnym sprawdzeniu**: jego harmonogram się nie przesuwa, więc urucham
 warunek zostanie spełniony. Wbudowane zabezpieczenie termiczne również pomija zaplanowane zadanie,
 gdy urządzenie jest zbyt gorące. Każde takie pominięcie jest zapisywane w dzienniku aktywności.
 
-**Zaplanowane przywracanie nadpisuje przy każdym uruchomieniu.** Zadanie **Restore latest** ponownie
+**Zaplanowane przywracanie nadpisuje przy każdym uruchomieniu.** Zadanie **Przywróć najnowszą** ponownie
 przywraca najnowszą kopię każdej aplikacji docelowej za każdym razem, gdy się uruchamia, a przywracanie
 jest destrukcyjne: przy każdym uruchomieniu **nadpisuje bieżące dane aplikacji** najnowszą kopią. Jest to
 zamierzone i opcjonalne (opt-in), wybieraj to tylko wtedy, gdy chcesz utrzymywać cele na ich najnowszej
@@ -526,15 +573,15 @@ nigdy nie chcesz kopiować automatycznie ani według harmonogramu, możesz doda�
 
 **Tagi aplikacji.** Dotknij aplikacji w Ustawieniach (Elementy i tagi dla aplikacji), aby nadać jej swobodne etykiety, na przykład games lub work. Twoje etykiety pojawią się wtedy jako przełączane dotknięciem chipy nad listą aplikacji: dotknij jednej lub kilku, aby pokazać aplikacje mające którąkolwiek z nich, i utwórz kopię całej grupy naraz. Możesz też otworzyć to z karty Aplikacje: dotknij aplikacji, a potem Elementy i tagi.
 
-**Dziennik aktywności.** Zakładka Schedule ma przycisk **View activity log**, który otwiera pełny
+**Dziennik aktywności.** Zakładka Schedule ma przycisk **Pokaż dziennik aktywności**, który otwiera pełny
 ekran (natychmiast) pokazujący lokalny ślad audytu, kopie, przywracania, usunięcia, zaplanowane i
-automatyczne uruchomienia oraz przycięcia, od najnowszych. Akcja **Export logs** zapisuje plik
+automatyczne uruchomienia oraz przycięcia, od najnowszych. Akcja **Eksportuj dziennik** zapisuje plik
 dziennika (w folderze kopii zapasowych), który możesz dołączyć do zgłoszenia opinii lub błędu.
 
 ## 9. Migracja do środka: import Neo-Backup i Android-DataBackup
 
 Jeśli przychodzisz z Neo-Backup lub Android-DataBackup, nie musisz zaczynać
-od nowa. Z zakładki **Backups** możesz **zaimportować** swoje istniejące kopie:
+od nowa. Z zakładki **Kopie** możesz **zaimportować** swoje istniejące kopie:
 
 1. Wskaż VDBackup lokalizację swoich istniejących kopii Neo-Backup lub Android-DataBackup
    (import-scan wylistuje, co tam znajdzie).

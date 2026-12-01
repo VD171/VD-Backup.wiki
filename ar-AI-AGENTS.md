@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ar-AI-AGENTS) · العربية · [Čeština](ar-AI-AGENTS) · [Deutsch](ar-AI-AGENTS) · [Español](ar-AI-AGENTS) · [فارسی](ar-AI-AGENTS) · [Français](ar-AI-AGENTS) · [हिन्दी](ar-AI-AGENTS) · [Bahasa Indonesia](ar-AI-AGENTS) · [Italiano](ar-AI-AGENTS) · [日本語](ar-AI-AGENTS) · [한국어](ar-AI-AGENTS) · [Nederlands](ar-AI-AGENTS) · [Polski](ar-AI-AGENTS) · [Português](ar-AI-AGENTS) · [Русский](ar-AI-AGENTS) · [Svenska](ar-AI-AGENTS) · [ไทย](ar-AI-AGENTS) · [Türkçe](ar-AI-AGENTS) · [Українська](ar-AI-AGENTS) · [Tiếng Việt](ar-AI-AGENTS) · [中文](ar-AI-AGENTS)
+
+---
+
 # تشغيل VDBackup من وكيل ذكاء اصطناعي
 
 صُمم VDBackup بحيث يستطيع مساعد أو وكيل ذكاء اصطناعي إدارة **كل** محتوى
@@ -58,7 +86,7 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (إعادة الارتباط بعد إعادة الاتصال) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | قائمة التطبيقات / أيقونات base64 بالدفعة |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = البيانات الوصفية محكمة الإغلاق؛ `locked` = مشفّرة وهذا الجهاز لا يستطيع قراءة حتى كعب السرد، مثل نسخة احتياطية من جهاز آخر - وتظل قابلة للاستعادة بعبارة المرور) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = البيانات الوصفية محكمة الإغلاق؛ `locked` = مشفّرة وهذا الجهاز لا يستطيع قراءة حتى كعب السرد، مثل نسخة احتياطية من جهاز آخر, وتظل قابلة للاستعادة بعبارة المرور) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` يضبط أو يمسح الاسم المخصّص لنسخة احتياطية (`note`) و`tags` الحرة؛ مُخزَّنة في ملف جانبي يرافق النسخة الاحتياطية، وقابلة للبحث من `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` مستخدمو أندرويد في الجهاز (متعدد المستخدمين). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` المجلدات الفرعية لمسار (منتقي المجلدات). |
@@ -78,12 +106,14 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` استعادة نسخة مسار إلى موقعها الأصلي (`confirm` يفعّلها؛ منفصل) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` مستوى كسول واحد من شجرة /data/adb (الافتراضي `/data/adb`)، للمنتقي. |
 | `adb-du` | `{path}` | `{ok,size}` حجم بالبايت تعاوديا لشجرة فرعية واحدة من /data/adb، عند الطلب. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` نسخ احتياطي لـ /data/adb - كليا (احذف `paths`) أو المسارات الفرعية المختارة - بأمانة SELinux/المالك لكل ملف، تحت `.adb/` (منفصل) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` استعادة نسخة /data/adb فوق الشجرة الحية - كليا أو المسارات الفرعية المختارة - مع الحفاظ على سياق كل ملف (ليس chcon شاملا أبدا)؛ `confirm` يفعّلها (منفصل) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` نسخ احتياطي لـ /data/adb, كليا (احذف `paths`) أو المسارات الفرعية المختارة, بأمانة SELinux/المالك لكل ملف، تحت `.adb/` (منفصل) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` استعادة نسخة /data/adb فوق الشجرة الحية, كليا أو المسارات الفرعية المختارة, مع الحفاظ على سياق كل ملف (ليس chcon شاملا أبدا)؛ `confirm` يفعّلها (منفصل) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` نسخ نظام ملفات /data/adb الاحتياطية. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` قائمة ملفات مخزنة مسهبة لنسخة، لمنتقي شجرة الاستعادة. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | تركيب تطبيق مثبّت كتطبيق نظام (وحدة فرعية بلا نظام؛ حي عبر NoMount وإلا في الإقلاع التالي) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | تركيب تطبيق مثبّت كتطبيق نظام (وحدة فرعية بلا نظام؛ حي عبر NoMount وإلا في الإقلاع التالي)؛ `priv:true` يخدمه من `/system/priv-app` ويكتب تلقائيا قائمة سماح privapp-permissions الخاصة به |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` مصدر التثبيت الحي لتطبيق وما إذا كان علامة كاشفة (تطبيق نظام لا يزال يحمل مثبِّت متجر)؛ للقراءة فقط، واحد لكل المستخدمين |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` تعيين أو مسح مصدر التثبيت المسجَّل لتطبيق مثبَّت (منفصل). `clear` يجعله يبدو كتطبيق نظام، و`store` يضبط المثبِّت والحزمة المُبادِرة على متجر Play. تُنسَخ قاعدة بيانات الحزم احتياطيا أولا؛ يسري بعد إعادة التشغيل |
 | `companion-status` / `companion-install` | `{}` | حالة مرافق Google Drive / التثبيت عند الطلب |
 | `telegram-check` | `{}` | حالة جلسة تيليجرام (`user` فارغ = غير مسجّل الدخول) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | تسجيل الدخول إلى تيليجرام؛ يُرجِع `sign-in` قيمة `2FA_REQUIRED` إذا كان الحساب يستخدم المصادقة الثنائية ولم يُمرَّر `password` |
@@ -184,6 +214,8 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
   "package": "com.example.app",   // تطبيق واحد   (أو)
   "packages": ["com.a","com.b"],  // مجموعة تطبيقات   (أو)
   "all": true,                    // كل التطبيقات، ما عدا قائمة التطبيقات المستبعَدة
+  "user": 0,                      // مستخدم Android واحد للنسخ الاحتياطي (الافتراضي 0، المالك)
+  "users": "all",                 // أو عدة مستخدمين: "all" (كل مستخدم وقت التشغيل) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -201,6 +233,11 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 `mode`/`dest`/`keep`/`items`. أما مهمة `restore` (‏`action: "restore"`) فتستعيد **أحدث**
 نسخة احتياطية لكل تطبيق هدف (أو `ref` صريحا) و**تكتب فوق البيانات الحالية للتطبيق في كل
 تشغيل**: وهي متعمَّدة وباختيار صريح، فاضبطها فقط بناء على طلب مباشر من المستخدم.
+
+حدِّد المستخدمين إما عبر `user` (معرِّف مستخدم Android واحد، الافتراضي 0، المالك) أو `users`: مصفوفة
+من المعرِّفات، أو السلسلة `"all"` لتغطية كل مستخدم موجود وقت التشغيل، حتى يبقى ملف العمل المضاف لاحقا
+مشمولا بالنسخ الاحتياطي. تُشغّل المهمة نسخة احتياطية واحدة لكل مستخدم؛ وإن لم تُعطِ أيا من الحقلين
+استُخدم المالك (المستخدم 0).
 
 ### تقييد المجدول
 
@@ -343,7 +380,7 @@ Mirror، نسخ/استعادة لقطة `restic` البعيدة، استعادة
 - كلي أو انتقائي في الطرفين: احذف `paths` لكل شيء، أو مرر المسارات الفرعية المختارة
   (نسبة إلى /data/adb)؛ الاستعادة تأخذ نفس `paths`.
 - **أمانة لكل ملف:** يحفظ الأرشيف سياق SELinux والمالك وxattrs لكل ملف، وتعتمد الاستعادة
-  على ذلك - فهي لا تطبق أبدا `chcon` شاملا، الذي سيفلطح سياقات /data/adb غير المتجانسة
+  على ذلك, فهي لا تطبق أبدا `chcon` شاملا، الذي سيفلطح سياقات /data/adb غير المتجانسة
   ويكسر الروت. يستخرج `adb-restore` فوق الشجرة الحية؛ ولا يمحوها أبدا.
 - المرجع الذاتي: يُستثنى خرج النسخة نفسه وساحة تجهيز الوحدة، فلا تحتوي نسخة على نفسها أبدا.
 - يعيد `adb-index` قائمة ملفات مخزنة لنسخة كي تستطيع الاستعادة عرض شجرتها؛ يُعبَّر عن اختيار

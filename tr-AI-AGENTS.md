@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](tr-AI-AGENTS) · [العربية](tr-AI-AGENTS) · [Čeština](tr-AI-AGENTS) · [Deutsch](tr-AI-AGENTS) · [Español](tr-AI-AGENTS) · [فارسی](tr-AI-AGENTS) · [Français](tr-AI-AGENTS) · [हिन्दी](tr-AI-AGENTS) · [Bahasa Indonesia](tr-AI-AGENTS) · [Italiano](tr-AI-AGENTS) · [日本語](tr-AI-AGENTS) · [한국어](tr-AI-AGENTS) · [Nederlands](tr-AI-AGENTS) · [Polski](tr-AI-AGENTS) · [Português](tr-AI-AGENTS) · [Русский](tr-AI-AGENTS) · [Svenska](tr-AI-AGENTS) · [ไทย](tr-AI-AGENTS) · Türkçe · [Українська](tr-AI-AGENTS) · [Tiếng Việt](tr-AI-AGENTS) · [中文](tr-AI-AGENTS)
+
+---
+
 # VDBackup'ı bir YZ ajanından yönetme
 
 VDBackup, bir YZ asistanının veya ajanının modülün **her** içeriğini ve
@@ -58,7 +86,7 @@ dosyalarla gelir, bu yüzden kurulduktan sonra yerel yedekleme/geri yükleme iç
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (yeniden bağlandıktan sonra yeniden eklenir) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | uygulama listesi / toplu base64 simgeler |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = üst veri mühürlüdür; `locked` = şifreli ve bu cihaz listeleme saplamasını bile okuyamaz, örn. başka bir cihazdan gelen bir yedek - yine de parolayla geri yüklenir) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = üst veri mühürlüdür; `locked` = şifreli ve bu cihaz listeleme saplamasını bile okuyamaz, örn. başka bir cihazdan gelen bir yedek, yine de parolayla geri yüklenir) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` bir yedeğin özel adını (`note`) ve serbest `tags` değerini ayarlar veya temizler, yedekle birlikte taşınan bir yardımcı dosyada saklanır, `list-backups` üzerinden aranabilir. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` cihazın Android kullanıcıları (çoklu kullanıcı). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` bir yolun alt dizinleri (klasör seçici). |
@@ -78,12 +106,14 @@ dosyalarla gelir, bu yüzden kurulduktan sonra yerel yedekleme/geri yükleme iç
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` bir yol yedeğini orijinal konumuna geri yükler (`confirm` buna kapı tutar, ayrık) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` /data/adb ağacının bir tembel seviyesi (varsayılan `/data/adb`), seçici için. |
 | `adb-du` | `{path}` | `{ok,size}` bir /data/adb alt ağacının özyinelemeli bayt boyutu, istek üzerine. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` /data/adb'yi yedekler - tamamını (`paths`'i atla) veya seçilen alt yolları - dosya başına SELinux/sahip sadakatiyle, `.adb/` altında (ayrık) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` bir /data/adb yedeğini canlı ağacın ÜZERİNE geri yükler - tamamı veya seçilen alt yollar - her dosyanın bağlamını koruyarak (asla toptan chcon), `confirm` buna kapı tutar (ayrık) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` /data/adb'yi yedekler, tamamını (`paths`'i atla) veya seçilen alt yolları, dosya başına SELinux/sahip sadakatiyle, `.adb/` altında (ayrık) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` bir /data/adb yedeğini canlı ağacın ÜZERİNE geri yükler, tamamı veya seçilen alt yollar, her dosyanın bağlamını koruyarak (asla toptan chcon), `confirm` buna kapı tutar (ayrık) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` /data/adb dosya sistemi yedekleri. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` bir yedeğin depolanmış ayrıntılı dosya listesi, geri yükleme ağacı seçicisi için. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | kurulu bir uygulamayı sistem uygulaması olarak bağlar (sistemsiz alt-modül, NoMount ile canlı, yoksa sonraki açılışta) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | kurulu bir uygulamayı sistem uygulaması olarak bağlar (sistemsiz alt-modül, NoMount ile canlı, yoksa sonraki açılışta); `priv:true` onu `/system/priv-app`'ten sunar ve privapp-permissions izin listesini otomatik olarak yazar |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` bir uygulamanın canlı kurulum kaynağı ve bir ele veren işaret olup olmadığı (hâlâ bir mağaza yükleyicisi taşıyan bir sistem uygulaması); salt okunur, her kullanıcı için aynı |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` kurulu bir uygulamanın kayıtlı kurulum kaynağını ayarlar veya temizler (detached). `clear` onu bir sistem uygulaması gibi gösterir, `store` yükleyiciyi ve başlatan paketi Play Store'a ayarlar. Sistem paket veritabanı önce yedeklenir; yeniden başlatmadan sonra geçerli olur |
 | `companion-status` / `companion-install` | `{}` | Google Drive eşlikçi durumu / istek üzerine kurulum |
 | `telegram-check` | `{}` | Telegram oturum durumu (`user` null = oturum açılmamış) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | Telegram girişi, hesapta 2FA varsa ve `password` yoksa `sign-in` `2FA_REQUIRED` döndürür |
@@ -186,6 +216,8 @@ Bir zamanlama işi **bir** hedef ve bir **eylem** seçer:
   "package": "com.example.app",   // tek bir uygulama   (VEYA)
   "packages": ["com.a","com.b"],  // bir uygulama kümesi   (VEYA)
   "all": true,                    // tüm uygulamalar, hariç tutulan uygulamalar listesi çıkarılarak
+  "user": 0,                      // yedeklenecek bir Android kullanıcısı (varsayılan 0, sahip)
+  "users": "all",                 // VEYA birden çok kullanıcı: "all" (çalışma zamanındaki her kullanıcı) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -204,6 +236,8 @@ Hedef için `package`, `packages` veya `all` değerlerinden tam olarak **birini*
 (`action: "restore"`) her hedef uygulamanın **en son** yedeğini (veya açık bir `ref`) geri
 yükler ve **her çalıştırmada uygulamanın mevcut verilerinin üzerine yazar**: bu, kasıtlı ve
 isteğe bağlıdır, bu yüzden yalnızca doğrudan bir kullanıcı isteği üzerine ayarlayın.
+
+Kullanıcıları ya `user` (tek bir Android kullanıcı kimliği, varsayılan 0, sahip) ya da `users` ile hedefleyin: bir kimlik dizisi veya çalışma zamanında mevcut her kullanıcıyı kapsamak için `"all"` dizesi, böylece sonradan eklenen bir iş profili de yedeklenir. İş, kullanıcı başına bir yedek çalıştırır; hiçbir alanı vermezseniz sahibi (kullanıcı 0) kullanır.
 
 ### Zamanlayıcı kapılama
 
@@ -354,7 +388,7 @@ istek üzerine bir klasörün boyutu için).
 - Her iki uçta da tam veya seçmeli: her şey için `paths`'i atla, ya da seçilen alt yolları geç
   (/data/adb'ye göreli), geri yükleme aynı `paths`'i alır.
 - **Dosya başına sadakat:** arşiv her dosyanın SELinux bağlamını, sahibini ve xattrs'ını saklar ve geri
-  yükleme buna dayanır - ASLA toptan bir `chcon` uygulamaz, bu, /data/adb'nin heterojen bağlamlarını
+  yükleme buna dayanır, ASLA toptan bir `chcon` uygulamaz, bu, /data/adb'nin heterojen bağlamlarını
   düzleştirip root'u bozardı. `adb-restore` canlı ağacın ÜZERİNE çıkarır, onu asla silmez.
 - Öz-referans: yedeğin kendi çıktısı ve modülün staging'i dışlanır, böylece bir yedek asla kendini
   içermez.

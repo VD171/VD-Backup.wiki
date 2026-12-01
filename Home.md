@@ -13,7 +13,7 @@ Full app and data backup and restore as root, driven entirely from a WebUI.
 - [[Architecture|ARCHITECTURE]]
 - [[File structure|FILE-STRUCTURE]]
 - [[Bundled binaries: provenance and auditing|BINARIES]]
-- [[VDBackup - recover a backup on a PC (Windows / macOS / Linux)|RECOVERY]]
+- [[VDBackup: recover a backup on a PC (Windows / macOS / Linux)|RECOVERY]]
 - [[Changelog|CHANGELOG]]
 - [[Contributing to VDBackup|CONTRIBUTING]]
 - [[Code of Conduct|CODE_OF_CONDUCT]]

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ar-CODE_OF_CONDUCT) · العربية · [Čeština](ar-CODE_OF_CONDUCT) · [Deutsch](ar-CODE_OF_CONDUCT) · [Español](ar-CODE_OF_CONDUCT) · [فارسی](ar-CODE_OF_CONDUCT) · [Français](ar-CODE_OF_CONDUCT) · [हिन्दी](ar-CODE_OF_CONDUCT) · [Bahasa Indonesia](ar-CODE_OF_CONDUCT) · [Italiano](ar-CODE_OF_CONDUCT) · [日本語](ar-CODE_OF_CONDUCT) · [한국어](ar-CODE_OF_CONDUCT) · [Nederlands](ar-CODE_OF_CONDUCT) · [Polski](ar-CODE_OF_CONDUCT) · [Português](ar-CODE_OF_CONDUCT) · [Русский](ar-CODE_OF_CONDUCT) · [Svenska](ar-CODE_OF_CONDUCT) · [ไทย](ar-CODE_OF_CONDUCT) · [Türkçe](ar-CODE_OF_CONDUCT) · [Українська](ar-CODE_OF_CONDUCT) · [Tiếng Việt](ar-CODE_OF_CONDUCT) · [中文](ar-CODE_OF_CONDUCT)
+
+---
+
 # مدونة السلوك
 
 نريد أن يكون VDBackup مشروعا مُرحِّبا. كن محترما، وافترض حسن النية،

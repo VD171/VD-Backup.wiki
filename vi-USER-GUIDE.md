@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-USER-GUIDE) · [العربية](vi-USER-GUIDE) · [Čeština](vi-USER-GUIDE) · [Deutsch](vi-USER-GUIDE) · [Español](vi-USER-GUIDE) · [فارسی](vi-USER-GUIDE) · [Français](vi-USER-GUIDE) · [हिन्दी](vi-USER-GUIDE) · [Bahasa Indonesia](vi-USER-GUIDE) · [Italiano](vi-USER-GUIDE) · [日本語](vi-USER-GUIDE) · [한국어](vi-USER-GUIDE) · [Nederlands](vi-USER-GUIDE) · [Polski](vi-USER-GUIDE) · [Português](vi-USER-GUIDE) · [Русский](vi-USER-GUIDE) · [Svenska](vi-USER-GUIDE) · [ไทย](vi-USER-GUIDE) · [Türkçe](vi-USER-GUIDE) · [Українська](vi-USER-GUIDE) · Tiếng Việt · [中文](vi-USER-GUIDE)
+
+---
+
 # Hướng dẫn người dùng VDBackup
 
 Một hướng dẫn đầy đủ, thân thiện về VDBackup, từ cài đặt mô-đun đến tạo bản sao lưu đầu
@@ -136,26 +164,26 @@ Hãy nhớ điều này vì hai lý do: các bản sao lưu chiếm dung lượn
 
 WebUI được tổ chức thành một vài tab:
 
-- **Home**: một tổng quan trang chủ hiển thị số lượng các bản sao lưu của bạn (ứng dụng, bản sao lưu, thư mục và công việc đã lập lịch) và một thanh lưu trữ cho biết các bản sao lưu của bạn dùng bao nhiêu dung lượng so với dung lượng trống, kèm huy hiệu trạng thái, sao chép hash và đường dẫn vào bảng tạm, và một hành động **Check for updates**.
-- **Apps**: danh sách các ứng dụng đã cài (người dùng và hệ thống), mỗi cái hiển thị với
+- **Home**: một tổng quan trang chủ hiển thị số lượng các bản sao lưu của bạn (ứng dụng, bản sao lưu, thư mục và công việc đã lập lịch) và một thanh lưu trữ cho biết các bản sao lưu của bạn dùng bao nhiêu dung lượng so với dung lượng trống, kèm huy hiệu trạng thái, sao chép hash và đường dẫn vào bảng tạm, và một hành động **Kiểm tra cập nhật**.
+- **Ứng dụng**: danh sách các ứng dụng đã cài (người dùng và hệ thống), mỗi cái hiển thị với
   tên thật, tên gói, và biểu tượng của nó (biểu tượng tải lười và được lưu đệm, nên danh
   sách vẫn phản hồi nhanh). Nút trên một hàng sao lưu ứng dụng, chạm vào hàng sẽ mở lịch sử
-  sao lưu của ứng dụng đó, nơi bạn có thể khôi phục bất kỳ bản sao lưu trước nào.
-- **Backups**: các bản sao lưu bạn đã có, mỗi cái hiển thị tên ứng dụng trên một dòng và
+  sao lưu của ứng dụng đó, nơi bạn có thể khôi phục bất kỳ bản sao lưu trước nào. Bạn có thể lọc danh sách theo **trạng thái sao lưu**, chưa sao lưu, đã sao lưu, hoặc đã cập nhật kể từ lần sao lưu gần nhất, và mỗi hàng mang một huy hiệu nhỏ cho trạng thái của nó, nên các ứng dụng vẫn cần một bản sao lưu, hoặc một bản mới sau khi cập nhật, dễ dàng tìm thấy.
+- **Bản sao lưu**: các bản sao lưu bạn đã có, mỗi cái hiển thị tên ứng dụng trên một dòng và
   tên gói trên dòng kế tiếp. Chạm vào một bản sao lưu để xem toàn bộ chi tiết của nó (phiên
   bản, ngày, kích thước, các mục đã bao gồm, số lượng quyền, và thiết bị mà nó đến từ đó).
   Đây cũng là nơi bạn khôi phục, chạy một bài kiểm tra khôi phục, xóa một bản sao lưu, hoặc
   nhập các bản sao lưu từ Neo-Backup hay Android-DataBackup.
-- **Destinations**: quản lý nơi các bản sao lưu đi đến: bộ nhớ cục bộ cộng với bất kỳ đích
+- **Đích**: quản lý nơi các bản sao lưu đi đến: bộ nhớ cục bộ cộng với bất kỳ đích
   từ xa nào bạn thêm (xem [phần 7](#7-đích-cục-bộ-và-từ-xa)). Bạn có thể kiểm tra một đích ở
   đây trước khi dựa vào nó.
-- **Settings**: một công tắc chủ đề sáng/tối, một bộ chọn màu nhấn (mẫu dựng sẵn, màu tùy chỉnh,
+- **Cài đặt**: một công tắc chủ đề sáng/tối, một bộ chọn màu nhấn (mẫu dựng sẵn, màu tùy chỉnh,
   hoặc đặt lại), một bộ chọn ngôn ngữ (giao diện hiển thị từ phải sang trái cho tiếng Ả Rập
   và tiếng Ba Tư), một thanh trượt tỷ lệ giao diện mà bạn kéo để co giãn toàn bộ
   giao diện (đầu trang, nội dung và thanh điều hướng dưới cùng cùng nhau) từ 85% đến 120% (100% là mặc định), cho các màn hình có mật độ điểm ảnh khác nhau, các mặc định cho công việc mới (nén mặc định, bật/tắt xác minh,
   mã hóa mặc định), chính sách mạng cho các lần truyền đám mây (xem [phần 7](#7-đích-cục-bộ-và-từ-xa)), sao lưu tự động
   và danh sách ứng dụng loại trừ, tùy chọn nguồn cài đặt, khóa mã hóa, và lập lịch. Các thiết lập bật/tắt dùng công tắc gạt kiểu Android.
-- **About**: phiên bản, liên kết, các dự án anh em (See also), tệp kê khai kiểm toán nhị phân đi kèm, và một hành động **Check for updates** báo cáo liệu một phiên bản mới hơn đã được phát hành hay chưa (cùng với ghi chú phát hành của nó). Bạn cài đặt mọi bản cập nhật thông qua trình quản lý root của mình, giống như cách bạn đã flash mô-đun.
+- **Giới thiệu**: phiên bản, liên kết, các dự án anh em (See also), tệp kê khai kiểm toán nhị phân đi kèm, và một hành động **Kiểm tra cập nhật** báo cáo liệu một phiên bản mới hơn đã được phát hành hay chưa (cùng với ghi chú phát hành của nó). Bạn cài đặt mọi bản cập nhật thông qua trình quản lý root của mình, giống như cách bạn đã flash mô-đun.
 
 Ứng dụng cũng tự kiểm tra phiên bản mới hơn mỗi khi bạn mở (nhiều nhất một lần mỗi giờ) và chỉ hiển thị biểu ngữ cập nhật khi có, im lặng khi đã mới nhất hoặc ngoại tuyến.
 
@@ -173,11 +201,11 @@ hiển thị thông báo shell, bạn cũng nhận được một thông báo An
 
 ## 5. Tạo một bản sao lưu
 
-Luồng cơ bản: mở **Apps**, chọn một ứng dụng, chọn những gì để bao gồm, chọn một chế độ,
+Luồng cơ bản: mở **Ứng dụng**, chọn một ứng dụng, chọn những gì để bao gồm, chọn một chế độ,
 đặt nén và (tùy chọn) mã hóa, rồi chạy. Tiến trình xuất hiện trực tiếp và một thông báo cho
 bạn biết khi nó xong.
 
-Trong khi một lần sao lưu hoặc khôi phục đang chạy, thẻ tiến trình của nó có một nút **Cancel**. Hủy một lần sao lưu sẽ dừng nó và xóa bất kỳ bản sao một phần nào mà nó đã bắt đầu, nên không có gì viết dở còn sót lại. Hủy một lần khôi phục cũng dừng nó, nhưng ứng dụng có thể bị khôi phục một phần, nên VDBackup cảnh báo bạn trước, chạy lại lần khôi phục để hoàn tất.
+Trong khi một lần sao lưu hoặc khôi phục đang chạy, thẻ tiến trình của nó có một nút **Hủy**. Hủy một lần sao lưu sẽ dừng nó và xóa bất kỳ bản sao một phần nào mà nó đã bắt đầu, nên không có gì viết dở còn sót lại. Hủy một lần khôi phục cũng dừng nó, nhưng ứng dụng có thể bị khôi phục một phần, nên VDBackup cảnh báo bạn trước, chạy lại lần khôi phục để hoàn tất.
 
 Trong hộp thoại sao lưu, bạn cũng có thể chọn **đích** cho bản sao lưu này, bộ nhớ cục bộ hoặc bất kỳ đích đám mây/từ xa nào bạn đã thêm, mà không cần đổi đích mặc định trong Cài đặt trước.
 
@@ -205,19 +233,19 @@ hữu uid/gid, chế độ tệp, thuộc tính mở rộng (xattr) và khả n�
 
 ### 5.2 Các chế độ sao lưu: Full, Snapshot, Mirror
 
-VDBackup cung cấp ba chế độ. WebUI chọn sẵn **Full**, đó là lựa chọn đúng cho hầu hết mọi
+VDBackup cung cấp ba chế độ. WebUI chọn sẵn **Đầy đủ**, đó là lựa chọn đúng cho hầu hết mọi
 người.
 
-- **Full**: một bản sao lưu hoàn chỉnh, tự chứa, di động được ghi dưới dạng `tar.zst`
+- **Đầy đủ**: một bản sao lưu hoàn chỉnh, tự chứa, di động được ghi dưới dạng `tar.zst`
   (hoặc nén bạn chọn). Mỗi lần chạy tạo ra một bản sao lưu độc lập mà bạn có thể sao chép
   đi bất cứ đâu và mở trên một PC. Tốt nhất cho: một ảnh chụp sạch, di động của một ứng
   dụng mà bạn có thể lưu trữ và di chuyển quanh. Đây là mặc định và là lựa chọn di động
   nhất.
-- **Snapshot**: tăng dần và có phiên bản, được hỗ trợ bởi `restic`. Mỗi lần chạy thêm một
+- **Ảnh chụp**: tăng dần và có phiên bản, được hỗ trợ bởi `restic`. Mỗi lần chạy thêm một
   ảnh chụp tại một thời điểm mới vào một kho, chỉ lưu những gì đã thay đổi và khử trùng lặp
   qua các ảnh chụp. Tốt nhất cho: giữ một lịch sử đang chạy của một ứng dụng mà không phải
   trả kích thước đầy đủ ở mỗi lần chạy.
-- **Mirror**: một đồng bộ 1:1 của dữ liệu đang chạy tới đích, được hỗ trợ bởi
+- **Phản chiếu**: một đồng bộ 1:1 của dữ liệu đang chạy tới đích, được hỗ trợ bởi
   `rclone`/`rsync`. Nó giữ đích giống hệt những gì đang có trên thiết bị ngay lúc này (các
   tệp thay đổi được sao chép, các tệp bị xóa được xóa ở đích). Tốt nhất cho: một bản sao
   nhanh, luôn cập nhật, ví dụ tới một remote đám mây. Lưu ý rằng APK vẫn được lưu ở dạng
@@ -227,7 +255,7 @@ người.
 
 Bạn có thể chọn mức nén cho một bản sao lưu Full:
 
-- **none**: không nén (nhanh nhất, lớn nhất).
+- **không**: không nén (nhanh nhất, lớn nhất).
 - **lz4**: nén rất nhanh, nhẹ.
 - **zstd**: mặc định, một cân bằng mạnh giữa tốc độ và tỷ lệ. Bạn cũng có thể chọn một mức
   (ví dụ một mức cao hơn cho một tệp nhỏ hơn).
@@ -247,7 +275,7 @@ phục được trên một thiết bị khác và mở được trên một PC.
 cũng có sẵn cho các kho lưu trữ đã mã hóa mà bạn muốn mở bằng một cú nhấp đúp và một mật
 khẩu.)
 
-Khi một bản sao lưu được mã hóa, **siêu dữ liệu của nó cũng được niêm phong** - các quyền, nhãn
+Khi một bản sao lưu được mã hóa, **siêu dữ liệu của nó cũng được niêm phong**, các quyền, nhãn
 ứng dụng, kích thước tập tin và danh sách tập tin đều được mã hóa, nên bất kỳ ai chỉ lấy được các
 tập tin (một bản sao trên đám mây, một thẻ SD đã tháo ra) chẳng học được gì từ chúng. WebUI vẫn
 liệt kê các bản sao lưu đã mã hóa của bạn tức thì, vì một stub liệt kê nhỏ được giữ ở dạng mã hóa
@@ -289,7 +317,7 @@ remote rồi thất bại giữa chừng. (Kiểm tra dung lượng là cho các
 
 ### 5.6 Sao lưu đặc biệt (tin nhắn, nhật ký cuộc gọi, Wi-Fi, Bluetooth, lịch, hình nền, DNS, cài đặt hệ thống)
 
-Bên dưới các danh sách ứng dụng trong tab **Backups**, **Sao lưu đặc biệt** bao gồm dữ liệu
+Bên dưới các danh sách ứng dụng trong tab **Bản sao lưu**, **Sao lưu đặc biệt** bao gồm dữ liệu
 toàn hệ thống không gắn với một ứng dụng đơn lẻ. Chọn các hạng mục và sao lưu chúng, chúng được
 lưu trữ với cùng việc bảo toàn SELinux/xattr và mã hóa tùy chọn như các bản sao lưu ứng dụng. Các
 hạng mục là:
@@ -345,7 +373,7 @@ thể mang theo thiết lập root của mình qua một lần xóa sạch hoặ
 
 - **Toàn bộ hoặc chọn lọc.** Sao lưu toàn bộ `/data/adb`, hoặc mở cây tệp và chọn chính xác các
   thư mục và tệp bạn muốn, một thư mục được tích một nửa chỉ bao gồm các mục con mà bạn đã tích.
-- **Mọi thứ nằm trong tay bạn.** Cây là trung lập - không có gì được chọn trước hoặc bị ẩn, ngoại
+- **Mọi thứ nằm trong tay bạn.** Cây là trung lập, không có gì được chọn trước hoặc bị ẩn, ngoại
   trừ các tệp làm việc của chính VDBackup, mà nếu không thì nó sẽ chỉ sao lưu chính mình. Nén và
   mã hóa là cùng các tùy chọn khả chuyển như bất kỳ bản sao lưu nào khác.
 - **Khôi phục giữ cho root hoạt động.** Mỗi tệp được ghi lại với chủ sở hữu, nhóm, chế độ và ngữ
@@ -357,7 +385,7 @@ thể mang theo thiết lập root của mình qua một lần xóa sạch hoặ
 
 ## 6. Khôi phục một bản sao lưu
 
-Mở tab **Backups**, chọn bản sao lưu bạn muốn, và bắt đầu khôi phục. Vì khôi phục là một
+Mở tab **Bản sao lưu**, chọn bản sao lưu bạn muốn, và bắt đầu khôi phục. Vì khôi phục là một
 hành động phá hủy, VDBackup yêu cầu bạn **xác nhận** trước, và nó ghi lại hành động trong
 một nhật ký kiểm toán cục bộ.
 
@@ -380,7 +408,7 @@ Các tùy chọn khôi phục hữu ích:
   Chọn các mục bạn muốn trên màn hình khôi phục.
 - Đối với các bản sao lưu **Snapshot** và **Mirror**, lần khôi phục kéo từ kho có phiên bản
   hoặc bản sao được phản chiếu tương ứng.
-- **Install source**: theo mặc định một ứng dụng đã khôi phục báo cáo **Play Store** là
+- **Nguồn cài đặt**: theo mặc định một ứng dụng đã khôi phục báo cáo **Play Store** là
   nguồn cài đặt của nó (thay vì trông như được cài ngoài), đó là điều mà hầu hết các ứng dụng
   và các bài kiểm tra ứng dụng mong đợi. Bạn có thể tắt điều này trên toàn cục trong Settings
   hoặc theo từng lần khôi phục, và khi tắt thì nguồn cài đặt gốc được giữ lại. Một công tắc
@@ -388,28 +416,37 @@ Các tùy chọn khôi phục hữu ích:
   nguồn gói của ứng dụng trông như được cài từ Play, nó chỉnh sửa cơ sở dữ liệu gói của hệ
   thống (được sao lưu trước tiên) và có hiệu lực sau khi khởi động lại.
 
-**Khôi phục hàng loạt.** Tab **Backups** có chế độ **Select**, giống như cách tab Apps có nó
-cho sao lưu hàng loạt. Bật **Select**, đánh dấu các bản sao lưu bạn muốn bằng các ô đánh dấu
+**Khôi phục hàng loạt.** Tab **Bản sao lưu** có chế độ **Chọn**, giống như cách tab Apps có nó
+cho sao lưu hàng loạt. Bật **Chọn**, đánh dấu các bản sao lưu bạn muốn bằng các ô đánh dấu
 của chúng, và khôi phục tất cả cùng một lúc. Một hộp thoại tùy chọn duy nhất bao trùm toàn bộ
 lựa chọn, việc xác nhận ghi đè, kiểm tra khôi phục và tùy chọn nguồn cài đặt áp dụng cho mọi
 bản sao lưu bạn đã chọn, và chúng được khôi phục lần lượt nối tiếp nhau.
 
 **Xóa một bản sao lưu.** Mở chi tiết của một bản sao lưu (hoặc lịch sử của một ứng dụng) và
-dùng **Delete**, bạn được yêu cầu xác nhận, và việc xóa được ghi vào nhật ký hoạt động. Bạn
+dùng **Xóa**, bạn được yêu cầu xác nhận, và việc xóa được ghi vào nhật ký hoạt động. Bạn
 cũng có thể giới hạn số bản sao lưu giữ lại cho mỗi ứng dụng (lưu giữ) để các bản cũ được tỉa
 tự động.
 
 **Gắn một ứng dụng đã cài làm ứng dụng hệ thống.** Từ lịch sử sao lưu của một ứng dụng,
 **Mount as system** dàn dựng APK của ứng dụng vào một mô-đun con overlay của VDBackup để trình
 quản lý root phục vụ nó từ `/system/app` (hoặc `/system/priv-app`), phân vùng `/system` thật không bao
-giờ bị chạm tới. Với **NoMount** trên KernelSU nó áp dụng trực tiếp, nếu không thì nó áp dụng
+giờ bị chạm tới. Một ứng dụng có đặc quyền cũng được tự động ghi danh sách cho phép privapp-permissions
+của nó, nên các quyền đặc quyền của nó được cấp trên các ROM thực thi chúng. Với **NoMount** trên KernelSU nó áp dụng trực tiếp, nếu không thì nó áp dụng
 sau khi khởi động lại. Điều này không bao giờ phụ thuộc vào việc NoMount phải được cài.
+
+**Đặt hoặc xóa nguồn cài đặt của một ứng dụng đã cài.** Từ lịch sử sao lưu của một ứng dụng,
+**Nguồn cài đặt** mở một hộp thoại cho thấy những gì hệ thống hiện ghi nhận là đã cài ứng dụng đó, và
+cảnh báo bạn nếu ứng dụng là một dấu hiệu nhận biết (tell): một ứng dụng hệ thống vẫn còn mang một
+trình cài đặt từ cửa hàng, điều mà không ứng dụng hệ thống thật nào có. Bạn có thể **xóa** nguồn (để nó
+trông như một ứng dụng hệ thống thật) hoặc **đặt nó thành Play Store** (để nó trông như được cài từ cửa
+hàng). Cơ sở dữ liệu gói được sao lưu trước tiên và thay đổi có hiệu lực sau khi khởi động lại. Xóa
+nguồn là bước tiếp theo tự nhiên sau khi gắn một ứng dụng làm ứng dụng hệ thống.
 
 ## 7. Đích: cục bộ và từ xa
 
 Theo mặc định, các bản sao lưu được ghi vào bộ nhớ **cục bộ** dưới thư mục trạng thái của
-mô-đun. Bạn cũng có thể thêm các đích từ xa trong tab **Destinations**. Đối với đích cục bộ, **Browse**
-mở một bộ chọn thư mục để bạn chọn một thư mục con trong bộ nhớ dùng chung (`/sdcard`) thay vì nhập đường dẫn.
+mô-đun. Bạn cũng có thể thêm các đích từ xa trong tab **Đích**. Đối với đích cục bộ, **Duyệt**
+mở một bộ chọn thư mục để bạn chọn một thư mục con thay vì nhập đường dẫn. Bộ chọn hiển thị một lối tắt đến từng ổ lưu trữ, nên bạn có thể sao lưu vào bộ nhớ trong hoặc vào **thẻ SD hoặc ổ USB** có thể tháo rời; những đích sẽ không được mã hóa khi ở trạng thái nghỉ (các đường dẫn hệ thống như `/data/adb`) sẽ bị từ chối. Đối với một đích **từ xa** (một đám mây hoặc remote rclone), trường **path** tùy chọn là một thư mục con trên remote để giữ các bản sao lưu, ví dụ `Backups/Phone`, thay vì gốc của nó; để trống để dùng gốc. Mỗi ứng dụng vẫn có thư mục riêng bên trong.
 
 Việc truyền từ xa được xử lý bởi các công cụ đóng gói sẵn:
 
@@ -417,12 +454,12 @@ Việc truyền từ xa được xử lý bởi các công cụ đóng gói sẵ
   Google Drive** và hơn 70 dịch vụ khác.
 - **rsync** và bộ **ssh/scp/sftp**: cho đồng bộ delta và các đích SSH thuần.
 - **restic**: các kho **Snapshot** đã mã hóa, khử trùng lặp (cục bộ hoặc từ xa).
-- **Telegram**: tài khoản Telegram của riêng bạn làm bộ nhớ ngoài không giới hạn. Chọn đích **Telegram**, đăng nhập một lần (điện thoại -> mã -> mật khẩu hai lớp nếu có), và các bản sao lưu được tải lên một kênh riêng tư. **Restore from Telegram** ở tab Backups kéo một bản sao lưu về thiết bị này, nơi nó khôi phục như mọi bản sao lưu cục bộ. Khôi phục trên **cùng thiết bị** là trường hợp đáng tin cậy (phiên vẫn ở thiết bị đó).
+- **Telegram**: tài khoản Telegram của riêng bạn làm bộ nhớ ngoài không giới hạn. Chọn đích **Telegram**, đăng nhập một lần (điện thoại -> mã -> mật khẩu hai lớp nếu có), và các bản sao lưu được tải lên một kênh riêng tư. **Khôi phục từ Telegram** ở tab Backups kéo một bản sao lưu về thiết bị này, nơi nó khôi phục như mọi bản sao lưu cục bộ. Khôi phục trên **cùng thiết bị** là trường hợp đáng tin cậy (phiên vẫn ở thiết bị đó).
 
 **Tạo một remote đám mây (không cần SSH).** Trong tab Destinations, chọn loại đích
 **rclone** và dùng **Add cloud remote**. Bạn có thể kết nối **bất kỳ backend rclone nào**:
 menu thả xuống cung cấp những cái phổ biến (**Google Drive, Dropbox, OneDrive, Box, pCloud,
-Mega, Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**) cùng một tùy chọn **Custom (advanced)** nơi
+Mega, Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**) cùng một tùy chọn **Tùy chỉnh (nâng cao)** nơi
 bạn gõ bất kỳ loại backend nào khác và các tham số `key=value` của nó. Điền các trường
 (host/user/password, hoặc các khóa S3, chẳng hạn) và lưu. Với các nhà cung cấp đăng nhập cho
 bạn bằng trình duyệt (Google Drive, Dropbox, OneDrive, Box, pCloud) hãy dùng nút **Authorize
@@ -440,7 +477,7 @@ Hai quy tắc giữ cho việc dùng từ xa an toàn:
 
 **Chính sách mạng (Wi-Fi so với dữ liệu di động).** Trong Settings, "Cloud transfers over"
 cho phép bạn hạn chế loại kết nối nào mà các lần truyền đám mây có thể dùng: **Wi-Fi và dữ
-liệu di động** (mặc định), **chỉ Wi-Fi**, hoặc **chỉ dữ liệu di động**. Khi bạn hạn chế nó,
+liệu di động** (mặc định), **Chỉ Wi-Fi**, hoặc **Chỉ dữ liệu di động**. Khi bạn hạn chế nó,
 mọi lần truyền đám mây, thủ công hay theo lịch, tải lên hay khôi phục, kiểm tra kết nối
 đang hoạt động trước và từ chối chạy trên kết nối sai, nên một chính sách chỉ-Wi-Fi không
 bao giờ tiêu dữ liệu di động. Các bản sao lưu cục bộ không bao giờ bị ảnh hưởng.
@@ -476,7 +513,8 @@ lập lịch bạn định nghĩa một công việc với:
 
 - một **mục tiêu**: một ứng dụng duy nhất, một tập hợp ứng dụng, hoặc **tất cả ứng dụng**
   (trừ danh sách ứng dụng loại trừ), và các mục/chế độ để dùng,
-- một **hành động**: **Back up** (mặc định) hoặc **Restore latest**, khôi phục bản sao lưu
+- **người dùng cần sao lưu**: trên thiết bị có nhiều hơn một người dùng, chọn những người dùng cụ thể hoặc **Tất cả người dùng** (cũng bao gồm một người dùng được thêm sau, chẳng hạn một hồ sơ công việc); khi đó công việc chạy một bản sao lưu cho mỗi người dùng,
+- một **hành động**: **Sao lưu** (mặc định) hoặc **Khôi phục bản mới nhất**, khôi phục bản sao lưu
   gần nhất của mỗi ứng dụng mục tiêu,
 - một đích,
 - một **lịch kiểu cron**: theo giờ, theo ngày hoặc theo tuần, vào một thời điểm bạn chọn
@@ -498,7 +536,7 @@ kế tiếp**: lịch của nó không đẩy tiến, nên nó chạy ngay khi �
 an toàn nhiệt tích hợp cũng bỏ qua một công việc theo lịch khi thiết bị quá nóng. Mỗi lần bỏ qua
 như vậy được ghi vào nhật ký hoạt động.
 
-**Khôi phục theo lịch ghi đè ở mỗi lần chạy.** Một công việc **Restore latest** khôi phục lại
+**Khôi phục theo lịch ghi đè ở mỗi lần chạy.** Một công việc **Khôi phục bản mới nhất** khôi phục lại
 bản sao lưu gần nhất của mỗi ứng dụng mục tiêu mỗi khi nó kích hoạt, và khôi phục là hành động
 phá hủy: ở mỗi lần chạy nó **ghi đè dữ liệu hiện tại của ứng dụng** bằng bản sao lưu gần nhất.
 Điều này là có chủ đích và phải tự chọn, chỉ chọn nó khi bạn muốn giữ các mục tiêu ở bản sao
@@ -519,15 +557,15 @@ lúc (chọn nhiều), và các ứng dụng bị loại trừ được cả hai
 
 **Thẻ ứng dụng.** Chạm vào một ứng dụng trong Cài đặt (Mục và thẻ theo ứng dụng) để gán cho nó các nhãn tự do, ví dụ games hoặc work. Các nhãn của bạn sau đó hiện ra dưới dạng chip chạm để bật/tắt phía trên danh sách ứng dụng: chạm vào một hoặc nhiều chip để hiện các ứng dụng mang bất kỳ nhãn nào trong số đó, và sao lưu cả nhóm cùng lúc. Bạn cũng có thể mở nó từ tab Ứng dụng: chạm vào một ứng dụng, rồi chọn Mục và thẻ.
 
-**Nhật ký hoạt động.** Tab Schedule có một nút **View activity log** mở ra một màn hình đầy đủ (ngay
+**Nhật ký hoạt động.** Tab Schedule có một nút **Xem nhật ký hoạt động** mở ra một màn hình đầy đủ (ngay
 lập tức) hiển thị dấu vết kiểm toán cục bộ, sao lưu, khôi phục, xóa, các lần chạy theo lịch và tự
-động, và các lần tỉa, mới nhất trước. Một hành động **Export logs** lưu một tệp nhật ký (trong thư
+động, và các lần tỉa, mới nhất trước. Một hành động **Xuất nhật ký** lưu một tệp nhật ký (trong thư
 mục sao lưu) mà bạn có thể đính kèm vào một báo cáo phản hồi hoặc báo lỗi.
 
 ## 9. Di chuyển vào: nhập Neo-Backup và Android-DataBackup
 
 Nếu bạn đến từ Neo-Backup hoặc Android-DataBackup, bạn không phải bắt đầu lại từ đầu. Từ tab
-**Backups** bạn có thể **nhập** các bản sao lưu hiện có của mình:
+**Bản sao lưu** bạn có thể **nhập** các bản sao lưu hiện có của mình:
 
 1. Hướng VDBackup vào vị trí sao lưu Neo-Backup hoặc Android-DataBackup hiện có của bạn
    (import-scan liệt kê những gì nó tìm thấy ở đó).

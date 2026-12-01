@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](de-ARCHITECTURE) · [العربية](de-ARCHITECTURE) · [Čeština](de-ARCHITECTURE) · Deutsch · [Español](de-ARCHITECTURE) · [فارسی](de-ARCHITECTURE) · [Français](de-ARCHITECTURE) · [हिन्दी](de-ARCHITECTURE) · [Bahasa Indonesia](de-ARCHITECTURE) · [Italiano](de-ARCHITECTURE) · [日本語](de-ARCHITECTURE) · [한국어](de-ARCHITECTURE) · [Nederlands](de-ARCHITECTURE) · [Polski](de-ARCHITECTURE) · [Português](de-ARCHITECTURE) · [Русский](de-ARCHITECTURE) · [Svenska](de-ARCHITECTURE) · [ไทย](de-ARCHITECTURE) · [Türkçe](de-ARCHITECTURE) · [Українська](de-ARCHITECTURE) · [Tiếng Việt](de-ARCHITECTURE) · [中文](de-ARCHITECTURE)
+
+---
+
 # Architektur
 
 VDBackup ist ein Root-WebUI-Modul. Es besteht aus drei Schichten: der **WebUI** (was Sie sehen),
@@ -79,7 +107,7 @@ untenstehende Versprechen absolut:
   Backup keine Metadaten (Berechtigungen, App-Bezeichnung, Größen, die Dateiliste) an jemanden
   preisgibt, der nur die Dateien hat; `manifest.json` bleibt ein kleiner, nicht sensibler
   Marker, sodass jeder "hier liegt ein Backup"-Pfad weiterhin funktioniert. Ein winziger
-  Auflistungs-Stub wird zweimal vorgehalten - verschlüsselt mit einem Geräteschlüssel (die
+  Auflistungs-Stub wird zweimal vorgehalten, verschlüsselt mit einem Geräteschlüssel (die
   WebUI listet schnell ohne die Passphrase auf) und mit der Passphrase (ein auf ein anderes
   Gerät verschobenes Backup bleibt dort auflistbar). Das Verzeichnis behält seinen
   `<package>/<timestamp>`-Namen, sodass das Paket das Einzige ist, was der Pfad noch verrät;

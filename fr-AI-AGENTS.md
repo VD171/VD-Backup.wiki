@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](fr-AI-AGENTS) · [العربية](fr-AI-AGENTS) · [Čeština](fr-AI-AGENTS) · [Deutsch](fr-AI-AGENTS) · [Español](fr-AI-AGENTS) · [فارسی](fr-AI-AGENTS) · Français · [हिन्दी](fr-AI-AGENTS) · [Bahasa Indonesia](fr-AI-AGENTS) · [Italiano](fr-AI-AGENTS) · [日本語](fr-AI-AGENTS) · [한국어](fr-AI-AGENTS) · [Nederlands](fr-AI-AGENTS) · [Polski](fr-AI-AGENTS) · [Português](fr-AI-AGENTS) · [Русский](fr-AI-AGENTS) · [Svenska](fr-AI-AGENTS) · [ไทย](fr-AI-AGENTS) · [Türkçe](fr-AI-AGENTS) · [Українська](fr-AI-AGENTS) · [Tiếng Việt](fr-AI-AGENTS) · [中文](fr-AI-AGENTS)
+
+---
+
 # Piloter VDBackup depuis un agent IA
 
 VDBackup est conçu pour qu'un assistant ou un agent IA puisse administrer **tout** le contenu et
@@ -58,7 +86,7 @@ destinations cloud (`rclone`/`restic`/ssh) communiquent avec le réseau.
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (se rattache après reconnexion) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | liste d'apps / icônes base64 par lot |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = les métadonnées sont scellées ; `locked` = chiffré et cet appareil ne peut même pas lire le stub de listage, p. ex. une sauvegarde venant d'un autre appareil - elle se restaure quand même avec la phrase de passe) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = les métadonnées sont scellées ; `locked` = chiffré et cet appareil ne peut même pas lire le stub de listage, p. ex. une sauvegarde venant d'un autre appareil, elle se restaure quand même avec la phrase de passe) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` définit ou efface le nom personnalisé d'une sauvegarde (`note`) et les `tags` libres, stocké dans un fichier annexe qui voyage avec la sauvegarde, interrogeable depuis `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` utilisateurs Android de l'appareil (multi-utilisateur). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` sous-dossiers d'un chemin (sélecteur de dossier). |
@@ -78,12 +106,14 @@ destinations cloud (`rclone`/`restic`/ssh) communiquent avec le réseau.
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` restaure une sauvegarde de chemin vers son emplacement d'origine (`confirm` le conditionne, détaché) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` un niveau paresseux de l'arbre /data/adb (par défaut `/data/adb`), pour le sélecteur. |
 | `adb-du` | `{path}` | `{ok,size}` taille récursive en octets d'un sous-arbre /data/adb, à la demande. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` sauvegarde /data/adb - complet (omettre `paths`) ou les sous-chemins choisis - avec une fidélité SELinux/propriétaire par fichier, sous `.adb/` (détaché) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` restaure une sauvegarde /data/adb PAR-DESSUS l'arbre vivant - complet ou sous-chemins choisis - en conservant le contexte de chaque fichier (jamais un chcon global), `confirm` le conditionne (détaché) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` sauvegarde /data/adb, complet (omettre `paths`) ou les sous-chemins choisis, avec une fidélité SELinux/propriétaire par fichier, sous `.adb/` (détaché) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` restaure une sauvegarde /data/adb PAR-DESSUS l'arbre vivant, complet ou sous-chemins choisis, en conservant le contexte de chaque fichier (jamais un chcon global), `confirm` le conditionne (détaché) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` les sauvegardes du système de fichiers /data/adb. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` la liste de fichiers détaillée stockée d'une sauvegarde, pour le sélecteur d'arbre de restauration. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | monte une app installée en tant qu'app système (sous-module sans système, en direct via NoMount sinon au prochain démarrage) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | monte une app installée en tant qu'app système (sous-module sans système, en direct via NoMount sinon au prochain démarrage); `priv:true` la sert depuis `/system/priv-app` et écrit automatiquement sa liste d'autorisation privapp-permissions |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` la source d'installation en direct d'une app et si elle est un signe révélateur (une app système portant encore un installateur de store); en lecture seule, identique pour chaque utilisateur |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` définit ou efface la source d'installation enregistrée d'une app installée (détaché). `clear` lui donne l'air d'une app système, `store` règle l'installateur et le paquet d'origine sur le Play Store. La base de données des paquets est sauvegardée d'abord; prend effet après un redémarrage |
 | `companion-status` / `companion-install` | `{}` | statut du compagnon Google Drive / installation à la demande |
 | `telegram-check` | `{}` | état de la session Telegram (`user` null = non connecté) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | connexion Telegram, `sign-in` renvoie `2FA_REQUIRED` si le compte a la 2FA et qu'il manque `password` |
@@ -187,6 +217,8 @@ Une tâche planifiée choisit **une** cible et une **action** :
   "package": "com.example.app",   // une seule app   (OU)
   "packages": ["com.a","com.b"],  // un ensemble d'apps   (OU)
   "all": true,                    // toutes les apps, moins la liste des apps exclues
+  "user": 0,                      // un utilisateur Android à sauvegarder (par défaut 0, le propriétaire)
+  "users": "all",                 // OU plusieurs utilisateurs : "all" (chaque utilisateur à l'exécution) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -204,6 +236,11 @@ Donnez exactement **un** parmi `package`, `packages` ou `all` pour la cible. Une
 habituels `mode`/`dest`/`keep`/`items`. Une tâche `restore` (`action: "restore"`) restaure la sauvegarde la
 **plus récente** de chaque app ciblée (ou une `ref` explicite) et **écrase les données actuelles de l'app à
 chaque exécution**: c'est délibéré et opt-in, ne la définissez donc que sur demande directe de l'utilisateur.
+
+Ciblez les utilisateurs avec soit `user` (un seul id d'utilisateur Android, par défaut 0, le propriétaire),
+soit `users` : un tableau d'ids, ou la chaîne `"all"` pour couvrir chaque utilisateur présent à l'exécution,
+afin qu'un profil professionnel ajouté plus tard soit toujours sauvegardé. La tâche exécute une sauvegarde
+par utilisateur ; ne donnez aucun des deux champs et elle utilise le propriétaire (utilisateur 0).
 
 ### Conditionnement du planificateur
 
@@ -358,7 +395,7 @@ leurs données et configs), pilotés par un sélecteur d'arbre paresseux (`adb-l
 - Complet ou sélectif aux deux bouts : omettez `paths` pour tout, ou passez les sous-chemins choisis
   (relatifs à /data/adb), la restauration prend les mêmes `paths`.
 - **Fidélité par fichier :** l'archive conserve le contexte SELinux, le propriétaire et les xattrs de
-  chaque fichier, et la restauration s'appuie dessus - elle n'applique JAMAIS un `chcon` global, qui
+  chaque fichier, et la restauration s'appuie dessus, elle n'applique JAMAIS un `chcon` global, qui
   aplatirait les contextes hétérogènes de /data/adb et casserait root. `adb-restore` extrait PAR-DESSUS
   l'arbre vivant, il ne l'efface jamais.
 - Auto-référence : la sortie propre de la sauvegarde et le staging du module sont exclus, donc une

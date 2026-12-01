@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-ARCHITECTURE) · [العربية](vi-ARCHITECTURE) · [Čeština](vi-ARCHITECTURE) · [Deutsch](vi-ARCHITECTURE) · [Español](vi-ARCHITECTURE) · [فارسی](vi-ARCHITECTURE) · [Français](vi-ARCHITECTURE) · [हिन्दी](vi-ARCHITECTURE) · [Bahasa Indonesia](vi-ARCHITECTURE) · [Italiano](vi-ARCHITECTURE) · [日本語](vi-ARCHITECTURE) · [한국어](vi-ARCHITECTURE) · [Nederlands](vi-ARCHITECTURE) · [Polski](vi-ARCHITECTURE) · [Português](vi-ARCHITECTURE) · [Русский](vi-ARCHITECTURE) · [Svenska](vi-ARCHITECTURE) · [ไทย](vi-ARCHITECTURE) · [Türkçe](vi-ARCHITECTURE) · [Українська](vi-ARCHITECTURE) · Tiếng Việt · [中文](vi-ARCHITECTURE)
+
+---
+
 # Kiến trúc
 
 VDBackup là một mô-đun WebUI chạy root. Nó có ba lớp: **WebUI** (những gì bạn thấy),
@@ -77,7 +105,7 @@ Kể từ bản phát hành công khai đầu tiên trở đi, lời hứa dư�
   hóa bằng cụm mật khẩu trong `manifest.full.age`, nên một bản sao lưu không rò rỉ siêu dữ liệu nào
   (quyền, nhãn ứng dụng, kích thước, danh sách tập tin) cho ai chỉ giữ các tập tin; `manifest.json`
   vẫn là một điểm đánh dấu nhỏ không nhạy cảm để mọi lối "một bản sao lưu nằm ở đây" vẫn hoạt động.
-  Một stub liệt kê nhỏ xíu được giữ hai lần - mã hóa bằng khóa thiết bị (WebUI liệt kê nhanh mà
+  Một stub liệt kê nhỏ xíu được giữ hai lần, mã hóa bằng khóa thiết bị (WebUI liệt kê nhanh mà
   không cần cụm mật khẩu) và bằng cụm mật khẩu (một bản sao lưu được chuyển sang thiết bị khác vẫn
   liệt kê được ở đó). Thư mục giữ tên `<package>/<timestamp>` của nó, nên gói là thứ duy nhất mà
   lối vẫn để lộ; mọi thứ khác đều được niêm phong.

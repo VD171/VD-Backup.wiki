@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](zh-BINARIES) · [العربية](zh-BINARIES) · [Čeština](zh-BINARIES) · [Deutsch](zh-BINARIES) · [Español](zh-BINARIES) · [فارسی](zh-BINARIES) · [Français](zh-BINARIES) · [हिन्दी](zh-BINARIES) · [Bahasa Indonesia](zh-BINARIES) · [Italiano](zh-BINARIES) · [日本語](zh-BINARIES) · [한국어](zh-BINARIES) · [Nederlands](zh-BINARIES) · [Polski](zh-BINARIES) · [Português](zh-BINARIES) · [Русский](zh-BINARIES) · [Svenska](zh-BINARIES) · [ไทย](zh-BINARIES) · [Türkçe](zh-BINARIES) · [Українська](zh-BINARIES) · [Tiếng Việt](zh-BINARIES) · 中文
+
+---
+
 # 捆绑的二进制文件：来历与审计
 
 在 VDBackup 中，隐私和安全并非可选项。备份工具以 root 身份处理你最私密的数据，因此你必须能够

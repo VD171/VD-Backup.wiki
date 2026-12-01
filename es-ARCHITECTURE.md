@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](es-ARCHITECTURE) · [العربية](es-ARCHITECTURE) · [Čeština](es-ARCHITECTURE) · [Deutsch](es-ARCHITECTURE) · Español · [فارسی](es-ARCHITECTURE) · [Français](es-ARCHITECTURE) · [हिन्दी](es-ARCHITECTURE) · [Bahasa Indonesia](es-ARCHITECTURE) · [Italiano](es-ARCHITECTURE) · [日本語](es-ARCHITECTURE) · [한국어](es-ARCHITECTURE) · [Nederlands](es-ARCHITECTURE) · [Polski](es-ARCHITECTURE) · [Português](es-ARCHITECTURE) · [Русский](es-ARCHITECTURE) · [Svenska](es-ARCHITECTURE) · [ไทย](es-ARCHITECTURE) · [Türkçe](es-ARCHITECTURE) · [Українська](es-ARCHITECTURE) · [Tiếng Việt](es-ARCHITECTURE) · [中文](es-ARCHITECTURE)
+
+---
+
 # Arquitectura
 
 VDBackup es un módulo WebUI root. Tiene tres capas: la **WebUI** (lo que ves),
@@ -77,7 +105,7 @@ desarrollo no están cubiertas. Desde la primera versión pública en adelante, 
   completo se cifra con la passphrase en `manifest.full.age`, así que un backup no filtra ningún
   metadato (permisos, etiqueta de la app, tamaños, la lista de archivos) a quien solo tenga los
   archivos; `manifest.json` queda como un pequeño marcador no sensible para que toda ruta del tipo
-  "aquí vive un backup" siga funcionando. Se guarda dos veces un stub de listado diminuto - cifrado
+  "aquí vive un backup" siga funcionando. Se guarda dos veces un stub de listado diminuto, cifrado
   con una clave del dispositivo (la WebUI lista rápido sin la passphrase) y con la passphrase (un
   backup movido a otro dispositivo sigue siendo listable allí). El directorio conserva su nombre
   `<package>/<timestamp>`, así que el paquete es lo único que la ruta todavía revela; todo lo demás

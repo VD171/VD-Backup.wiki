@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ko-RECOVERY) · [العربية](ko-RECOVERY) · [Čeština](ko-RECOVERY) · [Deutsch](ko-RECOVERY) · [Español](ko-RECOVERY) · [فارسی](ko-RECOVERY) · [Français](ko-RECOVERY) · [हिन्दी](ko-RECOVERY) · [Bahasa Indonesia](ko-RECOVERY) · [Italiano](ko-RECOVERY) · [日本語](ko-RECOVERY) · 한국어 · [Nederlands](ko-RECOVERY) · [Polski](ko-RECOVERY) · [Português](ko-RECOVERY) · [Русский](ko-RECOVERY) · [Svenska](ko-RECOVERY) · [ไทย](ko-RECOVERY) · [Türkçe](ko-RECOVERY) · [Українська](ko-RECOVERY) · [Tiếng Việt](ko-RECOVERY) · [中文](ko-RECOVERY)
+
+---
+
 # VDBackup, PC에서 백업 복구하기 (Windows / macOS / Linux)
 
 VDBackup 백업은 **표준 형식**을 사용하므로, 이 모듈 없이 어디서나 열 수 있습니다.
@@ -13,7 +41,7 @@ VDBackup 백업은 **표준 형식**을 사용하므로, 이 모듈 없이 어�
 새어 나가지 않습니다. 이 경우 폴더에는 `manifest.full.age`(전체 manifest)와 두 개의 작은
 `stub.*.age` 파일도 들어 있습니다. 이때 `manifest.json`은 민감하지 않은 작은 표시자일
 뿐이며, 실제 세부 정보는 `manifest.full.age`에 있습니다. 이식 가능한 모든 것(데이터
-아카이브와 `manifest.full.age`)은 **passphrase**만으로 복호화됩니다 - 1단계를 참조하세요.
+아카이브와 `manifest.full.age`)은 **passphrase**만으로 복호화됩니다, 1단계를 참조하세요.
 `stub.dev.age` / `stub.pass.age` 파일은 모듈의 기기 내 목록 캐시일 뿐이므로, PC에서는
 무시해도 됩니다.
 
@@ -26,7 +54,7 @@ VDBackup 백업은 **표준 형식**을 사용하므로, 이 모듈 없이 어�
 
 ## 1. 복호화 (파일이 `.age`로 끝나는 경우에만)
 
-Passphrase (이식 가능한 방법 - passphrase만 있으면 어떤 PC에서든 동작):
+Passphrase (이식 가능한 방법, passphrase만 있으면 어떤 PC에서든 동작):
 
 ```
 age -d -o data.tar.zst  data.tar.zst.age      # age will prompt for the passphrase

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](th-AI-AGENTS) · [العربية](th-AI-AGENTS) · [Čeština](th-AI-AGENTS) · [Deutsch](th-AI-AGENTS) · [Español](th-AI-AGENTS) · [فارسی](th-AI-AGENTS) · [Français](th-AI-AGENTS) · [हिन्दी](th-AI-AGENTS) · [Bahasa Indonesia](th-AI-AGENTS) · [Italiano](th-AI-AGENTS) · [日本語](th-AI-AGENTS) · [한국어](th-AI-AGENTS) · [Nederlands](th-AI-AGENTS) · [Polski](th-AI-AGENTS) · [Português](th-AI-AGENTS) · [Русский](th-AI-AGENTS) · [Svenska](th-AI-AGENTS) · ไทย · [Türkçe](th-AI-AGENTS) · [Українська](th-AI-AGENTS) · [Tiếng Việt](th-AI-AGENTS) · [中文](th-AI-AGENTS)
+
+---
+
 # การควบคุม VDBackup จาก AI agent
 
 VDBackup ถูกสร้างขึ้นเพื่อให้ผู้ช่วย AI หรือ agent สามารถจัดการเนื้อหาและการกระทำ **ทุกอย่าง**
@@ -57,7 +85,7 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (เชื่อมต่อใหม่หลังรีคอนเนกต์) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | รายการแอป / ไอคอน base64 แบบกลุ่ม |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = เมทาดาทาถูกผนึก; `locked` = เข้ารหัสและอุปกรณ์นี้อ่านแม้แต่ stub การแสดงรายการไม่ได้ เช่น backup จากอีกอุปกรณ์ - มันยังกู้คืนได้ด้วย passphrase) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = เมทาดาทาถูกผนึก; `locked` = เข้ารหัสและอุปกรณ์นี้อ่านแม้แต่ stub การแสดงรายการไม่ได้ เช่น backup จากอีกอุปกรณ์, มันยังกู้คืนได้ด้วย passphrase) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` ตั้งหรือล้างชื่อที่กำหนดเองของการสำรองข้อมูล (`note`) และ `tags` อิสระ จัดเก็บในไฟล์ประกอบที่เดินทางไปพร้อมกับการสำรองข้อมูล ค้นหาได้จาก `list-backups` |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` ผู้ใช้ Android ของอุปกรณ์ (หลายผู้ใช้). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` ไดเรกทอรีย่อยของพาธ (ตัวเลือกโฟลเดอร์). |
@@ -77,12 +105,14 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` กู้คืนการสำรองพาธไปยังตำแหน่งเดิมของมัน (`confirm` เป็นตัวกั้น, detached) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` หนึ่งระดับแบบ lazy ของต้นไม้ /data/adb (ค่าเริ่มต้น `/data/adb`) สำหรับตัวเลือก |
 | `adb-du` | `{path}` | `{ok,size}` ขนาดไบต์แบบเวียนเกิดของซับทรี /data/adb หนึ่งอัน ตามคำขอ |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` สำรอง /data/adb - ทั้งหมด (ละ `paths`) หรือซับพาธที่เลือก - ด้วยความเที่ยงตรง SELinux/เจ้าของต่อไฟล์ ใต้ `.adb/` (detached) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` กู้คืนการสำรอง /data/adb ทับต้นไม้ที่ใช้งานอยู่ - ทั้งหมดหรือซับพาธที่เลือก - โดยคงบริบทของแต่ละไฟล์ (ไม่เคยใช้ chcon แบบเหมารวม), `confirm` เป็นตัวกั้น (detached) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` สำรอง /data/adb, ทั้งหมด (ละ `paths`) หรือซับพาธที่เลือก, ด้วยความเที่ยงตรง SELinux/เจ้าของต่อไฟล์ ใต้ `.adb/` (detached) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` กู้คืนการสำรอง /data/adb ทับต้นไม้ที่ใช้งานอยู่, ทั้งหมดหรือซับพาธที่เลือก, โดยคงบริบทของแต่ละไฟล์ (ไม่เคยใช้ chcon แบบเหมารวม), `confirm` เป็นตัวกั้น (detached) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` การสำรองระบบไฟล์ /data/adb |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` รายการไฟล์แบบละเอียดที่เก็บไว้ของการสำรอง สำหรับตัวเลือกต้นไม้กู้คืน |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | เมานต์แอปที่ติดตั้งให้เป็นแอประบบ (โมดูลย่อยแบบ systemless, มีผลทันทีผ่าน NoMount มิฉะนั้นเมื่อบูตครั้งถัดไป) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | เมานต์แอปที่ติดตั้งให้เป็นแอประบบ (โมดูลย่อยแบบ systemless, มีผลทันทีผ่าน NoMount มิฉะนั้นเมื่อบูตครั้งถัดไป); `priv:true` เสิร์ฟมันจาก `/system/priv-app` และเขียนรายการอนุญาต privapp-permissions ของมันโดยอัตโนมัติ |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` แหล่งติดตั้งสดของแอปและว่ามันเป็นตัวบ่งชี้ (tell) หรือไม่ (แอประบบที่ยังคงมีตัวติดตั้งจากสโตร์ติดอยู่); อ่านอย่างเดียว เหมือนกันสำหรับทุกผู้ใช้ |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` ตั้งค่าหรือล้างแหล่งติดตั้งที่บันทึกไว้ของแอปที่ติดตั้งไว้ (detached). `clear` ทำให้มันดูเหมือนแอประบบ, `store` ตั้งตัวติดตั้งและ package ตัวเริ่มต้นเป็น Play Store ฐานข้อมูล package ของระบบจะถูกสำรองไว้ก่อน; มีผลหลังรีบูต |
 | `companion-status` / `companion-install` | `{}` | สถานะ / การติดตั้งตามความต้องการของตัวเสริม Google Drive |
 | `telegram-check` | `{}` | สถานะเซสชัน Telegram (`user` เป็น null = ยังไม่เข้าสู่ระบบ) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | การเข้าสู่ระบบ Telegram, `sign-in` คืนค่า `2FA_REQUIRED` หากบัญชีมี 2FA และไม่มี `password` |
@@ -183,6 +213,8 @@ Neo backup ที่เข้ารหัสไว้ จะรับ `"password
   "package": "com.example.app",   // แอปเดียว   (หรือ)
   "packages": ["com.a","com.b"],  // ชุดของแอป   (หรือ)
   "all": true,                    // แอปทั้งหมด ลบด้วยรายการแอปที่ยกเว้น
+  "user": 0,                      // ผู้ใช้ Android หนึ่งรายที่จะ backup (ค่าเริ่มต้น 0 คือเจ้าของ)
+  "users": "all",                 // หรือหลายผู้ใช้: "all" (ผู้ใช้ทุกคน ณ เวลาที่รัน) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -200,6 +232,8 @@ Neo backup ที่เข้ารหัสไว้ จะรับ `"password
 จะคง `mode`/`dest`/`keep`/`items` ตามปกติไว้ ส่วนงาน `restore` (`action: "restore"`) จะกู้คืน backup
 **ล่าสุด** ของแต่ละแอปเป้าหมาย (หรือ `ref` ที่ระบุชัดเจน) และ **เขียนทับข้อมูลปัจจุบันของแอปทุกครั้งที่รัน** -
 สิ่งนี้เป็นไปโดยเจตนาและเป็นแบบ opt-in ดังนั้นจงตั้งค่ามันเฉพาะเมื่อผู้ใช้ร้องขอโดยตรงเท่านั้น
+
+กำหนดเป้าหมายผู้ใช้ด้วย `user` (ID ผู้ใช้ Android รายเดียว ค่าเริ่มต้น 0 คือเจ้าของ) หรือ `users`: อาร์เรย์ของ ID หรือสตริง `"all"` เพื่อครอบคลุมผู้ใช้ทุกคนที่มีอยู่ ณ เวลาที่รัน ดังนั้นโปรไฟล์งานที่เพิ่มเข้ามาภายหลังก็ยังถูก backup งานจะรัน backup หนึ่งครั้งต่อผู้ใช้หนึ่งราย หากไม่ระบุทั้งสองฟิลด์ มันจะใช้เจ้าของ (ผู้ใช้ 0)
 
 ### การเกต (gating) ของตัวตั้งเวลา
 
@@ -340,7 +374,7 @@ VDBackup เอง (ผนึกด้วย SHA-256 พร้อมชุด RE
 - ทั้งหมดหรือเลือกเฉพาะที่ทั้งสองปลาย: ละ `paths` สำหรับทุกอย่าง หรือส่งซับพาธที่เลือก
   (สัมพัทธ์กับ /data/adb), การกู้คืนรับ `paths` เดียวกัน
 - **ความเที่ยงตรงต่อไฟล์:** archive เก็บบริบท SELinux เจ้าของ และ xattrs ของแต่ละไฟล์ และการกู้คืน
-  พึ่งพาสิ่งนั้น - มันไม่เคยใช้ `chcon` แบบเหมารวม ซึ่งจะทำให้บริบทที่หลากหลายของ /data/adb แบนราบ
+  พึ่งพาสิ่งนั้น, มันไม่เคยใช้ `chcon` แบบเหมารวม ซึ่งจะทำให้บริบทที่หลากหลายของ /data/adb แบนราบ
   และทำให้ root พัง `adb-restore` แตกไฟล์ทับต้นไม้ที่ใช้งานอยู่ ไม่เคยล้างมันทิ้ง
 - การอ้างอิงตัวเอง: เอาต์พุตของการสำรองเองและ staging ของโมดูลถูกยกเว้น ดังนั้นการสำรองจึงไม่เคยบรรจุตัวมันเอง
 - `adb-index` คืนรายการไฟล์ที่เก็บไว้ของการสำรองเพื่อให้การกู้คืนแสดงต้นไม้ของมันได้, การเลือกใน UI

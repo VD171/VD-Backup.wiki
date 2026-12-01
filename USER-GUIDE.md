@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** English · [العربية](USER-GUIDE) · [Čeština](USER-GUIDE) · [Deutsch](USER-GUIDE) · [Español](USER-GUIDE) · [فارسی](USER-GUIDE) · [Français](USER-GUIDE) · [हिन्दी](USER-GUIDE) · [Bahasa Indonesia](USER-GUIDE) · [Italiano](USER-GUIDE) · [日本語](USER-GUIDE) · [한국어](USER-GUIDE) · [Nederlands](USER-GUIDE) · [Polski](USER-GUIDE) · [Português](USER-GUIDE) · [Русский](USER-GUIDE) · [Svenska](USER-GUIDE) · [ไทย](USER-GUIDE) · [Türkçe](USER-GUIDE) · [Українська](USER-GUIDE) · [Tiếng Việt](USER-GUIDE) · [中文](USER-GUIDE)
+
+---
+
 # VDBackup user guide
 
 A complete, friendly walkthrough of VDBackup, from installing the module to making
@@ -141,7 +169,10 @@ The WebUI is organized into a few tabs:
 - **Apps**: the list of installed apps (user and system), each shown with its real
   name, its package name, and its icon (icons load lazily and are cached, so the list
   stays responsive). The button on a row backs the app up, tapping the row opens that
-  app's backup history, where you can restore any previous backup.
+  app's backup history, where you can restore any previous backup. You can filter the list
+  by **backup state**, not backed up, backed up, or updated since its last backup, and
+  each row carries a small badge for its state, so the apps that still need a backup, or a
+  fresh one after an update, are easy to find.
 - **Backups**: the backups you already have, each showing the app name on one line and
   the package on the next. Tap a backup to see its full details (version, date, size,
   included items, permission counts, and the device it came from). This is also where
@@ -253,7 +284,7 @@ Encryption is **never** tied to your device's hardware keys, so an encrypted bac
 restores on another device and opens on a PC. (A compatible AES-256 zip mode is also
 available for encrypted archives you want to open with a double-click and a password.)
 
-When a backup is encrypted, its **metadata is sealed too** - the permissions, the app
+When a backup is encrypted, its **metadata is sealed too**, the permissions, the app
 label, the file sizes and the file list are all encrypted, so anyone who only gets hold
 of the files (a cloud copy, a removed SD card) learns nothing from them. The WebUI still
 lists your encrypted backups instantly, because a small listing stub is kept encrypted to
@@ -408,8 +439,18 @@ cap how many backups to keep per app (retention) so old ones are pruned automati
 **Mount an installed app as a system app.** From an app's backup history, **Mount as
 system** stages the app's APK into a VDBackup overlay sub-module so the root manager
 serves it from `/system/app` (or `/system/priv-app`), the real `/system` partition is
-never touched. With **NoMount** on KernelSU it applies live, otherwise it applies after a
-reboot. This never depends on NoMount being installed.
+never touched. A privileged app also gets its privapp-permissions allowlist written
+automatically, so its privileged permissions are granted on ROMs that enforce them. With
+**NoMount** on KernelSU it applies live, otherwise it applies after a reboot. This never
+depends on NoMount being installed.
+
+**Set or clear an installed app's install source.** From an app's backup history,
+**Install source** opens a dialog that shows what the system currently records as having
+installed the app, and warns you if the app is a tell: a system app that still carries a
+store installer, which no real system app has. You can **clear** the source (so it looks
+like a real system app) or **set it to the Play Store** (so it looks store-installed). The
+package database is backed up first and the change takes effect after a reboot. Clearing
+the source is the natural follow-up to mounting an app as a system app.
 
 ## 7. Destinations: local and remote
 
@@ -418,7 +459,10 @@ directory. You can also add remote destinations in the **Destinations** tab. For
 destination, **Browse** opens a folder picker so you can pick a sub-folder instead of
 typing the path. The picker shows a shortcut to each storage volume, so you can back up to
 internal storage or to a removable **SD card or USB drive**, destinations that would not
-stay encrypted at rest (system paths such as `/data/adb`) are refused.
+stay encrypted at rest (system paths such as `/data/adb`) are refused. For a **remote**
+destination (a cloud or rclone remote), the optional **path** field is a sub-folder on the
+remote to keep backups in, for example `Backups/Phone`, instead of its root; leave it empty
+to use the root. Each app still gets its own folder inside.
 
 Remote transport is handled by the bundled tools:
 
@@ -501,6 +545,9 @@ you define a job with:
 
 - a **target**: a single app, a set of apps, or **all apps** (minus the excluded-apps
   list), and the items/mode to use,
+- the **users to back up**: on a device with more than one user, pick specific users or
+  **All users** (which also covers a user added later, such as a work profile); the job
+  then runs one backup per user,
 - an **action**: **Back up** (the default) or **Restore latest**, which restores each
   target app's most recent backup,
 - a destination,

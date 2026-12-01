@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](cs-USER-GUIDE) · [العربية](cs-USER-GUIDE) · Čeština · [Deutsch](cs-USER-GUIDE) · [Español](cs-USER-GUIDE) · [فارسی](cs-USER-GUIDE) · [Français](cs-USER-GUIDE) · [हिन्दी](cs-USER-GUIDE) · [Bahasa Indonesia](cs-USER-GUIDE) · [Italiano](cs-USER-GUIDE) · [日本語](cs-USER-GUIDE) · [한국어](cs-USER-GUIDE) · [Nederlands](cs-USER-GUIDE) · [Polski](cs-USER-GUIDE) · [Português](cs-USER-GUIDE) · [Русский](cs-USER-GUIDE) · [Svenska](cs-USER-GUIDE) · [ไทย](cs-USER-GUIDE) · [Türkçe](cs-USER-GUIDE) · [Українська](cs-USER-GUIDE) · [Tiếng Việt](cs-USER-GUIDE) · [中文](cs-USER-GUIDE)
+
+---
+
 # Uživatelský průvodce VDBackup
 
 Úplný, přívětivý průchod VDBackup, od instalace modulu přes vytvoření
@@ -120,20 +148,23 @@ Mějte to na paměti ze dvou důvodů: zálohy zabírají místo pod `/sdcard/VD
 
 WebUI je uspořádáno do několika záložek:
 
-- **Home**: úvodní přehled zobrazující počty vašich záloh (aplikace, zálohy, složky a naplánované úlohy) a pruh úložiště, kolik místa vaše zálohy zabírají oproti volnému, se stavovými odznaky, kopírováním hashů a cest do schránky a akcí **Check for updates**.
-- **Apps**: seznam nainstalovaných aplikací (uživatelských a systémových), každá zobrazená se svým skutečným
+- **Home**: úvodní přehled zobrazující počty vašich záloh (aplikace, zálohy, složky a naplánované úlohy) a pruh úložiště, kolik místa vaše zálohy zabírají oproti volnému, se stavovými odznaky, kopírováním hashů a cest do schránky a akcí **Zkontrolovat aktualizace**.
+- **Aplikace**: seznam nainstalovaných aplikací (uživatelských a systémových), každá zobrazená se svým skutečným
   jménem, názvem balíčku a ikonou (ikony se načítají líně a jsou cachované, takže seznam
   zůstává responzivní). Tlačítko na řádku aplikaci zálohuje, klepnutí na řádek otevře
-  historii záloh dané aplikace, kde můžete obnovit libovolnou předchozí zálohu.
-- **Backups**: zálohy, které už máte, každá zobrazující jméno aplikace na jednom řádku a
+  historii záloh dané aplikace, kde můžete obnovit libovolnou předchozí zálohu. Seznam
+  můžete filtrovat podle **stavu zálohy**, nezálohováno, zálohováno, nebo aktualizováno od
+  poslední zálohy, a každý řádek nese malý odznak svého stavu, takže aplikace, které ještě
+  potřebují zálohu, nebo čerstvou po aktualizaci, snadno najdete.
+- **Zálohy**: zálohy, které už máte, každá zobrazující jméno aplikace na jednom řádku a
   balíček na dalším. Klepněte na zálohu, abyste viděli její úplné detaily (verze, datum, velikost,
   zahrnuté položky, počty oprávnění, a zařízení, ze kterého pochází). Zde také
   obnovujete, spouštíte restore-test, mažete zálohu, nebo importujete zálohy z Neo-Backup nebo
   Android-DataBackup.
-- **Destinations**: spravujte, kam zálohy jdou: lokální úložiště plus jakékoli vzdálené
+- **Cíle**: spravujte, kam zálohy jdou: lokální úložiště plus jakékoli vzdálené
   cíle, které přidáte (viz [sekce 7](#7-cíle-lokální-a-vzdálené)). Cíl zde můžete
   otestovat, než se na něj spolehnete.
-- **Settings**: přepínač světlého/tmavého motivu, selektor barvy zvýraznění (předvolby, vlastní
+- **Nastavení**: přepínač světlého/tmavého motivu, selektor barvy zvýraznění (předvolby, vlastní
   barva nebo reset), selektor jazyka (rozhraní se vykresluje zprava doleva pro arabštinu a perštinu), posuvník měřítka rozhraní, kterým táhnutím přeškálujete celé rozhraní
   (záhlaví, obsah a spodní navigace společně) od 85% do 120% (100% je výchozí), pro obrazovky s různou hustotou pixelů,
   výchozí hodnoty pro nové
@@ -141,7 +172,7 @@ WebUI je uspořádáno do několika záložek:
   cloudové přenosy (viz [sekce 7](#7-cíle-lokální-a-vzdálené)), automatická záloha a seznam vyloučených
   aplikací, volba zdroje instalace, šifrovací
   klíč, a plánování. Nastavení zapnuto/vypnuto používají přepínače ve stylu Androidu.
-- **About**: verze, odkazy, příbuzné projekty (See also), auditní manifest přibalených binárních souborů a akce **Check for updates**, která hlásí, zda byla zveřejněna novější verze (s jejími poznámkami k vydání). Jakoukoli aktualizaci nainstalujete přes svého root manažera, stejně jako jste flashovali modul.
+- **O aplikaci**: verze, odkazy, příbuzné projekty (See also), auditní manifest přibalených binárních souborů a akce **Zkontrolovat aktualizace**, která hlásí, zda byla zveřejněna novější verze (s jejími poznámkami k vydání). Jakoukoli aktualizaci nainstalujete přes svého root manažera, stejně jako jste flashovali modul.
 
 Aplikace také sama při každém otevření zkontroluje novější verzi (nejvýše jednou za hodinu) a banner aktualizace zobrazí jen když nějaká je, mlčí, když je aktuální nebo offline.
 
@@ -159,7 +190,7 @@ začne a skončí, tak či tak je karta průběhu v aplikaci spolehlivým ukazat
 
 ## 5. Vytvoření zálohy
 
-Základní tok: otevřete **Apps**, vyberte aplikaci, zvolte, co zahrnout, vyberte režim,
+Základní tok: otevřete **Aplikace**, vyberte aplikaci, zvolte, co zahrnout, vyberte režim,
 nastavte kompresi a (volitelně) šifrování, poté spusťte. Průběh se objevuje živě a
 notifikace vám řekne, až je hotovo.
 
@@ -191,18 +222,18 @@ uid/gid vlastnictví, režimy souborů, rozšířené atributy (xattr) a capabil
 
 ### 5.2 Režimy zálohy: Full, Snapshot, Mirror
 
-VDBackup nabízí tři režimy. WebUI předvybírá **Full**, což je správná volba
+VDBackup nabízí tři režimy. WebUI předvybírá **Úplná**, což je správná volba
 pro většinu lidí.
 
-- **Full**: úplná, soběstačná, přenosná záloha zapsaná jako `tar.zst` (nebo
+- **Úplná**: úplná, soběstačná, přenosná záloha zapsaná jako `tar.zst` (nebo
   vámi zvolená komprese). Každé spuštění vytvoří samostatnou zálohu, kterou můžete zkopírovat
   kamkoli a otevřít na PC. Nejlepší pro: čistý, přenosný snapshot aplikace, který můžete
   archivovat a přesouvat. Toto je výchozí a nejpřenositelnější volba.
-- **Snapshot**: inkrementální a verzovaná, podporovaná `restic`. Každé spuštění přidá nový
+- **Snímek**: inkrementální a verzovaná, podporovaná `restic`. Každé spuštění přidá nový
   bodový snapshot do repozitáře, ukládá pouze to, co se změnilo, a
   deduplikuje napříč snapshoty. Nejlepší pro: udržování běžící historie aplikace
   bez placení plnou velikostí při každém spuštění.
-- **Mirror**: 1:1 synchronizace živých dat do cíle, podporovaná
+- **Zrcadlo**: 1:1 synchronizace živých dat do cíle, podporovaná
   `rclone`/`rsync`. Udržuje cíl identický s tím, co je na zařízení právě
   teď (změněné soubory jsou kopírovány, odebrané soubory jsou smazány v cíli). Nejlepší
   pro: rychlou, vždy aktuální kopii, například do cloudového remotu. Všimněte si, že APK
@@ -212,7 +243,7 @@ pro většinu lidí.
 
 Pro Full zálohu můžete vybrat kompresi:
 
-- **none**: žádná komprese (nejrychlejší, největší).
+- **žádná**: žádná komprese (nejrychlejší, největší).
 - **lz4**: velmi rychlá, lehká komprese.
 - **zstd**: výchozí, silná rovnováha rychlosti a poměru. Můžete také vybrat úroveň
   (například vyšší úroveň pro menší soubor).
@@ -231,7 +262,7 @@ passphrase (scrypt), což bylo zvoleno specificky pro přenositelnost: jakýkoli
 se obnoví na jiném zařízení a otevře se na PC. (K dispozici je také kompatibilní AES-256 zip režim
 pro šifrované archivy, které chcete otevřít dvojklikem a heslem.)
 
-Když je záloha šifrovaná, jsou **zapečetěná i její metadata** - oprávnění, název aplikace,
+Když je záloha šifrovaná, jsou **zapečetěná i její metadata**, oprávnění, název aplikace,
 velikosti souborů i seznam souborů jsou všechny šifrované, takže kdokoli, kdo získá pouze
 soubory (kopie v cloudu, vyjmutá SD karta), se z nich nic nedozví. WebUI přesto vaše šifrované
 zálohy stále okamžitě vypíše, protože malý výpisový stub je uchováván šifrovaný klíčem jen pro
@@ -272,7 +303,7 @@ enough space"**, pokud by se záloha nevešla, místo aby remote zaplnil a selha
 
 ### 5.6 Speciální zálohy (zprávy, seznam hovorů, Wi-Fi, Bluetooth, kalendář, tapeta, DNS, systémová nastavení)
 
-Pod seznamy aplikací v záložce **Backups** pokrývají **Speciální zálohy** celosystémová
+Pod seznamy aplikací v záložce **Zálohy** pokrývají **Speciální zálohy** celosystémová
 data, která nejsou vázána na jednu aplikaci. Vyberte kategorie a zálohujte je, jsou
 archivovány se stejným zachováním SELinux/xattr a volitelným šifrováním jako zálohy aplikací.
 Kategorie jsou:
@@ -322,12 +353,12 @@ cest jsou udržovány zvlášť, pod složkou `.paths` ve vašem adresáři zál
 ### 5.8 Systémové soubory (`/data/adb`)
 
 `/data/adb` je místo, kde váš root manažer uchovává nainstalované moduly, jejich data a jejich
-konfiguraci - samotné rootové prostředí. VDBackup to umí zazálohovat, celé nebo zčásti, takže si
+konfiguraci, samotné rootové prostředí. VDBackup to umí zazálohovat, celé nebo zčásti, takže si
 svou root sestavu přenesete přes vymazání nebo změnu ROM.
 
 - **Celé, nebo výběrově.** Zazálohujte celé `/data/adb`, nebo otevřete strom souborů a vyberte přesně
   ty složky a soubory, které chcete, napůl zaškrtnutá složka zahrne jen potomky, které jste zaškrtli.
-- **Vše zůstává ve vašich rukou.** Strom je neutrální - nic není předvybrané ani skryté, kromě vlastních
+- **Vše zůstává ve vašich rukou.** Strom je neutrální, nic není předvybrané ani skryté, kromě vlastních
   pracovních souborů VDBackupu, které by jinak zálohovaly jen samy sebe. Komprese a šifrování jsou tytéž
   přenositelné volby jako u kterékoli jiné zálohy.
 - **Obnova udrží root funkční.** Každý soubor se zapisuje zpět s původním vlastníkem, skupinou, režimem
@@ -338,7 +369,7 @@ svou root sestavu přenesete přes vymazání nebo změnu ROM.
 
 ## 6. Obnova zálohy
 
-Otevřete záložku **Backups**, vyberte zálohu, kterou chcete, a spusťte obnovu. Protože
+Otevřete záložku **Zálohy**, vyberte zálohu, kterou chcete, a spusťte obnovu. Protože
 obnova je destruktivní akce, VDBackup vás nejprve požádá o **potvrzení**, a
 zaznamená akci do lokálního auditního logu.
 
@@ -368,27 +399,33 @@ Užitečné volby obnovy:
   a zdroj balíčku aplikace vypadajícími jako instalované z Play, upravuje systémovou databázi
   balíčků (nejprve zálohovanou) a projeví se po restartu.
 
-**Dávková obnova.** Karta **Backups** má režim **Select**, stejně jako jej karta Apps má
-pro dávkové zálohování. Zapněte **Select**, zaškrtněte zálohy, které chcete, pomocí jejich
+**Dávková obnova.** Karta **Zálohy** má režim **Vybrat**, stejně jako jej karta Apps má
+pro dávkové zálohování. Zapněte **Vybrat**, zaškrtněte zálohy, které chcete, pomocí jejich
 zaškrtávacích políček a obnovte je všechny najednou. Jeden dialog voleb pokrývá celý výběr -
 potvrzení přepsání, restore-test i volba zdroje instalace platí pro každou zálohu, kterou
 jste vybrali, a obnovují se jedna po druhé.
 
 **Mazání zálohy.** Otevřete podrobnosti zálohy (nebo historii aplikace) a použijte
-**Delete**, budete požádáni o potvrzení a smazání se zapíše do protokolu aktivity. Můžete
+**Smazat**, budete požádáni o potvrzení a smazání se zapíše do protokolu aktivity. Můžete
 také omezit, kolik záloh na aplikaci zachovat (retence), aby se staré automaticky prořezávaly.
 
 **Připojení nainstalované aplikace jako systémové.** Z historie záloh aplikace **Mount as
 system** připraví APK aplikace do overlay podmodulu VDBackup, aby jej správce root podával
-z `/system/app` (nebo `/system/priv-app`), skutečného oddílu `/system` se to nikdy nedotkne.
+z `/system/app` (nebo `/system/priv-app`), skutečného oddílu `/system` se to nikdy nedotkne. Privilegovaná aplikace také automaticky dostane zapsán svůj seznam povolení privapp-permissions, takže její privilegovaná oprávnění jsou udělena na ROM, které je vynucují.
 S **NoMount** na KernelSU se to projeví živě, jinak se to projeví po restartu. Toto nikdy
 nezávisí na tom, zda je NoMount nainstalován.
+
+**Nastavení nebo vymazání zdroje instalace nainstalované aplikace.** Z historie záloh aplikace **Install source** otevře dialog, který ukazuje, co systém aktuálně eviduje jako instalátora aplikace, a upozorní vás, pokud je aplikace prozrazujícím znakem: systémová aplikace, která stále nese instalátor obchodu, což žádná skutečná systémová aplikace nemá. Zdroj můžete **vymazat** (aby vypadala jako skutečná systémová aplikace) nebo jej **nastavit na Play Store** (aby vypadala nainstalovaná z obchodu). Databáze balíčků se nejprve zálohuje a změna se projeví po restartu. Vymazání zdroje je přirozeným pokračováním připojení aplikace jako systémové.
 
 ## 7. Cíle: lokální a vzdálené
 
 Ve výchozím stavu jsou zálohy zapisovány do **lokálního** úložiště pod stavovým adresářem
-modulu. Vzdálené cíle můžete také přidat v záložce **Destinations**. U lokálního cíle **Browse**
-otevře výběr složky, takže můžete vybrat podsložku ve sdíleném úložišti (`/sdcard`) místo psaní cesty.
+modulu. Vzdálené cíle můžete také přidat v záložce **Cíle**. U lokálního cíle **Procházet**
+otevře výběr složky, takže můžete vybrat podsložku místo psaní cesty. Výběr zobrazuje zkratku ke každému
+úložnému svazku, takže můžete zálohovat do interního úložiště nebo na vyjímatelnou **SD kartu či USB disk**;
+cíle, které by nezůstaly šifrované v klidovém stavu (systémové cesty jako `/data/adb`), jsou odmítnuty. U **vzdáleného** cíle (cloud nebo rclone remote) je volitelné pole
+**path** podsložka na vzdáleném cíli, kam se zálohy ukládají, například `Backups/Phone`, místo jeho
+kořene; nechte ho prázdné, aby se použil kořen. Každá aplikace uvnitř stále dostane vlastní složku.
 
 Vzdálený transport zpracovávají přibalené nástroje:
 
@@ -396,13 +433,13 @@ Vzdálený transport zpracovávají přibalené nástroje:
   Google Drive** a 70+ dalších služeb.
 - **rsync** a sada **ssh/scp/sftp**: pro delta sync a prosté SSH cíle.
 - **restic**: šifrované, deduplikované **Snapshot** repozitáře (lokální nebo vzdálené).
-- **Telegram**: tvůj vlastní účet Telegram jako neomezené vzdálené úložiště. Vyber cíl **Telegram**, přihlas se jednou (telefon -> kód -> dvoufaktorové heslo, pokud ho máš), a zálohy se nahrají do soukromého kanálu. **Restore from Telegram** na kartě Backups stáhne zálohu zpět do tohoto zařízení, kde se obnoví jako každá místní. Obnova na **stejném zařízení** je spolehlivý případ (relace zůstává na tom zařízení).
+- **Telegram**: tvůj vlastní účet Telegram jako neomezené vzdálené úložiště. Vyber cíl **Telegram**, přihlas se jednou (telefon -> kód -> dvoufaktorové heslo, pokud ho máš), a zálohy se nahrají do soukromého kanálu. **Obnovit z Telegramu** na kartě Backups stáhne zálohu zpět do tohoto zařízení, kde se obnoví jako každá místní. Obnova na **stejném zařízení** je spolehlivý případ (relace zůstává na tom zařízení).
 
 **Vytvoření cloudového remotu (není potřeba SSH).** V záložce Destinations vyberte
 typ cíle **rclone** a použijte **Add cloud remote**. Můžete připojit **libovolný rclone
 backend**: rozbalovací nabídka nabízí ty oblíbené (**Google Drive, Dropbox, OneDrive,
 Box, pCloud, Mega, Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**) plus možnost
-**Custom (advanced)**, kde zadáte jakýkoli jiný typ backendu a jeho parametry `key=value`.
+**Vlastní (pokročilé)**, kde zadáte jakýkoli jiný typ backendu a jeho parametry `key=value`.
 Vyplňte pole (host/user/password, nebo například S3 klíče) a uložte. U poskytovatelů,
 kteří vás přihlašují přes prohlížeč (Google Drive, Dropbox, OneDrive, Box, pCloud),
 použijte tlačítko **Authorize in browser**: přihlásí vás přes prohlížeč samotného telefonu
@@ -419,7 +456,7 @@ Dvě pravidla udržují vzdálené použití bezpečné:
 
 **Síťová politika (Wi-Fi vs mobilní data).** V Settings vám "Cloud transfers over" umožňuje
 omezit, které připojení smějí cloudové přenosy použít: **Wi-Fi a mobilní data** (
-výchozí), **pouze Wi-Fi**, nebo **pouze mobilní data**. Když to omezíte, každý cloudový
+výchozí), **Pouze Wi-Fi**, nebo **Pouze mobilní data**. Když to omezíte, každý cloudový
 přenos, manuální nebo naplánovaný, upload nebo obnova, nejprve zkontroluje aktivní připojení
 a odmítne běžet na nesprávném, takže politika pouze-Wi-Fi nikdy neutratí mobilní data.
 Lokální zálohy nejsou nikdy ovlivněny.
@@ -455,7 +492,10 @@ definujete úlohu s:
 
 - **cílem úlohy**: jednou aplikací, sadou aplikací nebo **všemi aplikacemi** (bez seznamu
   vyloučených aplikací), a položkami/režimem k použití,
-- **akcí**: **Back up** (výchozí) nebo **Restore latest**, která obnoví nejnovější zálohu
+- **uživateli k záloze**: na zařízení s více než jedním uživatelem vyberte konkrétní uživatele
+  nebo **Všichni uživatelé** (což pokrývá i uživatele přidaného později, například pracovní
+  profil); úloha pak spustí jednu zálohu na uživatele,
+- **akcí**: **Zálohovat** (výchozí) nebo **Obnovit nejnovější**, která obnoví nejnovější zálohu
   každé cílové aplikace,
 - cílem,
 - **cron-like rozvrhem**: hodinově, denně nebo týdně, v čase, který zvolíte (HH:MM),
@@ -476,7 +516,7 @@ kontrole**: její rozvrh se neposune, takže se spustí, jakmile je podmínka sp
 kontrola tepelné bezpečnosti také přeskočí naplánovanou úlohu, dokud je zařízení příliš horké.
 Každé takové přeskočení se zaznamená do protokolu aktivity.
 
-**Naplánovaná obnova přepisuje při každém běhu.** Úloha **Restore latest** při každém
+**Naplánovaná obnova přepisuje při každém běhu.** Úloha **Obnovit nejnovější** při každém
 spuštění znovu obnoví nejnovější zálohu každé cílové aplikace a obnova je destruktivní: při
 každém běhu **přepíše aktuální data aplikace** nejnovější zálohou. Je to záměrné a volitelné -
 zvolte ji jen tehdy, když chcete cíle držet na jejich nejnovější záloze.
@@ -495,15 +535,15 @@ nechcete zálohovat automaticky nebo podle rozvrhu, můžete jich přidat někol
 
 **Štítky aplikací.** Klepnutím na aplikaci v Nastavení (Položky a štítky podle aplikace) jí přidělíte volné popisky, například games nebo work. Nad seznamem aplikací se pak vaše štítky objeví jako přepínatelné odznaky: klepnutím na jeden nebo více zobrazíte aplikace nesoucí kterýkoli z nich a zálohujte celou skupinu najednou. Dostanete se k tomu i z karty Aplikace: klepněte na aplikaci a pak na Položky a štítky.
 
-**Protokol aktivity.** Záložka Schedule má tlačítko **View activity log**, které otevře celou
+**Protokol aktivity.** Záložka Schedule má tlačítko **Zobrazit protokol aktivity**, které otevře celou
 obrazovku (okamžitě) zobrazující lokální auditní stopu, zálohy, obnovy, mazání, naplánované
-a automatické běhy a prořezávání, od nejnovějších. Akce **Export logs** uloží soubor
+a automatické běhy a prořezávání, od nejnovějších. Akce **Exportovat protokol** uloží soubor
 protokolu (ve složce záloh), který můžete přiložit ke zpětné vazbě nebo hlášení chyby.
 
 ## 9. Migrace dovnitř: import Neo-Backup a Android-DataBackup
 
 Pokud přicházíte z Neo-Backup nebo Android-DataBackup, nemusíte začínat
-znovu. Ze záložky **Backups** můžete **importovat** své stávající zálohy:
+znovu. Ze záložky **Zálohy** můžete **importovat** své stávající zálohy:
 
 1. Nasměrujte VDBackup na umístění vašich stávajících záloh Neo-Backup nebo Android-DataBackup
    (import-scan vypíše, co tam najde).

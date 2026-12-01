@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](nl-RECOVERY) · [العربية](nl-RECOVERY) · [Čeština](nl-RECOVERY) · [Deutsch](nl-RECOVERY) · [Español](nl-RECOVERY) · [فارسی](nl-RECOVERY) · [Français](nl-RECOVERY) · [हिन्दी](nl-RECOVERY) · [Bahasa Indonesia](nl-RECOVERY) · [Italiano](nl-RECOVERY) · [日本語](nl-RECOVERY) · [한국어](nl-RECOVERY) · Nederlands · [Polski](nl-RECOVERY) · [Português](nl-RECOVERY) · [Русский](nl-RECOVERY) · [Svenska](nl-RECOVERY) · [ไทย](nl-RECOVERY) · [Türkçe](nl-RECOVERY) · [Українська](nl-RECOVERY) · [Tiếng Việt](nl-RECOVERY) · [中文](nl-RECOVERY)
+
+---
+
 # VDBackup, een backup herstellen op een pc (Windows / macOS / Linux)
 
 Je VDBackup-backups gebruiken **standaardformaten**, zodat je ze overal kunt openen,
@@ -14,7 +42,7 @@ van uitlekt naar iemand die alleen de bestanden heeft. De map bevat dan ook
 `manifest.full.age` (het volledige manifest) en twee kleine `stub.*.age`-bestanden.
 `manifest.json` is in dat geval slechts een piepkleine, niet-gevoelige markering, de
 echte details staan in `manifest.full.age`. Alles wat draagbaar is (de data-archieven
-en `manifest.full.age`) ontsleutel je met alleen je **wachtwoordzin** - zie stap 1. De
+en `manifest.full.age`) ontsleutel je met alleen je **wachtwoordzin**, zie stap 1. De
 `stub.dev.age` / `stub.pass.age`-bestanden zijn alleen de listing-cache van de module op
 het apparaat, op een pc kun je ze negeren.
 
@@ -27,7 +55,7 @@ het apparaat, op een pc kun je ze negeren.
 
 ## 1. Ontsleutelen (alleen als het bestand eindigt op `.age`)
 
-Wachtwoordzin (de draagbare manier - werkt op elke pc met alleen je wachtwoordzin):
+Wachtwoordzin (de draagbare manier, werkt op elke pc met alleen je wachtwoordzin):
 
 ```
 age -d -o data.tar.zst  data.tar.zst.age      # age will prompt for the passphrase

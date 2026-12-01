@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ja-RECOVERY) · [العربية](ja-RECOVERY) · [Čeština](ja-RECOVERY) · [Deutsch](ja-RECOVERY) · [Español](ja-RECOVERY) · [فارسی](ja-RECOVERY) · [Français](ja-RECOVERY) · [हिन्दी](ja-RECOVERY) · [Bahasa Indonesia](ja-RECOVERY) · [Italiano](ja-RECOVERY) · 日本語 · [한국어](ja-RECOVERY) · [Nederlands](ja-RECOVERY) · [Polski](ja-RECOVERY) · [Português](ja-RECOVERY) · [Русский](ja-RECOVERY) · [Svenska](ja-RECOVERY) · [ไทย](ja-RECOVERY) · [Türkçe](ja-RECOVERY) · [Українська](ja-RECOVERY) · [Tiếng Việt](ja-RECOVERY) · [中文](ja-RECOVERY)
+
+---
+
 # VDBackup, PC でバックアップを復元する（Windows / macOS / Linux）
 
 VDBackup のバックアップは **標準フォーマット** を使うため、このモジュールなしで
@@ -13,7 +41,7 @@ VDBackup のバックアップは **標準フォーマット** を使うため�
 そのときフォルダには `manifest.full.age`（完全なマニフェスト）と、2 つの小さな `stub.*.age` ファイルも
 含まれます。その場合、`manifest.json` は機微でない小さなマーカーにすぎず、本当の詳細は
 `manifest.full.age` にあります。ポータブルなもの（データアーカイブと `manifest.full.age`）はすべて、
-あなたの **パスフレーズ** だけで復号できます - ステップ 1 を参照してください。`stub.dev.age` /
+あなたの **パスフレーズ** だけで復号できます, ステップ 1 を参照してください。`stub.dev.age` /
 `stub.pass.age` ファイルは、モジュールのオンデバイスの一覧キャッシュにすぎません。PC では無視して
 構いません。
 
@@ -26,7 +54,7 @@ VDBackup のバックアップは **標準フォーマット** を使うため�
 
 ## 1. 復号（ファイルが `.age` で終わる場合のみ）
 
-パスフレーズ（ポータブルな方法 - パスフレーズだけでどの PC でも動作します）：
+パスフレーズ（ポータブルな方法, パスフレーズだけでどの PC でも動作します）：
 
 ```
 age -d -o data.tar.zst  data.tar.zst.age      # age will prompt for the passphrase

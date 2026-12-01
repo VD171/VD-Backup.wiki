@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](pl-AI-AGENTS) · [العربية](pl-AI-AGENTS) · [Čeština](pl-AI-AGENTS) · [Deutsch](pl-AI-AGENTS) · [Español](pl-AI-AGENTS) · [فارسی](pl-AI-AGENTS) · [Français](pl-AI-AGENTS) · [हिन्दी](pl-AI-AGENTS) · [Bahasa Indonesia](pl-AI-AGENTS) · [Italiano](pl-AI-AGENTS) · [日本語](pl-AI-AGENTS) · [한국어](pl-AI-AGENTS) · [Nederlands](pl-AI-AGENTS) · Polski · [Português](pl-AI-AGENTS) · [Русский](pl-AI-AGENTS) · [Svenska](pl-AI-AGENTS) · [ไทย](pl-AI-AGENTS) · [Türkçe](pl-AI-AGENTS) · [Українська](pl-AI-AGENTS) · [Tiếng Việt](pl-AI-AGENTS) · [中文](pl-AI-AGENTS)
+
+---
+
 # Sterowanie VDBackup z agenta AI
 
 VDBackup jest zbudowany tak, aby asystent lub agent AI mógł administrować **każdą** treścią i
@@ -58,7 +86,7 @@ chmurowe (`rclone`/`restic`/ssh) komunikują się z siecią.
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (ponowne podłączenie po przywróceniu połączenia) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | lista aplikacji / wsadowe ikony base64 |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = metadane są zapieczętowane; `locked` = zaszyfrowana i to urządzenie nie może odczytać nawet skrawka listowania, np. kopia z innego urządzenia - nadal przywraca się z hasłem) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = metadane są zapieczętowane; `locked` = zaszyfrowana i to urządzenie nie może odczytać nawet skrawka listowania, np. kopia z innego urządzenia, nadal przywraca się z hasłem) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` ustawia lub kasuje własną nazwę kopii zapasowej (`note`) i swobodne `tags`, przechowywane w pliku towarzyszącym, który podróżuje z kopią, przeszukiwalne z `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` użytkownicy Androida na urządzeniu (wielu użytkowników). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` podkatalogi ścieżki (wybór folderu). |
@@ -78,12 +106,14 @@ chmurowe (`rclone`/`restic`/ssh) komunikują się z siecią.
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` przywraca kopię ścieżki do jej oryginalnej lokalizacji (`confirm` to zabezpiecza, odłączone) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` jeden leniwy poziom drzewa /data/adb (domyślnie `/data/adb`), dla selektora. |
 | `adb-du` | `{path}` | `{ok,size}` rekurencyjny rozmiar w bajtach jednego poddrzewa /data/adb, na żądanie. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` tworzy kopię /data/adb - całość (pomiń `paths`) lub wybrane pod-ścieżki - z wiernością SELinux/właściciela per-plik, pod `.adb/` (odłączone) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` przywraca kopię /data/adb NA żywe drzewo - całość lub wybrane pod-ścieżki - zachowując kontekst każdego pliku (nigdy zbiorczy chcon), `confirm` to zabezpiecza (odłączone) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` tworzy kopię /data/adb, całość (pomiń `paths`) lub wybrane pod-ścieżki, z wiernością SELinux/właściciela per-plik, pod `.adb/` (odłączone) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` przywraca kopię /data/adb NA żywe drzewo, całość lub wybrane pod-ścieżki, zachowując kontekst każdego pliku (nigdy zbiorczy chcon), `confirm` to zabezpiecza (odłączone) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` kopie systemu plików /data/adb. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` zapisany szczegółowy wykaz plików kopii, dla selektora drzewa przywracania. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | montuje zainstalowaną aplikację jako systemową (bezsystemowy podmoduł, na żywo przez NoMount, inaczej przy następnym rozruchu) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | montuje zainstalowaną aplikację jako systemową (bezsystemowy podmoduł, na żywo przez NoMount, inaczej przy następnym rozruchu); `priv:true` serwuje ją z `/system/priv-app` i automatycznie zapisuje jej listę dozwolonych privapp-permissions |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` bieżące źródło instalacji aplikacji oraz czy jest sygnałem zdradzającym (aplikacja systemowa wciąż nosząca instalatora ze sklepu); tylko do odczytu, takie samo dla każdego użytkownika |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` ustawia lub czyści zapisane źródło instalacji zainstalowanej aplikacji (detached). `clear` sprawia, że wygląda jak aplikacja systemowa, `store` ustawia instalatora i pakiet inicjujący na Sklep Play. Baza pakietów jest najpierw archiwizowana; stosuje się po restarcie |
 | `companion-status` / `companion-install` | `{}` | status komponentu Dysku Google / instalacja na żądanie |
 | `telegram-check` | `{}` | stan sesji Telegrama (`user` null = niezalogowany) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | logowanie do Telegrama, `sign-in` zwraca `2FA_REQUIRED`, gdy konto ma 2FA i brakuje `password` |
@@ -184,6 +214,8 @@ Zadanie harmonogramu wybiera **jeden** cel i **akcję**:
   "package": "com.example.app",   // jedna aplikacja   (LUB)
   "packages": ["com.a","com.b"],  // zestaw aplikacji   (LUB)
   "all": true,                    // wszystkie aplikacje, minus lista wykluczonych aplikacji
+  "user": 0,                      // jeden użytkownik Androida do kopii (domyślnie 0, właściciel)
+  "users": "all",                 // LUB kilku użytkowników: "all" (każdy obecny w czasie uruchomienia) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -202,6 +234,11 @@ Podaj dokładnie **jeden** z `package`, `packages` lub `all` jako cel. Zadanie `
 każdej aplikacji docelowej (lub jawny `ref`) i **nadpisuje bieżące dane aplikacji przy każdym
 uruchomieniu**: jest to zamierzone i opcjonalne (opt-in), więc ustawiaj je tylko na bezpośrednie
 żądanie użytkownika.
+
+Użytkowników wskazujesz albo przez `user` (pojedynczy identyfikator użytkownika Androida, domyślnie 0,
+właściciel), albo przez `users`: tablicę identyfikatorów lub ciąg `"all"`, aby objąć każdego użytkownika
+obecnego w czasie uruchomienia, dzięki czemu profil służbowy dodany później również jest objęty kopią.
+Zadanie wykonuje jedną kopię na użytkownika; nie podaj żadnego z tych pól, a użyje właściciela (użytkownik 0).
 
 ### Bramkowanie harmonogramu
 
@@ -353,7 +390,7 @@ dla rozmiaru folderu na żądanie).
 - Całość lub wybiórczo na obu końcach: pomiń `paths` dla wszystkiego, albo przekaż wybrane pod-ścieżki
   (względne do /data/adb), przywracanie bierze te same `paths`.
 - **Wierność per-plik:** archiwum zachowuje kontekst SELinux, właściciela i xattrs każdego pliku, a
-  przywracanie na tym polega - NIGDY nie stosuje zbiorczego `chcon`, który spłaszczyłby heterogeniczne
+  przywracanie na tym polega, NIGDY nie stosuje zbiorczego `chcon`, który spłaszczyłby heterogeniczne
   konteksty /data/adb i zepsuł root. `adb-restore` wypakowuje NA żywe drzewo, nigdy go nie kasuje.
 - Samoodniesienie: własne wyjście kopii i staging modułu są wykluczone, więc kopia nigdy nie zawiera
   samej siebie.

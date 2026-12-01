@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](th-ARCHITECTURE) · [العربية](th-ARCHITECTURE) · [Čeština](th-ARCHITECTURE) · [Deutsch](th-ARCHITECTURE) · [Español](th-ARCHITECTURE) · [فارسی](th-ARCHITECTURE) · [Français](th-ARCHITECTURE) · [हिन्दी](th-ARCHITECTURE) · [Bahasa Indonesia](th-ARCHITECTURE) · [Italiano](th-ARCHITECTURE) · [日本語](th-ARCHITECTURE) · [한국어](th-ARCHITECTURE) · [Nederlands](th-ARCHITECTURE) · [Polski](th-ARCHITECTURE) · [Português](th-ARCHITECTURE) · [Русский](th-ARCHITECTURE) · [Svenska](th-ARCHITECTURE) · ไทย · [Türkçe](th-ARCHITECTURE) · [Українська](th-ARCHITECTURE) · [Tiếng Việt](th-ARCHITECTURE) · [中文](th-ARCHITECTURE)
+
+---
+
 # สถาปัตยกรรม
 
 VDBackup เป็นโมดูล WebUI แบบ root ประกอบด้วยสามชั้น: **WebUI** (สิ่งที่คุณเห็น),
@@ -76,7 +104,7 @@ prompt ขออนุญาต และไม่มีแอปคู่หู
 - **เมทาดาทาถูกผนึกเมื่อเข้ารหัส** เมื่อข้อมูลถูกเข้ารหัส manifest ฉบับเต็มจะถูกเข้ารหัสด้วย passphrase
   ใน `manifest.full.age` ดังนั้นการสำรองข้อมูลจึงไม่รั่วไหลเมทาดาทาใด ๆ (สิทธิ์, ชื่อแอป, ขนาด, รายการไฟล์)
   ไปยังผู้ที่มีเพียงไฟล์ ส่วน `manifest.json` ยังคงเป็น marker ขนาดเล็กที่ไม่ละเอียดอ่อน เพื่อให้ทุกเส้นทางแบบ
-  "มีการสำรองข้อมูลอยู่ที่นี่" ยังคงทำงานได้ stub การแสดงรายการขนาดจิ๋วถูกเก็บไว้สองชุด - เข้ารหัสด้วยกุญแจอุปกรณ์
+  "มีการสำรองข้อมูลอยู่ที่นี่" ยังคงทำงานได้ stub การแสดงรายการขนาดจิ๋วถูกเก็บไว้สองชุด, เข้ารหัสด้วยกุญแจอุปกรณ์
   (WebUI แสดงรายการได้เร็วโดยไม่ต้องใช้ passphrase) และด้วย passphrase (การสำรองข้อมูลที่ย้ายไปยังอีกอุปกรณ์
   ยังคงแสดงรายการได้ที่นั่น) ไดเรกทอรียังคงชื่อ `<package>/<timestamp>` ของมัน ดังนั้นแพ็กเกจจึงเป็นสิ่งเดียว
   ที่เส้นทางยังเปิดเผย ที่เหลือทั้งหมดถูกผนึก

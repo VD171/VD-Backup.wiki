@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-AI-AGENTS) · [العربية](vi-AI-AGENTS) · [Čeština](vi-AI-AGENTS) · [Deutsch](vi-AI-AGENTS) · [Español](vi-AI-AGENTS) · [فارسی](vi-AI-AGENTS) · [Français](vi-AI-AGENTS) · [हिन्दी](vi-AI-AGENTS) · [Bahasa Indonesia](vi-AI-AGENTS) · [Italiano](vi-AI-AGENTS) · [日本語](vi-AI-AGENTS) · [한국어](vi-AI-AGENTS) · [Nederlands](vi-AI-AGENTS) · [Polski](vi-AI-AGENTS) · [Português](vi-AI-AGENTS) · [Русский](vi-AI-AGENTS) · [Svenska](vi-AI-AGENTS) · [ไทย](vi-AI-AGENTS) · [Türkçe](vi-AI-AGENTS) · [Українська](vi-AI-AGENTS) · Tiếng Việt · [中文](vi-AI-AGENTS)
+
+---
+
 # Điều khiển VDBackup từ một tác nhân AI
 
 VDBackup được xây dựng để một trợ lý hoặc tác nhân AI có thể quản trị **mọi** nội dung và
@@ -58,7 +86,7 @@ các đích đám mây (`rclone`/`restic`/ssh) mới nói chuyện với mạng.
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (gắn lại sau khi kết nối lại) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | danh sách ứng dụng / lô biểu tượng base64 |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = siêu dữ liệu được niêm phong; `locked` = đã mã hóa và thiết bị này không thể đọc ngay cả stub liệt kê, ví dụ một bản sao lưu từ thiết bị khác - nó vẫn khôi phục được bằng cụm mật khẩu) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = siêu dữ liệu được niêm phong; `locked` = đã mã hóa và thiết bị này không thể đọc ngay cả stub liệt kê, ví dụ một bản sao lưu từ thiết bị khác, nó vẫn khôi phục được bằng cụm mật khẩu) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` đặt hoặc xóa tên tùy chỉnh của một bản sao lưu (`note`) và các `tags` tự do, được lưu trong một tệp đi kèm di chuyển cùng bản sao lưu, có thể tìm kiếm từ `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` người dùng Android của thiết bị (đa người dùng). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` thư mục con của một đường dẫn (bộ chọn thư mục). |
@@ -78,12 +106,14 @@ các đích đám mây (`rclone`/`restic`/ssh) mới nói chuyện với mạng.
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` khôi phục một bản sao lưu đường dẫn về vị trí gốc của nó (`confirm` canh gác nó, tách rời) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` một cấp lười của cây /data/adb (mặc định `/data/adb`), cho bộ chọn. |
 | `adb-du` | `{path}` | `{ok,size}` kích thước byte đệ quy của một cây con /data/adb, theo yêu cầu. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` sao lưu /data/adb - toàn bộ (bỏ `paths`) hoặc các sub-path đã chọn - với độ trung thực SELinux/chủ sở hữu theo từng tệp, dưới `.adb/` (tách rời) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` khôi phục một bản sao lưu /data/adb ĐÈ LÊN cây đang hoạt động - toàn bộ hoặc các sub-path đã chọn - giữ nguyên ngữ cảnh của từng tệp (không bao giờ dùng chcon toàn cục), `confirm` canh gác nó (tách rời) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` sao lưu /data/adb, toàn bộ (bỏ `paths`) hoặc các sub-path đã chọn, với độ trung thực SELinux/chủ sở hữu theo từng tệp, dưới `.adb/` (tách rời) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` khôi phục một bản sao lưu /data/adb ĐÈ LÊN cây đang hoạt động, toàn bộ hoặc các sub-path đã chọn, giữ nguyên ngữ cảnh của từng tệp (không bao giờ dùng chcon toàn cục), `confirm` canh gác nó (tách rời) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` các bản sao lưu hệ thống tệp /data/adb. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` danh sách tệp chi tiết đã lưu của một bản sao lưu, cho bộ chọn cây khôi phục. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | gắn một ứng dụng đã cài làm ứng dụng hệ thống (mô-đun con không-hệ-thống, trực tiếp qua NoMount, nếu không thì ở lần khởi động kế tiếp) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | gắn một ứng dụng đã cài làm ứng dụng hệ thống (mô-đun con không-hệ-thống, trực tiếp qua NoMount, nếu không thì ở lần khởi động kế tiếp); `priv:true` phục vụ nó từ `/system/priv-app` và tự động ghi danh sách cho phép privapp-permissions của nó |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` nguồn cài đặt trực tiếp của một ứng dụng và liệu nó có phải là một dấu hiệu nhận biết (tell) hay không (một ứng dụng hệ thống vẫn còn mang một trình cài đặt từ cửa hàng); chỉ đọc, giống nhau cho mọi người dùng |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` đặt hoặc xóa nguồn cài đặt đã ghi của một ứng dụng đã cài (detached). `clear` làm cho nó trông như một ứng dụng hệ thống, `store` đặt trình cài đặt và gói khởi tạo thành Play Store. Cơ sở dữ liệu gói được sao lưu trước tiên; áp dụng sau khi khởi động lại |
 | `companion-status` / `companion-install` | `{}` | trạng thái / cài đặt theo yêu cầu của ứng dụng đồng hành Google Drive |
 | `telegram-check` | `{}` | trạng thái phiên Telegram (`user` null = chưa đăng nhập) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | đăng nhập Telegram, `sign-in` trả về `2FA_REQUIRED` nếu tài khoản có 2FA và thiếu `password` |
@@ -185,6 +215,8 @@ Một công việc theo lịch chọn **một** mục tiêu và một **hành đ
   "package": "com.example.app",   // một ứng dụng   (HOẶC)
   "packages": ["com.a","com.b"],  // một tập hợp ứng dụng   (HOẶC)
   "all": true,                    // tất cả ứng dụng, trừ danh sách ứng dụng loại trừ
+  "user": 0,                      // một người dùng Android để sao lưu (mặc định 0, chủ sở hữu)
+  "users": "all",                 // HOẶC nhiều người dùng: "all" (mọi người dùng tại thời điểm chạy) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -203,6 +235,8 @@ Hãy cung cấp đúng **một** trong số `package`, `packages` hoặc `all` c
 (`action: "restore"`) khôi phục bản sao lưu **gần nhất** của mỗi ứng dụng mục tiêu (hoặc một
 `ref` chỉ định rõ) và **ghi đè dữ liệu hiện tại của ứng dụng ở mỗi lần chạy**: điều này là có
 chủ đích và phải tự chọn, nên chỉ đặt nó theo yêu cầu trực tiếp của người dùng.
+
+Nhắm tới người dùng bằng `user` (một id người dùng Android duy nhất, mặc định 0, chủ sở hữu) hoặc `users`: một mảng các id, hoặc chuỗi `"all"` để bao gồm mọi người dùng hiện có tại thời điểm chạy, nên một hồ sơ công việc được thêm sau vẫn được sao lưu. Công việc chạy một bản sao lưu cho mỗi người dùng; nếu không cung cấp trường nào, nó dùng chủ sở hữu (người dùng 0).
 
 ### Chặn cổng bộ lập lịch
 
@@ -351,7 +385,7 @@ cấp, `adb-du` cho kích thước của một thư mục theo yêu cầu).
 - Toàn bộ hoặc chọn lọc ở cả hai đầu: bỏ `paths` để lấy mọi thứ, hoặc truyền các sub-path đã chọn
   (tương đối so với /data/adb), việc khôi phục lấy cùng `paths`.
 - **Độ trung thực theo từng tệp:** kho lưu trữ giữ ngữ cảnh SELinux, chủ sở hữu và xattrs của từng tệp,
-  và việc khôi phục dựa vào đó - nó KHÔNG BAO GIỜ áp dụng một `chcon` toàn cục, điều sẽ làm phẳng các
+  và việc khôi phục dựa vào đó, nó KHÔNG BAO GIỜ áp dụng một `chcon` toàn cục, điều sẽ làm phẳng các
   ngữ cảnh không đồng nhất của /data/adb và làm hỏng root. `adb-restore` giải nén ĐÈ LÊN cây đang hoạt
   động, nó không bao giờ xóa cây.
 - Tự tham chiếu: đầu ra của chính bản sao lưu và staging của module bị loại trừ, nên một bản sao lưu

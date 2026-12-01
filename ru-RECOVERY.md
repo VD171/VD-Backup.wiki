@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ru-RECOVERY) · [العربية](ru-RECOVERY) · [Čeština](ru-RECOVERY) · [Deutsch](ru-RECOVERY) · [Español](ru-RECOVERY) · [فارسی](ru-RECOVERY) · [Français](ru-RECOVERY) · [हिन्दी](ru-RECOVERY) · [Bahasa Indonesia](ru-RECOVERY) · [Italiano](ru-RECOVERY) · [日本語](ru-RECOVERY) · [한국어](ru-RECOVERY) · [Nederlands](ru-RECOVERY) · [Polski](ru-RECOVERY) · [Português](ru-RECOVERY) · Русский · [Svenska](ru-RECOVERY) · [ไทย](ru-RECOVERY) · [Türkçe](ru-RECOVERY) · [Українська](ru-RECOVERY) · [Tiếng Việt](ru-RECOVERY) · [中文](ru-RECOVERY)
+
+---
+
 # VDBackup, восстановление резервной копии на ПК (Windows / macOS / Linux)
 
 Ваши резервные копии VDBackup используют **стандартные форматы**, поэтому вы можете открыть их где угодно,
@@ -13,8 +41,8 @@
 тому, у кого есть только файлы. В этом случае папка также содержит `manifest.full.age` (полный
 манифест) и два небольших файла `stub.*.age`. `manifest.json` в этом случае лишь крошечный
 нечувствительный маркер; настоящие сведения находятся в `manifest.full.age`. Всё переносимое
-(архивы данных и `manifest.full.age`) расшифровывается только вашей **парольной фразой** - см.
-шаг 1. Файлы `stub.dev.age` / `stub.pass.age` - это лишь кэш списка модуля на устройстве; на ПК
+(архивы данных и `manifest.full.age`) расшифровывается только вашей **парольной фразой**, см.
+шаг 1. Файлы `stub.dev.age` / `stub.pass.age`, это лишь кэш списка модуля на устройстве; на ПК
 их можно игнорировать.
 
 ## Инструменты, которые вам могут понадобиться
@@ -26,7 +54,7 @@
 
 ## 1. Расшифровка (только если файл заканчивается на `.age`)
 
-Парольная фраза (переносимый способ - работает на любом ПК только с вашей парольной фразой):
+Парольная фраза (переносимый способ, работает на любом ПК только с вашей парольной фразой):
 
 ```
 age -d -o data.tar.zst  data.tar.zst.age      # age will prompt for the passphrase
@@ -73,8 +101,8 @@ zstd -d base.apk.zst            # -> base.apk  (a normal installable APK)
   находятся внутри tar (и повторно применяются должным образом только при восстановлении на Android).
 - `manifest.json` описывает точно, что собой представляет каждый файл, версию приложения и
   исходного владельца/контекст. Это источник истины. Для зашифрованной резервной копии полный
-  манифест - это `manifest.full.age` (расшифруйте его, как в шаге 1); незашифрованный
-  `manifest.json` - лишь небольшой маркер и не несёт чувствительных данных.
+  манифест, это `manifest.full.age` (расшифруйте его, как в шаге 1); незашифрованный
+  `manifest.json`, лишь небольшой маркер и не несёт чувствительных данных.
 - Ничего здесь не привязано к конкретному устройству: та же парольная фраза работает на любой
   машине.
 

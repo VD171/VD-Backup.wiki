@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ko-BINARIES) · [العربية](ko-BINARIES) · [Čeština](ko-BINARIES) · [Deutsch](ko-BINARIES) · [Español](ko-BINARIES) · [فارسی](ko-BINARIES) · [Français](ko-BINARIES) · [हिन्दी](ko-BINARIES) · [Bahasa Indonesia](ko-BINARIES) · [Italiano](ko-BINARIES) · [日本語](ko-BINARIES) · 한국어 · [Nederlands](ko-BINARIES) · [Polski](ko-BINARIES) · [Português](ko-BINARIES) · [Русский](ko-BINARIES) · [Svenska](ko-BINARIES) · [ไทย](ko-BINARIES) · [Türkçe](ko-BINARIES) · [Українська](ko-BINARIES) · [Tiếng Việt](ko-BINARIES) · [中文](ko-BINARIES)
+
+---
+
 # 번들 바이너리: 출처와 감사
 
 VDBackup에서 프라이버시와 보안은 선택 사항이 아닙니다. 백업 도구는 가장 개인적인 데이터에

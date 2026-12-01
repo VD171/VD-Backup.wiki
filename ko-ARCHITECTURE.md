@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ko-ARCHITECTURE) · [العربية](ko-ARCHITECTURE) · [Čeština](ko-ARCHITECTURE) · [Deutsch](ko-ARCHITECTURE) · [Español](ko-ARCHITECTURE) · [فارسی](ko-ARCHITECTURE) · [Français](ko-ARCHITECTURE) · [हिन्दी](ko-ARCHITECTURE) · [Bahasa Indonesia](ko-ARCHITECTURE) · [Italiano](ko-ARCHITECTURE) · [日本語](ko-ARCHITECTURE) · 한국어 · [Nederlands](ko-ARCHITECTURE) · [Polski](ko-ARCHITECTURE) · [Português](ko-ARCHITECTURE) · [Русский](ko-ARCHITECTURE) · [Svenska](ko-ARCHITECTURE) · [ไทย](ko-ARCHITECTURE) · [Türkçe](ko-ARCHITECTURE) · [Українська](ko-ARCHITECTURE) · [Tiếng Việt](ko-ARCHITECTURE) · [中文](ko-ARCHITECTURE)
+
+---
+
 # 아키텍처
 
 VDBackup은 root WebUI 모듈입니다. 세 개의 계층으로 구성됩니다: **WebUI**(보이는 부분),
@@ -77,7 +105,7 @@ VDBackup은 root WebUI 모듈입니다. 세 개의 계층으로 구성됩니다:
   `manifest.full.age`에 암호문으로 암호화되므로, 백업은 파일만 가진 사람에게 어떤
   메타데이터(권한, 앱 라벨, 크기, 파일 목록)도 유출하지 않습니다, `manifest.json`은 작은
   비민감 표시자로 남아 "여기에 백업이 있다"는 모든 경로가 여전히 동작합니다. 작은 목록
-  스텁은 두 번 보관됩니다 - 기기 키로 암호화되어(WebUI가 암호문 없이 빠르게 목록을 표시)
+  스텁은 두 번 보관됩니다, 기기 키로 암호화되어(WebUI가 암호문 없이 빠르게 목록을 표시)
   그리고 암호문으로 암호화되어(다른 기기로 옮긴 백업도 그곳에서 목록에 표시 가능).
   디렉터리는 `<package>/<timestamp>` 이름을 유지하므로 경로가 여전히 드러내는 것은
   패키지뿐이며, 나머지는 모두 봉인됩니다.

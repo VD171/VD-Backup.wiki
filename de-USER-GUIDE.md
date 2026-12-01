@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](de-USER-GUIDE) · [العربية](de-USER-GUIDE) · [Čeština](de-USER-GUIDE) · Deutsch · [Español](de-USER-GUIDE) · [فارسی](de-USER-GUIDE) · [Français](de-USER-GUIDE) · [हिन्दी](de-USER-GUIDE) · [Bahasa Indonesia](de-USER-GUIDE) · [Italiano](de-USER-GUIDE) · [日本語](de-USER-GUIDE) · [한국어](de-USER-GUIDE) · [Nederlands](de-USER-GUIDE) · [Polski](de-USER-GUIDE) · [Português](de-USER-GUIDE) · [Русский](de-USER-GUIDE) · [Svenska](de-USER-GUIDE) · [ไทย](de-USER-GUIDE) · [Türkçe](de-USER-GUIDE) · [Українська](de-USER-GUIDE) · [Tiếng Việt](de-USER-GUIDE) · [中文](de-USER-GUIDE)
+
+---
+
 # VDBackup-Benutzerhandbuch
 
 Eine vollständige, freundliche Durchführung durch VDBackup, von der Installation des Moduls
@@ -121,12 +149,15 @@ Behalte das aus zwei Gründen im Kopf: Backups belegen Platz unter `/sdcard/VDBa
 
 Die WebUI ist in einige wenige Tabs gegliedert:
 
-- **Home**: eine Startübersicht, die Zählungen deiner Backups (Apps, Backups, Ordner und geplante Aufträge) und einen Speicherbalken dafür zeigt, wie viel Platz deine Backups gegenüber dem freien Platz belegen, mit Status-Badges, Kopieren von Hashes und Pfaden in die Zwischenablage und einer Aktion **Check for updates**.
+- **Home**: eine Startübersicht, die Zählungen deiner Backups (Apps, Backups, Ordner und geplante Aufträge) und einen Speicherbalken dafür zeigt, wie viel Platz deine Backups gegenüber dem freien Platz belegen, mit Status-Badges, Kopieren von Hashes und Pfaden in die Zwischenablage und einer Aktion **Nach Updates suchen**.
 - **Apps**: die Liste der installierten Apps (Benutzer und System), jede mit ihrem echten
   Namen, ihrem Paketnamen und ihrem Symbol angezeigt (Symbole laden verzögert und werden
   zwischengespeichert, sodass die Liste reaktionsschnell bleibt). Die Schaltfläche in einer
   Zeile sichert die App, ein Tippen auf die Zeile öffnet den Backup-Verlauf dieser App, wo du
-  jedes frühere Backup wiederherstellen kannst.
+  jedes frühere Backup wiederherstellen kannst. Du kannst die Liste nach **Backup-Zustand**
+  filtern, nicht gesichert, gesichert, oder seit dem letzten Backup aktualisiert, und jede
+  Zeile trägt ein kleines Badge für ihren Zustand, sodass die Apps, die noch ein Backup
+  brauchen, oder ein frisches nach einem Update, leicht zu finden sind.
 - **Backups**: die Backups, die du bereits hast, jedes zeigt den App-Namen in einer Zeile
   und das Paket in der nächsten. Tippe auf ein Backup, um seine vollständigen Details zu sehen
   (Version, Datum, Größe, enthaltene Elemente, Berechtigungszählungen und das Gerät, von dem
@@ -145,7 +176,7 @@ Die WebUI ist in einige wenige Tabs gegliedert:
   Installationsquellen-Option, der Verschlüsselungsschlüssel und die Planung.
   Ein/Aus-Einstellungen verwenden Umschalter im Android-Stil.
 - **Über**: Version, Links, die Schwesterprojekte (Siehe auch), das Audit-Manifest der
-  gebündelten Binärdateien und eine Aktion **Check for updates**, die meldet, ob eine neuere
+  gebündelten Binärdateien und eine Aktion **Nach Updates suchen**, die meldet, ob eine neuere
   Version veröffentlicht wurde (mit ihren Release-Notes). Jedes Update installierst du über deinen
   Root-Manager, genauso wie du das Modul geflasht hast.
 
@@ -200,10 +231,10 @@ Capabilities.
 
 ### 5.2 Backup-Modi: Full, Snapshot, Mirror
 
-VDBackup bietet drei Modi. Die WebUI wählt **Full** vor, was für die meisten Menschen die
+VDBackup bietet drei Modi. Die WebUI wählt **Voll** vor, was für die meisten Menschen die
 richtige Wahl ist.
 
-- **Full**: ein vollständiges, eigenständiges, portables Backup, geschrieben als `tar.zst`
+- **Voll**: ein vollständiges, eigenständiges, portables Backup, geschrieben als `tar.zst`
   (oder deine gewählte Komprimierung). Jeder Lauf erzeugt ein alleinstehendes Backup, das du
   überallhin kopieren und auf einem PC öffnen kannst. Am besten für: einen sauberen, portablen
   Snapshot einer App, den du archivieren und herumbewegen kannst. Das ist der Standard und die
@@ -212,7 +243,7 @@ richtige Wahl ist.
   Repository einen neuen Zeitpunkt-Snapshot hinzu, speichert nur das Geänderte und
   dedupliziert über Snapshots hinweg. Am besten für: einen laufenden Verlauf einer App zu
   führen, ohne bei jedem Lauf die volle Größe zu zahlen.
-- **Mirror**: eine 1:1-Synchronisierung der Live-Daten zum Ziel, gestützt auf `rclone`/`rsync`.
+- **Spiegel**: eine 1:1-Synchronisierung der Live-Daten zum Ziel, gestützt auf `rclone`/`rsync`.
   Es hält das Ziel identisch mit dem, was gerade jetzt auf dem Gerät ist (geänderte Dateien
   werden kopiert, entfernte Dateien werden am Ziel gelöscht). Am besten für: eine schnelle,
   stets aktuelle Kopie, zum Beispiel zu einem Cloud-Remote. Beachte, dass das APK auch in
@@ -222,7 +253,7 @@ richtige Wahl ist.
 
 Du kannst die Komprimierung für ein Full-Backup wählen:
 
-- **none**: keine Komprimierung (am schnellsten, am größten).
+- **keine**: keine Komprimierung (am schnellsten, am größten).
 - **lz4**: sehr schnell, leichte Komprimierung.
 - **zstd**: der Standard, eine starke Balance aus Geschwindigkeit und Verhältnis. Du kannst
   auch eine Stufe wählen (zum Beispiel eine höhere Stufe für eine kleinere Datei).
@@ -244,7 +275,7 @@ gebunden, sodass ein verschlüsseltes Backup auf einem anderen Gerät wiederherg
 einem PC geöffnet werden kann. (Ein kompatibler AES-256-Zip-Modus ist ebenfalls für
 verschlüsselte Archive verfügbar, die du mit einem Doppelklick und einem Passwort öffnen möchtest.)
 
-Wenn ein Backup verschlüsselt ist, werden auch seine **Metadaten versiegelt** - die
+Wenn ein Backup verschlüsselt ist, werden auch seine **Metadaten versiegelt**, die
 Berechtigungen, die App-Bezeichnung, die Dateigrößen und die Dateiliste sind alle
 verschlüsselt, sodass jemand, der nur die Dateien in die Hände bekommt (eine Cloud-Kopie,
 eine entnommene SD-Karte), nichts daraus erfährt. Die WebUI listet deine verschlüsselten
@@ -343,12 +374,12 @@ RECOVERY-Notiz, wenn du es verschlüsselst. Diese Pfad-Backups werden getrennt g
 ### 5.8 Systemdateien (`/data/adb`)
 
 `/data/adb` ist der Ort, an dem dein root-Manager installierte Module, ihre Daten und ihre Konfiguration
-aufbewahrt - die root-Umgebung selbst. VDBackup kann dies sichern, ganz oder teilweise, sodass du deine
+aufbewahrt, die root-Umgebung selbst. VDBackup kann dies sichern, ganz oder teilweise, sodass du deine
 root-Einrichtung über ein Löschen oder einen ROM-Wechsel mitnimmst.
 
 - **Ganz oder selektiv.** Sichere ganz `/data/adb`, oder öffne den Dateibaum und wähle genau die Ordner
   und Dateien, die du willst, ein halb angekreuzter Ordner umfasst nur die Kinder, die du angehakt hast.
-- **Alles bleibt in deiner Hand.** Der Baum ist neutral - nichts ist vorausgewählt oder versteckt, außer
+- **Alles bleibt in deiner Hand.** Der Baum ist neutral, nichts ist vorausgewählt oder versteckt, außer
   VDBackups eigenen Arbeitsdateien, die sonst nur sich selbst sichern würden. Komprimierung und
   Verschlüsselung sind dieselben portablen Optionen wie bei jedem anderen Backup.
 - **Die Wiederherstellung hält root funktionsfähig.** Jede Datei wird mit ihrem ursprünglichen Eigentümer,
@@ -392,8 +423,8 @@ Nützliche Wiederherstellungsoptionen:
   das initiierende Paket und die Paketquelle der App Play-installiert aussehen, er bearbeitet die
   System-Paketdatenbank (zuvor gesichert) und wird nach einem Neustart wirksam.
 
-**Stapelweises Wiederherstellen.** Der Tab **Backups** hat einen **Select**-Modus, genauso
-wie ihn der Tab Apps für die Stapelsicherung hat. Schalte **Select** ein, hake die gewünschten
+**Stapelweises Wiederherstellen.** Der Tab **Backups** hat einen **Auswählen**-Modus, genauso
+wie ihn der Tab Apps für die Stapelsicherung hat. Schalte **Auswählen** ein, hake die gewünschten
 Backups über ihre Kontrollkästchen an und stelle sie alle auf einmal wieder her. Ein einziger
 Optionsdialog deckt die gesamte Auswahl ab, die Überschreiben-Bestätigung, der restore-test
 und die Wahl der Installationsquelle gelten für jedes von dir ausgewählte Backup, und sie
@@ -407,15 +438,22 @@ geschrieben. Du kannst außerdem begrenzen, wie viele Backups pro App behalten w
 **Eine installierte App als System-App einhängen.** Aus dem Backup-Verlauf einer App stellt
 **Als System einhängen** das APK der App in ein VDBackup-Overlay-Submodul bereit, sodass der
 root-Manager es aus `/system/app` (oder `/system/priv-app`) bereitstellt, die echte
-`/system`-Partition wird nie angefasst. Mit **NoMount** auf KernelSU greift es live, andernfalls
+`/system`-Partition wird nie angefasst. Eine privilegierte App erhält zudem automatisch ihre privapp-permissions-Allowlist geschrieben, sodass ihre privilegierten Berechtigungen auf ROMs gewährt werden, die sie erzwingen. Mit **NoMount** auf KernelSU greift es live, andernfalls
 greift es nach einem Neustart. Dies hängt nie davon ab, dass NoMount installiert ist.
+
+**Die Installationsquelle einer installierten App setzen oder löschen.** Aus dem Backup-Verlauf einer App öffnet **Installationsquelle** einen Dialog, der zeigt, was das System derzeit als Installer der App erfasst, und warnt dich, wenn die App ein verräterisches Zeichen ist: eine System-App, die noch einen Store-Installer trägt, was keine echte System-App hat. Du kannst die Quelle **löschen** (damit sie wie eine echte System-App aussieht) oder sie **auf den Play Store setzen** (damit sie store-installiert aussieht). Die Paketdatenbank wird zuerst gesichert und die Änderung wird nach einem Neustart wirksam. Die Quelle zu löschen ist die natürliche Folgeaktion, nachdem eine App als System-App eingehängt wurde.
 
 ## 7. Ziele: lokal und remote
 
 Standardmäßig werden Backups in **lokalen** Speicher unter dem Zustandsverzeichnis des Moduls
 geschrieben. Du kannst im **Ziele**-Tab auch Remote-Ziele hinzufügen. Bei einem lokalen Ziel
-öffnet **Durchsuchen** einen Ordnerauswähler, sodass du einen Unterordner unter dem gemeinsamen
-Speicher (`/sdcard`) wählen kannst, statt den Pfad einzutippen.
+öffnet **Durchsuchen** einen Ordnerauswähler, sodass du einen Unterordner wählen kannst, statt den Pfad
+einzutippen. Der Auswähler zeigt eine Verknüpfung zu jedem Speichervolume, sodass du auf internen Speicher
+oder auf eine wechselbare **SD-Karte oder ein USB-Laufwerk** sichern kannst; Ziele, die im Ruhezustand nicht
+verschlüsselt blieben (Systempfade wie `/data/adb`), werden abgelehnt. Bei einem **Remote**-Ziel (ein
+Cloud- oder rclone-Remote) ist das optionale Feld **path** ein Unterordner auf dem Remote, in dem die
+Backups abgelegt werden, zum Beispiel `Backups/Phone`, statt in seinem Wurzelverzeichnis; lass es leer,
+um die Wurzel zu verwenden. Jede App erhält darin weiterhin ihren eigenen Ordner.
 
 Der Remote-Transport wird von den gebündelten Werkzeugen gehandhabt:
 
@@ -423,7 +461,7 @@ Der Remote-Transport wird von den gebündelten Werkzeugen gehandhabt:
   S3, Google Drive** und 70+ weitere Dienste.
 - **rsync** und die **ssh/scp/sftp**-Suite, für Delta-Sync und schlichte SSH-Ziele.
 - **restic**: verschlüsselte, deduplizierte **Snapshot**-Repositories (lokal oder remote).
-- **Telegram**: dein eigenes Telegram-Konto als unbegrenzter externer Speicher. Wähle das Ziel **Telegram**, melde dich einmal an (Telefon -> Code -> Zwei-Faktor-Passwort, falls vorhanden), und Sicherungen werden in einen privaten Kanal hochgeladen. **Restore from Telegram** im Tab Backups holt eine Sicherung zurück auf dieses Gerät, wo sie wie jede lokale wiederhergestellt wird. Die Wiederherstellung auf **demselben Gerät** ist der verlässliche Fall (die Sitzung bleibt auf diesem Gerät).
+- **Telegram**: dein eigenes Telegram-Konto als unbegrenzter externer Speicher. Wähle das Ziel **Telegram**, melde dich einmal an (Telefon -> Code -> Zwei-Faktor-Passwort, falls vorhanden), und Sicherungen werden in einen privaten Kanal hochgeladen. **Aus Telegram wiederherstellen** im Tab Backups holt eine Sicherung zurück auf dieses Gerät, wo sie wie jede lokale wiederhergestellt wird. Die Wiederherstellung auf **demselben Gerät** ist der verlässliche Fall (die Sitzung bleibt auf diesem Gerät).
 
 **Ein Cloud-Remote erstellen (kein SSH nötig).** Wähle im Ziele-Tab den **rclone**-Zieltyp und
 nutze **Cloud-Remote hinzufügen**. Du kannst **jedes rclone-Backend** verbinden: das Dropdown
@@ -447,7 +485,7 @@ Zwei Regeln halten die Remote-Nutzung sicher:
 
 **Netzwerkrichtlinie (WLAN vs. mobile Daten).** In den Einstellungen lässt dich "Cloud-Transfers
 über" einschränken, welche Verbindung Cloud-Transfers nutzen dürfen: **WLAN und mobile Daten**
-(der Standard), **nur WLAN** oder **nur mobile Daten**. Wenn du es einschränkst, prüft jeder
+(der Standard), **Nur WLAN** oder **Nur mobile Daten**. Wenn du es einschränkst, prüft jeder
 Cloud-Transfer, manuell oder geplant, Upload oder Restore, zuerst die aktive Verbindung und
 weigert sich, auf der falschen zu laufen, sodass eine Nur-WLAN-Richtlinie nie mobile Daten
 verbraucht. Lokale Backups sind nie betroffen.
@@ -483,7 +521,10 @@ Im Planer definierst du einen Auftrag mit:
 
 - einem **Ziel**: einer einzelnen App, einem Satz von Apps oder **allen Apps** (abzüglich der
   Liste ausgeschlossener Apps), und den zu verwendenden Elementen/dem Modus,
-- einer **Aktion**: **Back up** (Standard) oder **Restore latest**, die das neueste Backup
+- den **zu sichernden Nutzern**: auf einem Gerät mit mehr als einem Nutzer wähle bestimmte
+  Nutzer oder **Alle Nutzer** (was auch einen später hinzugefügten Nutzer abdeckt, etwa ein
+  Arbeitsprofil); der Auftrag führt dann ein Backup pro Nutzer aus,
+- einer **Aktion**: **Sichern** (Standard) oder **Neuestes wiederherstellen**, die das neueste Backup
   jeder Ziel-App wiederherstellt,
 - einem Ziel,
 - einem **cron-artigen Zeitplan**: stündlich, täglich oder wöchentlich, zu einer von dir
@@ -506,7 +547,7 @@ sodass er läuft, sobald die Bedingung erfüllt ist. Eine eingebaute thermische 
 überspringt einen geplanten Auftrag außerdem, während das Gerät zu heiß ist. Jedes solche
 Überspringen wird im Aktivitätsprotokoll festgehalten.
 
-**Geplante Wiederherstellung überschreibt bei jedem Lauf.** Ein **Restore latest**-Auftrag
+**Geplante Wiederherstellung überschreibt bei jedem Lauf.** Ein **Neuestes wiederherstellen**-Auftrag
 stellt bei jeder Auslösung erneut das neueste Backup jeder Ziel-App wieder her, und
 Wiederherstellen ist destruktiv: bei jedem Lauf **überschreibt es die aktuellen Daten der App**
 mit dem neuesten Backup. Das ist beabsichtigt und opt-in, wähle es nur, wenn du die Ziele auf

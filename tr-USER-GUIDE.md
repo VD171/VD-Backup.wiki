@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](tr-USER-GUIDE) · [العربية](tr-USER-GUIDE) · [Čeština](tr-USER-GUIDE) · [Deutsch](tr-USER-GUIDE) · [Español](tr-USER-GUIDE) · [فارسی](tr-USER-GUIDE) · [Français](tr-USER-GUIDE) · [हिन्दी](tr-USER-GUIDE) · [Bahasa Indonesia](tr-USER-GUIDE) · [Italiano](tr-USER-GUIDE) · [日本語](tr-USER-GUIDE) · [한국어](tr-USER-GUIDE) · [Nederlands](tr-USER-GUIDE) · [Polski](tr-USER-GUIDE) · [Português](tr-USER-GUIDE) · [Русский](tr-USER-GUIDE) · [Svenska](tr-USER-GUIDE) · [ไทย](tr-USER-GUIDE) · Türkçe · [Українська](tr-USER-GUIDE) · [Tiếng Việt](tr-USER-GUIDE) · [中文](tr-USER-GUIDE)
+
+---
+
 # VDBackup kullanıcı kılavuzu
 
 Modülü kurmaktan ilk yedeğinizi almaya, geri yüklemeye, buluta göndermeye,
@@ -139,31 +167,31 @@ Bunu iki nedenle aklınızda tutun: yedekler `/sdcard/VDBackup` altında yer kap
 
 WebUI birkaç sekmeye düzenlenmiştir:
 
-- **Home**: yedeklerinizin sayılarını (uygulamalar, yedekler, klasörler ve zamanlanmış işler) ve yedeklerinizin boşa kıyasla ne kadar yer kapladığını gösteren bir depolama çubuğunu gösteren bir başlangıç genel görünümü, durum rozetleri, karma ve yolları panoya kopyalama ve bir **Check for updates** eylemi ile birlikte.
-- **Apps**: kurulu uygulamaların listesi (kullanıcı ve sistem), her biri gerçek adı,
+- **Home**: yedeklerinizin sayılarını (uygulamalar, yedekler, klasörler ve zamanlanmış işler) ve yedeklerinizin boşa kıyasla ne kadar yer kapladığını gösteren bir depolama çubuğunu gösteren bir başlangıç genel görünümü, durum rozetleri, karma ve yolları panoya kopyalama ve bir **Güncellemeleri denetle** eylemi ile birlikte.
+- **Uygulamalar**: kurulu uygulamaların listesi (kullanıcı ve sistem), her biri gerçek adı,
   paket adı ve simgesiyle gösterilir (simgeler tembel yüklenir ve önbelleklenir, böylece
   liste duyarlı kalır). Bir satırdaki düğme uygulamayı yedekler, satıra dokunmak o
   uygulamanın yedek geçmişini açar, burada herhangi bir önceki yedeği geri
-  yükleyebilirsiniz.
-- **Backups**: zaten sahip olduğunuz yedekler, her biri uygulama adını bir satırda ve
+  yükleyebilirsiniz. Listeyi **yedek durumuna** göre filtreleyebilirsiniz, yedeklenmemiş, yedeklenmiş veya son yedeğinden bu yana güncellenmiş, ve her satır durumu için küçük bir rozet taşır, böylece hâlâ bir yedeğe veya güncellemeden sonra yeni bir yedeğe ihtiyaç duyan uygulamalar kolayca bulunur.
+- **Yedekler**: zaten sahip olduğunuz yedekler, her biri uygulama adını bir satırda ve
   paketi bir sonraki satırda gösterir. Tüm ayrıntılarını (sürüm, tarih, boyut, dahil
   edilen öğeler, izin sayıları ve geldiği cihaz) görmek için bir yedeğe dokunun. Burası
   ayrıca bir yedeği geri yüklediğiniz, bir geri yükleme testi çalıştırdığınız, bir yedeği
   sildiğiniz veya Neo-Backup ya da Android-DataBackup'tan yedekleri içe aktardığınız
   yerdir.
-- **Destinations**: yedeklerin nereye gittiğini yönetin: yerel depolama artı eklediğiniz
+- **Hedefler**: yedeklerin nereye gittiğini yönetin: yerel depolama artı eklediğiniz
   herhangi bir uzak hedef (bkz. [bölüm 7](#7-hedefler-yerel-ve-uzak)). Bir hedefe
   güvenmeden önce burada test edebilirsiniz.
-- **Settings**: açık/koyu tema geçişi, bir vurgu rengi seçici (hazır ayarlar, özel bir
+- **Ayarlar**: açık/koyu tema geçişi, bir vurgu rengi seçici (hazır ayarlar, özel bir
   renk veya sıfırlama) ve bir dil seçici (arayüz Arapça ve Farsça için sağdan sola görüntülenir), sürükleyerek tüm arayüzü (üstbilgi, içerik ve alt gezinme birlikte) %85 ile %120 arasında yeniden
   ölçeklendirdiğiniz bir arayüz ölçek kaydırıcısı (%100 varsayılandır), farklı piksel yoğunluklu ekranlar için,
   yeni işler için varsayılanlar
   (varsayılan sıkıştırma, doğrulama açık/kapalı, varsayılan şifreleme), bulut aktarımları
   için ağ politikası (bkz. [bölüm 7](#7-hedefler-yerel-ve-uzak)), otomatik yedekleme ve hariç tutulan
   uygulamalar listesi, kurulum kaynağı seçeneği, şifreleme anahtarı ve zamanlama. Açık/kapalı ayarları Android tarzı aç/kapat anahtarları kullanır.
-- **About**: sürüm, bağlantılar, kardeş projeler (See also), paketlenmiş ikili dosya
+- **Hakkında**: sürüm, bağlantılar, kardeş projeler (See also), paketlenmiş ikili dosya
   denetim manifestosu ve daha yeni bir sürümün yayınlanıp yayınlanmadığını (sürüm notlarıyla
-  birlikte) bildiren bir **Check for updates** eylemi. Her güncellemeyi, modülü flaşladığınız gibi
+  birlikte) bildiren bir **Güncellemeleri denetle** eylemi. Her güncellemeyi, modülü flaşladığınız gibi
   root yöneticiniz üzerinden kurarsınız.
 
 Uygulama ayrıca her açılışında kendisi daha yeni bir sürüm olup olmadığını denetler (saatte en fazla bir kez) ve güncelleme afişini yalnızca varsa gösterir, güncel veya çevrimdışıysa sessiz kalır.
@@ -183,11 +211,11 @@ göstergedir.
 
 ## 5. Yedek alma
 
-Temel akış: **Apps**'i açın, bir uygulama seçin, neyi dahil edeceğinizi seçin, bir mod
+Temel akış: **Uygulamalar**'ı açın, bir uygulama seçin, neyi dahil edeceğinizi seçin, bir mod
 seçin, sıkıştırmayı ve (isteğe bağlı olarak) şifrelemeyi ayarlayın, sonra çalıştırın.
 İlerleme canlı olarak görünür ve bir bildirim bittiğinde size haber verir.
 
-Bir yedekleme ya da geri yükleme sürerken, ilerleme kartında bir **Cancel** düğmesi bulunur. Bir yedeklemeyi iptal etmek onu durdurur ve başlatmış olduğu kısmi kopyayı kaldırır, böylece yarım yazılmış hiçbir şey geride kalmaz. Bir geri yüklemeyi iptal etmek de onu durdurur, ancak uygulama kısmen geri yüklenmiş kalabilir, bu yüzden VDBackup önce sizi uyarır, bitirmek için geri yüklemeyi yeniden çalıştırın.
+Bir yedekleme ya da geri yükleme sürerken, ilerleme kartında bir **İptal** düğmesi bulunur. Bir yedeklemeyi iptal etmek onu durdurur ve başlatmış olduğu kısmi kopyayı kaldırır, böylece yarım yazılmış hiçbir şey geride kalmaz. Bir geri yüklemeyi iptal etmek de onu durdurur, ancak uygulama kısmen geri yüklenmiş kalabilir, bu yüzden VDBackup önce sizi uyarır, bitirmek için geri yüklemeyi yeniden çalıştırın.
 
 Yedekleme iletişim kutusunda bu yedeğin **hedefini** de seçebilirsin, yerel depolama ya da eklediğin herhangi bir bulut/uzak hedef, önce Ayarlar'daki varsayılan hedefi değiştirmeden.
 
@@ -215,18 +243,18 @@ uid/gid sahipliği, dosya modları, genişletilmiş öznitelikler (xattr) ve yet
 
 ### 5.2 Yedekleme modları: Full, Snapshot, Mirror
 
-VDBackup üç mod sunar. WebUI, çoğu kişi için doğru seçim olan **Full**'u önceden seçer.
+VDBackup üç mod sunar. WebUI, çoğu kişi için doğru seçim olan **Tam**'ı önceden seçer.
 
-- **Full**: `tar.zst` (veya seçtiğiniz sıkıştırma) olarak yazılan eksiksiz, kendi
+- **Tam**: `tar.zst` (veya seçtiğiniz sıkıştırma) olarak yazılan eksiksiz, kendi
   kendine yeten, taşınabilir bir yedek. Her çalıştırma, herhangi bir yere kopyalayıp bir
   PC'de açabileceğiniz bağımsız bir yedek üretir. En iyisi: arşivleyip etrafta
   taşıyabileceğiniz temiz, taşınabilir bir uygulama anlık görüntüsü için. Bu varsayılandır
   ve en taşınabilir seçenektir.
-- **Snapshot**: `restic` ile desteklenen artımlı ve sürümlenmiş. Her çalıştırma bir
+- **Anlık görüntü**: `restic` ile desteklenen artımlı ve sürümlenmiş. Her çalıştırma bir
   depoya yeni bir zaman noktası anlık görüntüsü ekler, yalnızca değişeni saklar ve anlık
   görüntüler arasında yineleme giderir. En iyisi: her çalıştırmada tam boyut ödemeden bir
   uygulamanın çalışan bir geçmişini tutmak için.
-- **Mirror**: `rclone`/`rsync` ile desteklenen, canlı verinin hedefe 1:1
+- **Ayna**: `rclone`/`rsync` ile desteklenen, canlı verinin hedefe 1:1
   senkronizasyonu. Hedefi şu anda cihazda olanla aynı tutar (değişen dosyalar kopyalanır,
   kaldırılan dosyalar hedefte silinir). En iyisi: örneğin bir bulut uzak birimine hızlı,
   her zaman güncel bir kopya için. Bir mirror'da bile APK'nın hâlâ sıkıştırılmış olarak
@@ -236,7 +264,7 @@ VDBackup üç mod sunar. WebUI, çoğu kişi için doğru seçim olan **Full**'u
 
 Bir Full yedeği için sıkıştırmayı seçebilirsiniz:
 
-- **none**: sıkıştırma yok (en hızlı, en büyük).
+- **yok**: sıkıştırma yok (en hızlı, en büyük).
 - **lz4**: çok hızlı, hafif sıkıştırma.
 - **zstd**: varsayılan, hız ve oran arasında güçlü bir denge. Ayrıca bir seviye de
   seçebilirsiniz (örneğin daha küçük bir dosya için daha yüksek bir seviye).
@@ -256,7 +284,7 @@ sistemindeki herhangi bir standart `age` aracı, yedeğinizi yalnızca parolayla
 tıklama ve parola ile açmak istediğiniz şifrelenmiş arşivler için uyumlu bir AES-256 zip
 modu da mevcuttur.)
 
-Bir yedek şifrelendiğinde, **üst verisi de mühürlenir** - izinler, uygulama etiketi, dosya
+Bir yedek şifrelendiğinde, **üst verisi de mühürlenir**, izinler, uygulama etiketi, dosya
 boyutları ve dosya listesinin tümü şifrelenir, böylece yalnızca dosyaları ele geçiren biri (bir
 bulut kopyası, çıkarılmış bir SD kart) onlardan hiçbir şey öğrenemez. WebUI şifreli yedeklerinizi
 yine de anında listeler, çünkü küçük bir listeleme saplaması yalnızca cihaza özgü bir anahtarla
@@ -299,7 +327,7 @@ durur. (Alan kontrolü Full yüklemeler içindir, Mirror bir delta eşitlemesidi
 
 ### 5.6 Özel yedekler (mesajlar, arama günlüğü, Wi-Fi, Bluetooth, takvim, duvar kağıdı, DNS, sistem ayarları)
 
-**Backups** sekmesindeki uygulama listelerinin altında, **Özel yedekler** tek bir
+**Yedekler** sekmesindeki uygulama listelerinin altında, **Özel yedekler** tek bir
 uygulamaya bağlı olmayan sistem genelindeki verileri kapsar. Kategorileri seçin ve
 yedekleyin, uygulama yedekleriyle aynı SELinux/xattr koruması ve isteğe bağlı şifrelemeyle
 arşivlenirler. Kategoriler şunlardır:
@@ -355,7 +383,7 @@ root kurulumunuzu bir silme işlemi veya bir ROM değişikliği boyunca taşıya
 - **Tümü veya seçmeli.** `/data/adb`'nin tamamını yedekleyin ya da dosya ağacını açıp tam olarak
   istediğiniz klasörleri ve dosyaları seçin, yarısı işaretli bir klasör yalnızca işaretlediğiniz
   alt öğeleri içerir.
-- **Her şey sizin elinizde kalır.** Ağaç tarafsızdır - VDBackup'ın kendi çalışma dosyaları dışında
+- **Her şey sizin elinizde kalır.** Ağaç tarafsızdır, VDBackup'ın kendi çalışma dosyaları dışında
   hiçbir şey önceden seçili veya gizli değildir, o dosyalar aksi halde yalnızca kendisini
   yedeklerdi. Sıkıştırma ve şifreleme, diğer herhangi bir yedekle aynı taşınabilir seçeneklerdir.
 - **Geri yükleme root'u çalışır tutar.** Her dosya kendi özgün sahibi, grubu, modu ve SELinux
@@ -366,7 +394,7 @@ root kurulumunuzu bir silme işlemi veya bir ROM değişikliği boyunca taşıya
 
 ## 6. Bir yedeği geri yükleme
 
-**Backups** sekmesini açın, istediğiniz yedeği seçin ve geri yüklemeyi başlatın. Geri
+**Yedekler** sekmesini açın, istediğiniz yedeği seçin ve geri yüklemeyi başlatın. Geri
 yükleme yıkıcı bir eylem olduğundan, VDBackup önce **onaylamanızı** ister ve eylemi yerel
 bir denetim günlüğüne kaydeder.
 
@@ -398,30 +426,42 @@ Yararlı geri yükleme seçenekleri:
   paketini ve paket kaynağını Play'den kurulmuş gibi gösterir, sistem paket veritabanını
   düzenler (önce yedeklenir) ve yeniden başlatmadan sonra geçerli olur.
 
-**Toplu geri yükleme.** **Backups** sekmesinde, Apps sekmesinin toplu yedekleme için sahip
-olduğu gibi bir **Select** modu bulunur. **Select**'i açın, istediğiniz yedekleri onay
+**Toplu geri yükleme.** **Yedekler** sekmesinde, Apps sekmesinin toplu yedekleme için sahip
+olduğu gibi bir **Seç** modu bulunur. **Seç**'i açın, istediğiniz yedekleri onay
 kutularıyla işaretleyin ve hepsini tek seferde geri yükleyin. Tek bir seçenek iletişim
 kutusu seçimin tamamını kapsar, üzerine yazma onayı, geri yükleme testi ve kurulum
 kaynağı seçimi seçtiğiniz her yedeğe uygulanır, ve bunlar art arda geri yüklenir.
 
 **Bir yedeği silme.** Bir yedeğin ayrıntılarını (veya bir uygulamanın geçmişini) açın ve
-**Delete**'i kullanın, onaylamanız istenir ve silme işlemi etkinlik günlüğüne yazılır.
+**Sil**'i kullanın, onaylamanız istenir ve silme işlemi etkinlik günlüğüne yazılır.
 Ayrıca uygulama başına kaç yedek tutulacağını da sınırlayabilirsiniz (saklama), böylece
 eskiler otomatik olarak budanır.
 
 **Kurulu bir uygulamayı sistem uygulaması olarak bağlama.** Bir uygulamanın yedek
 geçmişinden, **Mount as system**, uygulamanın APK'sını bir VDBackup overlay alt-modülüne
 hazırlar, böylece root yöneticisi onu `/system/app`'ten (veya `/system/priv-app`'ten)
-sunar, gerçek `/system` bölümüne asla dokunulmaz. KernelSU'da **NoMount** ile canlı
+sunar, gerçek `/system` bölümüne asla dokunulmaz. Ayrıcalıklı bir uygulama ayrıca privapp-permissions izin listesini otomatik olarak
+yazar, böylece ayrıcalıklı izinleri, bunları zorunlu kılan ROM'larda verilir. KernelSU'da **NoMount** ile canlı
 olarak uygulanır, aksi takdirde yeniden başlatmadan sonra uygulanır. Bu asla NoMount'un
 kurulu olmasına bağlı değildir.
+
+**Kurulu bir uygulamanın kurulum kaynağını ayarlama veya temizleme.** Bir uygulamanın yedek
+geçmişinden, **Kurulum kaynağı**, sistemin şu anda uygulamayı kuran olarak neyi kaydettiğini gösteren
+bir iletişim kutusu açar ve uygulama bir ele veren işaretse sizi uyarır: hâlâ bir mağaza yükleyicisi
+taşıyan bir sistem uygulaması, ki hiçbir gerçek sistem uygulamasında bu yoktur. Kaynağı
+**temizleyebilir** (böylece gerçek bir sistem uygulaması gibi görünür) veya **Play Store'a
+ayarlayabilirsiniz** (böylece mağazadan kurulmuş gibi görünür). Sistem paket veritabanı önce
+yedeklenir ve değişiklik yeniden başlatmadan sonra geçerli olur. Kaynağı temizlemek, bir uygulamayı
+sistem uygulaması olarak bağlamanın doğal devamıdır.
 
 ## 7. Hedefler: yerel ve uzak
 
 Varsayılan olarak, yedekler modülün durum dizini altındaki **yerel** depolamaya yazılır.
-Ayrıca **Destinations** sekmesinde uzak hedefler de ekleyebilirsiniz. Yerel bir hedef için,
-**Browse** bir klasör seçici açar, böylece yolu yazmak yerine paylaşılan depolama
-(`/sdcard`) altında bir alt klasör seçebilirsiniz.
+Ayrıca **Hedefler** sekmesinde uzak hedefler de ekleyebilirsiniz. Yerel bir hedef için,
+**Gözat** bir klasör seçici açar, böylece yolu yazmak yerine bir alt klasör seçebilirsiniz.
+Seçici her depolama birimine bir kısayol gösterir, böylece dahili depolamaya ya da
+çıkarılabilir bir **SD karta veya USB sürücüye** yedekleme yapabilirsiniz; beklemede şifreli
+kalmayacak hedefler (`/data/adb` gibi sistem yolları) reddedilir. Bir **uzak** hedef için (bir bulut veya rclone uzağı), isteğe bağlı **path** alanı, yedeklerin tutulacağı uzaktaki bir alt klasördür, örneğin `Backups/Phone`, kökü yerine; kökü kullanmak için boş bırakın. Her uygulama yine de içeride kendi klasörünü alır.
 
 Uzak taşıma, paketlenmiş araçlar tarafından ele alınır:
 
@@ -429,13 +469,13 @@ Uzak taşıma, paketlenmiş araçlar tarafından ele alınır:
   Google Drive** ve 70'ten fazla başka hizmet.
 - **rsync** ve **ssh/scp/sftp** paketi, delta senkronizasyonu ve düz SSH hedefleri için.
 - **restic**: şifrelenmiş, yineleme giderilmiş **Snapshot** depoları (yerel veya uzak).
-- **Telegram**: yedekleme için kendi Telegram hesabınız (sınırsız dış depolama). **Telegram** hedefini seçin, bir kez giriş yapın (telefon -> kod -> varsa iki faktörlü parola) ve yedekler özel bir kanala yüklenir. Backups sekmesindeki **Restore from Telegram**, bir yedeği bu cihaza geri çeker, orada herhangi bir yerel yedek gibi geri yüklenir. **Aynı cihazda** geri yükleme güvenilir durumdur (oturum o cihazda kalır).
+- **Telegram**: yedekleme için kendi Telegram hesabınız (sınırsız dış depolama). **Telegram** hedefini seçin, bir kez giriş yapın (telefon -> kod -> varsa iki faktörlü parola) ve yedekler özel bir kanala yüklenir. Backups sekmesindeki **Telegram'dan geri yükle**, bir yedeği bu cihaza geri çeker, orada herhangi bir yerel yedek gibi geri yüklenir. **Aynı cihazda** geri yükleme güvenilir durumdur (oturum o cihazda kalır).
 
 **Bir bulut uzak birimi oluşturma (SSH gerekmez).** Destinations sekmesinde, **rclone**
 hedef türünü seçin ve **Add cloud remote**'u kullanın. **Herhangi bir rclone arka ucunu**
 bağlayabilirsiniz: açılır menü popüler olanları sunar (**Google Drive, Dropbox, OneDrive,
 Box, pCloud, Mega, Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**), ayrıca başka herhangi bir
-arka uç türünü ve onun `key=value` parametrelerini yazdığınız bir **Custom (advanced)**
+arka uç türünü ve onun `key=value` parametrelerini yazdığınız bir **Özel (gelişmiş)**
 seçeneği vardır. Alanları doldurun (örneğin host/user/password veya S3 anahtarları) ve
 kaydedin. Sizi bir tarayıcıyla oturum açtıran sağlayıcılar için (Google Drive, Dropbox,
 OneDrive, Box, pCloud) **Authorize in browser** düğmesini kullanın: sizi telefonun kendi
@@ -453,7 +493,7 @@ olarak değil. Uzak birimlerinizi aynı yerden listeleyebilir ve silebilirsiniz.
 
 **Ağ politikası (Wi-Fi vs mobil veri).** Settings'te, "Cloud transfers over", bulut
 aktarımlarının hangi bağlantıyı kullanabileceğini kısıtlamanıza izin verir: **Wi-Fi ve
-mobil veri** (varsayılan), **yalnızca Wi-Fi** veya **yalnızca mobil veri**.
+mobil veri** (varsayılan), **Yalnızca Wi-Fi** veya **Yalnızca mobil veri**.
 Kısıtladığınızda, her bulut aktarımı, manuel veya zamanlanmış, yükleme veya geri yükleme
 - önce etkin bağlantıyı kontrol eder ve yanlış olanda çalışmayı reddeder, böylece yalnızca
 Wi-Fi politikası asla mobil veri harcamaz. Yerel yedekler asla etkilenmez.
@@ -490,7 +530,8 @@ VDBackup, yedekleri, ve geri yüklemeleri, bir zamanlamaya göre otomatik olarak
 
 - bir **hedef**: tek bir uygulama, bir uygulama kümesi veya **tüm uygulamalar** (hariç
   tutulan uygulamalar listesi çıkarılarak), ve kullanılacak öğeler/mod,
-- bir **eylem**: **Back up** (varsayılan) veya **Restore latest**, bu, her hedef
+- **yedeklenecek kullanıcılar**: birden fazla kullanıcısı olan bir cihazda, belirli kullanıcıları veya **Tüm kullanıcılar** seçeneğini seçin (bu, sonradan eklenen bir kullanıcıyı da kapsar, örneğin bir iş profili); iş o zaman kullanıcı başına bir yedek çalıştırır,
+- bir **eylem**: **Yedekle** (varsayılan) veya **En sonu geri yükle**, bu, her hedef
   uygulamanın en son yedeğini geri yükler,
 - bir hedef,
 - bir **cron benzeri zamanlama**: saatlik, günlük veya haftalık, seçtiğiniz bir saatte
@@ -512,7 +553,7 @@ kontrolde yeniden denenir**: zamanlaması ilerlemez, böylece koşul sağlanır 
 Yerleşik bir termal güvenlik kontrolü de cihaz çok sıcakken zamanlanmış bir işi atlar. Böyle her
 atlama etkinlik günlüğüne kaydedilir.
 
-**Zamanlanmış geri yükleme her çalıştırmada üzerine yazar.** Bir **Restore latest** işi,
+**Zamanlanmış geri yükleme her çalıştırmada üzerine yazar.** Bir **En sonu geri yükle** işi,
 her tetiklendiğinde her hedef uygulamanın en son yedeğini yeniden geri yükler ve geri
 yükleme yıkıcıdır: her çalıştırmada **uygulamanın mevcut verilerinin üzerine** en son
 yedekle **yazar**. Bu, kasıtlı ve isteğe bağlıdır, yalnızca hedefleri en son yedeklerinde
@@ -536,14 +577,14 @@ birkaçını ekleyebilirsiniz (çoklu seçim) ve hariç tutulan uygulamalar her 
 
 **Etkinlik günlüğü.** Schedule sekmesinde, yerel denetim izini, yedekler, geri
 yüklemeler, silmeler, zamanlanmış ve otomatik çalıştırmalar ve budamalar, en yeni önce
-gösteren, tam bir ekranı (anında) açan bir **View activity log** düğmesi vardır. Bir **Export logs**
+gösteren, tam bir ekranı (anında) açan bir **Etkinlik günlüğünü görüntüle** düğmesi vardır. Bir **Günlükleri dışa aktar**
 eylemi, bir geri bildirim veya hata raporuna ekleyebileceğiniz bir günlük dosyasını (yedekler klasörü
 altına) kaydeder.
 
 ## 9. İçe aktarma: Neo-Backup ve Android-DataBackup'ı içe aktarma
 
 Neo-Backup veya Android-DataBackup'tan geliyorsanız, baştan başlamak zorunda değilsiniz.
-**Backups** sekmesinden mevcut yedeklerinizi **içe aktarabilirsiniz**:
+**Yedekler** sekmesinden mevcut yedeklerinizi **içe aktarabilirsiniz**:
 
 1. VDBackup'ı mevcut Neo-Backup veya Android-DataBackup yedek konumunuza yönlendirin
    (import-scan orada bulduğunu listeler).

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](id-USER-GUIDE) · [العربية](id-USER-GUIDE) · [Čeština](id-USER-GUIDE) · [Deutsch](id-USER-GUIDE) · [Español](id-USER-GUIDE) · [فارسی](id-USER-GUIDE) · [Français](id-USER-GUIDE) · [हिन्दी](id-USER-GUIDE) · Bahasa Indonesia · [Italiano](id-USER-GUIDE) · [日本語](id-USER-GUIDE) · [한국어](id-USER-GUIDE) · [Nederlands](id-USER-GUIDE) · [Polski](id-USER-GUIDE) · [Português](id-USER-GUIDE) · [Русский](id-USER-GUIDE) · [Svenska](id-USER-GUIDE) · [ไทย](id-USER-GUIDE) · [Türkçe](id-USER-GUIDE) · [Українська](id-USER-GUIDE) · [Tiếng Việt](id-USER-GUIDE) · [中文](id-USER-GUIDE)
+
+---
+
 # Panduan pengguna VDBackup
 
 Panduan lengkap dan ramah tentang VDBackup, dari memasang modul hingga membuat
@@ -120,27 +148,30 @@ Ingat ini karena dua alasan: backup memakan ruang di bawah `/sdcard/VDBackup`, d
 
 WebUI diatur dalam beberapa tab:
 
-- **Home**: ringkasan beranda yang menampilkan jumlah backup Anda (aplikasi, backup, folder, dan pekerjaan terjadwal) dan sebuah bilah penyimpanan untuk berapa banyak ruang yang dipakai backup Anda dibanding yang bebas, dengan lencana status, salin hash dan path ke papan klip, serta aksi **Check for updates**.
-- **Apps**: daftar aplikasi terpasang (pengguna dan sistem), masing-masing ditampilkan dengan nama
+- **Home**: ringkasan beranda yang menampilkan jumlah backup Anda (aplikasi, backup, folder, dan pekerjaan terjadwal) dan sebuah bilah penyimpanan untuk berapa banyak ruang yang dipakai backup Anda dibanding yang bebas, dengan lencana status, salin hash dan path ke papan klip, serta aksi **Periksa pembaruan**.
+- **Aplikasi**: daftar aplikasi terpasang (pengguna dan sistem), masing-masing ditampilkan dengan nama
   aslinya, nama package-nya, dan ikonnya (ikon dimuat secara malas dan di-cache, jadi daftar
   tetap responsif). Tombol pada baris membackup aplikasi, menekan baris membuka riwayat
-  backup aplikasi itu, tempat Anda bisa merestore backup sebelumnya mana pun.
-- **Backups**: backup yang sudah Anda miliki, masing-masing menampilkan nama aplikasi di satu baris dan
+  backup aplikasi itu, tempat Anda bisa merestore backup sebelumnya mana pun. Anda bisa memfilter
+  daftar menurut **status backup**, belum dibackup, sudah dibackup, atau diperbarui sejak backup
+  terakhirnya, dan setiap baris membawa sebuah badge kecil untuk statusnya, sehingga aplikasi yang
+  masih butuh backup, atau yang baru setelah pembaruan, mudah ditemukan.
+- **Cadangan**: backup yang sudah Anda miliki, masing-masing menampilkan nama aplikasi di satu baris dan
   package di baris berikutnya. Ketuk sebuah backup untuk melihat detail lengkapnya (versi, tanggal, ukuran,
   item yang disertakan, jumlah izin, dan perangkat asalnya). Di sinilah juga Anda
   merestore, menjalankan restore-test, menghapus backup, atau mengimpor backup dari Neo-Backup atau
   Android-DataBackup.
-- **Destinations**: kelola ke mana backup pergi: penyimpanan lokal plus tujuan remote mana pun
+- **Tujuan**: kelola ke mana backup pergi: penyimpanan lokal plus tujuan remote mana pun
   yang Anda tambahkan (lihat [bagian 7](#7-tujuan-lokal-dan-remote)). Anda bisa
   menguji sebuah tujuan di sini sebelum mengandalkannya.
-- **Settings**: sakelar tema terang/gelap, pemilih warna aksen (preset, warna kustom,
+- **Pengaturan**: sakelar tema terang/gelap, pemilih warna aksen (preset, warna kustom,
   atau reset), dan pemilih bahasa (antarmuka ditampilkan dari kanan ke kiri untuk bahasa Arab dan Persia), penggeser skala antarmuka yang Anda seret untuk mengubah skala
   seluruh antarmuka (header, konten, dan navigasi bawah bersama-sama) dari 85% hingga 120% (100% adalah default), untuk layar dengan kepadatan piksel berbeda,
   default untuk pekerjaan
   baru (kompresi default, verify aktif/mati, enkripsi default), kebijakan jaringan untuk
   transfer cloud (lihat [bagian 7](#7-tujuan-lokal-dan-remote)), pencadangan otomatis dan daftar aplikasi
   yang dikecualikan, opsi sumber pemasangan, kunci enkripsi, dan penjadwalan. Pengaturan aktif/mati memakai sakelar bergaya Android.
-- **About**: versi, tautan, proyek saudara (See also), manifest audit biner yang dibundel, dan aksi **Check for updates** yang melaporkan apakah versi yang lebih baru telah dirilis (beserta catatan rilisnya). Anda memasang pembaruan apa pun melalui manajer root Anda, sama seperti saat Anda mem-flash modul.
+- **Tentang**: versi, tautan, proyek saudara (See also), manifest audit biner yang dibundel, dan aksi **Periksa pembaruan** yang melaporkan apakah versi yang lebih baru telah dirilis (beserta catatan rilisnya). Anda memasang pembaruan apa pun melalui manajer root Anda, sama seperti saat Anda mem-flash modul.
 
 Aplikasi juga memeriksa sendiri versi yang lebih baru setiap kali kamu membukanya (paling banyak sekali per jam) dan menampilkan banner pembaruan hanya ketika ada, tetap diam jika sudah terbaru atau luring.
 
@@ -158,7 +189,7 @@ mulai dan selesai, bagaimanapun kartu kemajuan dalam-aplikasi adalah indikator y
 
 ## 5. Membuat backup
 
-Alur dasar: buka **Apps**, pilih sebuah aplikasi, pilih apa yang disertakan, pilih mode,
+Alur dasar: buka **Aplikasi**, pilih sebuah aplikasi, pilih apa yang disertakan, pilih mode,
 setel kompresi dan (opsional) enkripsi, lalu jalankan. Kemajuan muncul live dan sebuah
 notifikasi memberi tahu Anda saat selesai.
 
@@ -190,10 +221,10 @@ kepemilikan uid/gid, mode file, atribut diperluas (xattr) dan kapabilitas.
 
 ### 5.2 Mode backup: Full, Snapshot, Mirror
 
-VDBackup menawarkan tiga mode. WebUI memilih **Full** terlebih dahulu, yang merupakan pilihan tepat
+VDBackup menawarkan tiga mode. WebUI memilih **Penuh** terlebih dahulu, yang merupakan pilihan tepat
 untuk kebanyakan orang.
 
-- **Full**: backup yang lengkap, mandiri, dan portabel yang ditulis sebagai `tar.zst` (atau
+- **Penuh**: backup yang lengkap, mandiri, dan portabel yang ditulis sebagai `tar.zst` (atau
   kompresi pilihan Anda). Setiap jalankan menghasilkan backup berdiri sendiri yang bisa Anda salin
   ke mana saja dan buka di PC. Terbaik untuk: snapshot aplikasi yang bersih dan portabel yang bisa Anda
   arsipkan dan pindahkan. Ini adalah default dan opsi paling portabel.
@@ -201,7 +232,7 @@ untuk kebanyakan orang.
   snapshot titik-waktu baru ke sebuah repositori, menyimpan hanya apa yang berubah dan
   men-dedup melintasi snapshot. Terbaik untuk: menyimpan riwayat berjalan sebuah aplikasi
   tanpa membayar ukuran penuh pada setiap jalankan.
-- **Mirror**: sinkronisasi 1:1 dari data live ke tujuan, didukung oleh
+- **Cermin**: sinkronisasi 1:1 dari data live ke tujuan, didukung oleh
   `rclone`/`rsync`. Ia menjaga tujuan identik dengan apa yang ada di perangkat saat
   ini (file yang berubah disalin, file yang dihapus dihapus di tujuan). Terbaik
   untuk: salinan cepat yang selalu-terkini, misalnya ke remote cloud. Perhatikan bahwa APK
@@ -211,7 +242,7 @@ untuk kebanyakan orang.
 
 Anda bisa memilih kompresi untuk backup Full:
 
-- **none**: tanpa kompresi (tercepat, terbesar).
+- **tidak ada**: tanpa kompresi (tercepat, terbesar).
 - **lz4**: sangat cepat, kompresi ringan.
 - **zstd**: default, keseimbangan kuat antara kecepatan dan rasio. Anda juga bisa memilih
   level (misalnya level lebih tinggi untuk file lebih kecil).
@@ -230,7 +261,7 @@ Enkripsi **tidak pernah** terikat pada kunci perangkat keras perangkat Anda, jad
 direstore di perangkat lain dan terbuka di PC. (Mode zip AES-256 yang kompatibel juga
 tersedia untuk arsip terenkripsi yang ingin Anda buka dengan klik-ganda dan kata sandi.)
 
-Ketika sebuah backup terenkripsi, **metadata-nya juga tersegel** - izin, label aplikasi,
+Ketika sebuah backup terenkripsi, **metadata-nya juga tersegel**, izin, label aplikasi,
 ukuran file dan daftar file semuanya terenkripsi, jadi siapa pun yang hanya memperoleh
 filenya (salinan cloud, kartu SD yang dicabut) tidak belajar apa pun darinya. WebUI tetap
 mendaftar backup terenkripsi Anda seketika, karena sebuah stub daftar kecil disimpan
@@ -271,7 +302,7 @@ tengah jalan. (Pemeriksaan ruang untuk unggahan Full, Mirror adalah sinkronisasi
 
 ### 5.6 Backup khusus (pesan, log panggilan, Wi-Fi, Bluetooth, kalender, wallpaper, DNS, pengaturan sistem)
 
-Di bawah daftar aplikasi pada tab **Backups**, **Backup khusus** mencakup data sistem-wide
+Di bawah daftar aplikasi pada tab **Cadangan**, **Backup khusus** mencakup data sistem-wide
 yang tidak terikat pada satu aplikasi. Pilih kategorinya dan backup, mereka diarsipkan
 dengan pelestarian SELinux/xattr yang sama dan enkripsi opsional seperti backup aplikasi.
 Kategorinya adalah:
@@ -321,13 +352,13 @@ mengenkripsinya. Backup path ini disimpan terpisah, di bawah folder `.paths` di 
 ### 5.8 File sistem (`/data/adb`)
 
 `/data/adb` adalah tempat manajer root Anda menyimpan modul yang terpasang, data dan
-konfigurasinya - lingkungan root itu sendiri. VDBackup dapat membackupnya, seluruhnya atau
+konfigurasinya, lingkungan root itu sendiri. VDBackup dapat membackupnya, seluruhnya atau
 sebagian, sehingga Anda dapat membawa setup root Anda melintasi wipe atau penggantian ROM.
 
 - **Total atau selektif.** Backup seluruh `/data/adb`, atau buka pohon file dan pilih persis
   folder dan file yang Anda inginkan, folder yang tercentang separuh hanya menyertakan anak yang
   Anda centang.
-- **Semuanya tetap di tangan Anda.** Pohon ini netral - tidak ada yang dipilih sebelumnya atau
+- **Semuanya tetap di tangan Anda.** Pohon ini netral, tidak ada yang dipilih sebelumnya atau
   disembunyikan, kecuali file kerja milik VDBackup sendiri, yang jika tidak hanya akan membackup
   dirinya sendiri. Kompresi dan enkripsi adalah opsi portabel yang sama seperti backup lainnya.
 - **Restore menjaga root tetap bekerja.** Setiap file ditulis kembali dengan pemilik, grup, mode,
@@ -339,7 +370,7 @@ sebagian, sehingga Anda dapat membawa setup root Anda melintasi wipe atau pengga
 
 ## 6. Merestore backup
 
-Buka tab **Backups**, pilih backup yang Anda inginkan, dan mulai restore. Karena
+Buka tab **Cadangan**, pilih backup yang Anda inginkan, dan mulai restore. Karena
 restore adalah tindakan merusak, VDBackup meminta Anda **mengonfirmasi** terlebih dahulu, dan ia
 mencatat tindakan tersebut dalam log audit lokal.
 
@@ -359,7 +390,7 @@ Opsi restore yang berguna:
 - **Partial restore**: merestore hanya sebagian item yang dibackup. Sebagai
   contoh, restore hanya data aplikasi tanpa memasang ulang APK, atau restore file
   save tanpa OBB/media yang besar. Pilih item yang Anda inginkan di layar restore.
-- Untuk backup **Snapshot** dan **Mirror**, restore menarik dari repositori berversi
+- Untuk backup **Snapshot** dan **Cermin**, restore menarik dari repositori berversi
   atau salinan termirror secara berturut-turut.
 - **Sumber pemasangan**: secara default aplikasi yang dipulihkan melaporkan **Play Store** sebagai
   sumber pemasangannya (alih-alih tampak sideload), yang diharapkan sebagian besar aplikasi dan
@@ -369,27 +400,41 @@ Opsi restore yang berguna:
   tampak terpasang-dari-Play, ia mengedit basis data paket sistem (dibackup terlebih dahulu) dan berlaku
   setelah reboot.
 
-**Restore massal.** Tab **Backups** punya mode **Select**, sama seperti yang dimiliki tab **Apps** untuk backup
-massal. Aktifkan **Select**, centang backup yang Anda inginkan dengan kotak centangnya, dan restore semuanya
+**Restore massal.** Tab **Cadangan** punya mode **Pilih**, sama seperti yang dimiliki tab **Aplikasi** untuk backup
+massal. Aktifkan **Pilih**, centang backup yang Anda inginkan dengan kotak centangnya, dan restore semuanya
 sekaligus. Satu dialog opsi mencakup seluruh pilihan, pengakuan penimpaan, restore-test dan pilihan sumber-instal
 berlaku untuk setiap backup yang Anda pilih, dan mereka direstore satu demi satu.
 
-**Menghapus backup.** Buka detail sebuah backup (atau riwayat sebuah aplikasi) dan gunakan **Delete**;
+**Menghapus backup.** Buka detail sebuah backup (atau riwayat sebuah aplikasi) dan gunakan **Hapus**;
 Anda diminta mengonfirmasi, dan penghapusan dicatat ke log aktivitas. Anda juga bisa membatasi
 berapa banyak backup yang disimpan per aplikasi (retensi) sehingga yang lama dipangkas secara otomatis.
 
 **Memasang aplikasi terpasang sebagai aplikasi sistem.** Dari riwayat backup sebuah aplikasi, **Mount as
 system** menempatkan APK aplikasi ke dalam sub-modul overlay VDBackup sehingga manajer root
 menyajikannya dari `/system/app` (atau `/system/priv-app`), partisi `/system` yang asli tidak pernah
-disentuh. Dengan **NoMount** pada KernelSU ia berlaku live, jika tidak, ia berlaku setelah reboot.
+disentuh. Aplikasi berhak istimewa juga mendapatkan daftar izin privapp-permissions-nya ditulis secara otomatis, sehingga izin istimewanya diberikan pada ROM yang menegakkannya. Dengan **NoMount** pada KernelSU ia berlaku live, jika tidak, ia berlaku setelah reboot.
 Ini tidak pernah bergantung pada NoMount terpasang.
+
+**Menyetel atau membersihkan sumber pemasangan aplikasi terpasang.** Dari riwayat backup sebuah
+aplikasi, **Sumber pemasangan** membuka dialog yang menampilkan apa yang saat ini dicatat sistem
+sebagai yang memasang aplikasi itu, dan memperingatkan Anda jika aplikasi itu adalah sebuah
+petunjuk yang membongkar: aplikasi sistem yang masih membawa installer toko, yang tidak dimiliki
+aplikasi sistem sungguhan mana pun. Anda bisa **membersihkan** sumbernya (sehingga tampak seperti
+aplikasi sistem sungguhan) atau **menyetelnya ke Play Store** (sehingga tampak terpasang dari
+toko). Basis data paket dibackup terlebih dahulu dan perubahannya berlaku setelah reboot.
+Membersihkan sumbernya adalah tindak lanjut alami dari memasang aplikasi sebagai aplikasi sistem.
 
 ## 7. Tujuan: lokal dan remote
 
 Secara default, backup ditulis ke penyimpanan **lokal** di bawah direktori state
-modul. Anda juga bisa menambahkan tujuan remote di tab **Destinations**. Untuk tujuan
-lokal, **Browse** membuka pemilih folder sehingga Anda bisa memilih sub-folder di bawah
-penyimpanan bersama (`/sdcard`) alih-alih mengetik path-nya.
+modul. Anda juga bisa menambahkan tujuan remote di tab **Tujuan**. Untuk tujuan
+lokal, **Telusuri** membuka pemilih folder sehingga Anda bisa memilih sub-folder alih-alih mengetik
+path-nya. Pemilih menampilkan pintasan ke setiap volume penyimpanan, jadi Anda bisa membuat backup
+ke penyimpanan internal atau ke **kartu SD atau drive USB** yang dapat dilepas; tujuan yang tidak akan
+tetap terenkripsi saat disimpan (path sistem seperti `/data/adb`) ditolak. Untuk tujuan **remote** (sebuah cloud
+atau remote rclone), kolom **path** opsional adalah sub-folder pada remote untuk menyimpan backup,
+misalnya `Backups/Phone`, alih-alih root-nya; biarkan kosong untuk memakai root. Setiap aplikasi tetap
+mendapat foldernya sendiri di dalamnya.
 
 Transport remote ditangani oleh alat yang dibundel:
 
@@ -397,12 +442,12 @@ Transport remote ditangani oleh alat yang dibundel:
   Google Drive** dan 70+ layanan lainnya.
 - **rsync** dan suite **ssh/scp/sftp**: untuk sinkronisasi delta dan target SSH biasa.
 - **restic**: repositori **Snapshot** terenkripsi dan ter-dedup (lokal atau remote).
-- **Telegram**: akun Telegram Anda sendiri sebagai penyimpanan luar tak terbatas. Pilih tujuan **Telegram**, masuk sekali (telepon -> kode -> kata sandi dua faktor jika ada), dan cadangan diunggah ke kanal privat. **Restore from Telegram** di tab Backups menarik sebuah cadangan kembali ke perangkat ini, lalu dipulihkan seperti cadangan lokal mana pun. Memulihkan di **perangkat yang sama** adalah kasus yang andal (sesi tetap di perangkat itu).
+- **Telegram**: akun Telegram Anda sendiri sebagai penyimpanan luar tak terbatas. Pilih tujuan **Telegram**, masuk sekali (telepon -> kode -> kata sandi dua faktor jika ada), dan cadangan diunggah ke kanal privat. **Pulihkan dari Telegram** di tab Backups menarik sebuah cadangan kembali ke perangkat ini, lalu dipulihkan seperti cadangan lokal mana pun. Memulihkan di **perangkat yang sama** adalah kasus yang andal (sesi tetap di perangkat itu).
 
 **Membuat remote cloud (tanpa butuh SSH).** Di tab Destinations, pilih tipe tujuan
 **rclone** dan gunakan **Add cloud remote**. Anda bisa menghubungkan **backend rclone apa pun**:
 menu dropdown menawarkan yang populer (**Google Drive, Dropbox, OneDrive, Box, pCloud, Mega,
-Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**) ditambah opsi **Custom (advanced)** tempat Anda
+Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**) ditambah opsi **Khusus (lanjutan)** tempat Anda
 mengetik tipe backend lain apa pun beserta parameter `key=value`-nya. Isi field
 (host/user/password, atau kunci S3, misalnya) dan simpan. Untuk penyedia yang membuat Anda masuk
 lewat peramban (Google Drive, Dropbox, OneDrive, Box, pCloud), gunakan tombol **Authorize in
@@ -456,7 +501,10 @@ sebuah pekerjaan dengan:
 
 - sebuah **target**: satu aplikasi, sekumpulan aplikasi, atau **semua aplikasi** (dikurangi daftar
   aplikasi-yang-dikecualikan), dan item/mode yang dipakai,
-- sebuah **action**: **Back up** (default) atau **Restore latest**, yang merestore backup terbaru dari setiap
+- **pengguna yang akan dibackup**: pada perangkat dengan lebih dari satu pengguna, pilih pengguna
+  tertentu atau **Semua pengguna** (yang juga mencakup pengguna yang ditambahkan kemudian, seperti
+  profil kerja); pekerjaan itu lalu menjalankan satu backup per pengguna,
+- sebuah **action**: **Cadangkan** (default) atau **Pulihkan yang terbaru**, yang merestore backup terbaru dari setiap
   aplikasi target,
 - sebuah tujuan,
 - **jadwal mirip-cron**: per jam, harian atau mingguan, pada waktu yang Anda pilih (HH:MM),
@@ -477,7 +525,7 @@ dicoba lagi pada pemeriksaan berikutnya**: jadwalnya tidak maju, sehingga ia ber
 terpenuhi. Sebuah pemeriksaan keamanan termal bawaan juga melewati pekerjaan terjadwal selama perangkat
 terlalu panas. Setiap pelewatan seperti itu dicatat di log aktivitas.
 
-**Restore terjadwal menimpa pada setiap jalannya.** Sebuah pekerjaan **Restore latest** me-restore ulang backup
+**Restore terjadwal menimpa pada setiap jalannya.** Sebuah pekerjaan **Pulihkan yang terbaru** me-restore ulang backup
 terbaru dari setiap aplikasi target setiap kali ia terpicu, dan restore bersifat merusak: pada setiap jalannya ia
 **menimpa data aplikasi saat ini** dengan backup terbaru. Ini disengaja dan opt-in, pilih hanya bila Anda ingin
 target dipertahankan pada backup terbarunya.
@@ -496,13 +544,13 @@ tidak pernah ingin dibackup secara otomatis atau sesuai jadwal, Anda bisa menamb
 
 **Tag aplikasi.** Ketuk aplikasi di Pengaturan (Item dan tag per aplikasi) untuk memberinya label bebas, misalnya games atau work. Label Anda lalu muncul sebagai chip ketuk-untuk-aktifkan di atas daftar aplikasi: ketuk satu atau beberapa untuk menampilkan aplikasi yang memiliki salah satunya, dan cadangkan seluruh grup sekaligus. Anda juga bisa membukanya dari tab Apl: ketuk aplikasi, lalu Item dan tag.
 
-**Log aktivitas.** Tab Schedule punya tombol **View activity log** yang membuka layar penuh (seketika) menampilkan jejak audit lokal -
-backup, restore, penghapusan, jalankan terjadwal dan otomatis, serta pemangkasan, terbaru lebih dahulu. Aksi **Export logs** menyimpan berkas log (di dalam folder backup) yang bisa Anda lampirkan ke laporan umpan balik atau bug.
+**Log aktivitas.** Tab Schedule punya tombol **Lihat log aktivitas** yang membuka layar penuh (seketika) menampilkan jejak audit lokal -
+backup, restore, penghapusan, jalankan terjadwal dan otomatis, serta pemangkasan, terbaru lebih dahulu. Aksi **Ekspor log** menyimpan berkas log (di dalam folder backup) yang bisa Anda lampirkan ke laporan umpan balik atau bug.
 
 ## 9. Migrasi masuk: mengimpor Neo-Backup dan Android-DataBackup
 
 Jika Anda datang dari Neo-Backup atau Android-DataBackup, Anda tidak harus memulai
-dari awal. Dari tab **Backups** Anda bisa **mengimpor** backup yang sudah ada:
+dari awal. Dari tab **Cadangan** Anda bisa **mengimpor** backup yang sudah ada:
 
 1. Arahkan VDBackup ke lokasi backup Neo-Backup atau Android-DataBackup Anda yang sudah ada
    (import-scan mendaftar apa yang ia temukan di sana).

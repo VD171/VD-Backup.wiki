@@ -2,7 +2,35 @@
 
 ---
 
-# VDBackup - recover a backup on a PC (Windows / macOS / Linux)
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** English · [العربية](RECOVERY) · [Čeština](RECOVERY) · [Deutsch](RECOVERY) · [Español](RECOVERY) · [فارسی](RECOVERY) · [Français](RECOVERY) · [हिन्दी](RECOVERY) · [Bahasa Indonesia](RECOVERY) · [Italiano](RECOVERY) · [日本語](RECOVERY) · [한국어](RECOVERY) · [Nederlands](RECOVERY) · [Polski](RECOVERY) · [Português](RECOVERY) · [Русский](RECOVERY) · [Svenska](RECOVERY) · [ไทย](RECOVERY) · [Türkçe](RECOVERY) · [Українська](RECOVERY) · [Tiếng Việt](RECOVERY) · [中文](RECOVERY)
+
+---
+
+# VDBackup: recover a backup on a PC (Windows / macOS / Linux)
 
 Your VDBackup backups use **standard formats**, so you can open them anywhere,
 without this module. A backup folder contains a `manifest.json`, the APKs
@@ -13,7 +41,7 @@ optionally encrypted with a trailing `.age`.
 anyone who only has the files. The folder then also holds `manifest.full.age` (the full
 manifest) and two small `stub.*.age` files. `manifest.json` is only a tiny non-sensitive
 marker in that case; the real details are in `manifest.full.age`. Everything portable
-(the data archives and `manifest.full.age`) decrypts with just your **passphrase** - see
+(the data archives and `manifest.full.age`) decrypts with just your **passphrase**, see
 step 1. The `stub.dev.age` / `stub.pass.age` files are only the module's on-device listing
 cache; you can ignore them on a PC.
 
@@ -26,7 +54,7 @@ cache; you can ignore them on a PC.
 
 ## 1. Decrypt (only if the file ends with `.age`)
 
-Passphrase (the portable way - works on any PC with just your passphrase):
+Passphrase (the portable way, works on any PC with just your passphrase):
 
 ```
 age -d -o data.tar.zst  data.tar.zst.age      # age will prompt for the passphrase

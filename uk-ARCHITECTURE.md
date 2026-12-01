@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](uk-ARCHITECTURE) · [العربية](uk-ARCHITECTURE) · [Čeština](uk-ARCHITECTURE) · [Deutsch](uk-ARCHITECTURE) · [Español](uk-ARCHITECTURE) · [فارسی](uk-ARCHITECTURE) · [Français](uk-ARCHITECTURE) · [हिन्दी](uk-ARCHITECTURE) · [Bahasa Indonesia](uk-ARCHITECTURE) · [Italiano](uk-ARCHITECTURE) · [日本語](uk-ARCHITECTURE) · [한국어](uk-ARCHITECTURE) · [Nederlands](uk-ARCHITECTURE) · [Polski](uk-ARCHITECTURE) · [Português](uk-ARCHITECTURE) · [Русский](uk-ARCHITECTURE) · [Svenska](uk-ARCHITECTURE) · [ไทย](uk-ARCHITECTURE) · [Türkçe](uk-ARCHITECTURE) · Українська · [Tiếng Việt](uk-ARCHITECTURE) · [中文](uk-ARCHITECTURE)
+
+---
+
 # Архітектура
 
 VDBackup: це root WebUI-модуль. Він має три шари: **WebUI** (те, що ви бачите),
@@ -77,10 +105,10 @@ VDBackup: це root WebUI-модуль. Він має три шари: **WebUI**
   парольною фразою в `manifest.full.age`, тож резервна копія не виказує жодних метаданих (дозволи,
   назва застосунку, розміри, список файлів) тому, хто має лише файли; `manifest.json` лишається
   невеликим нечутливим маркером, щоб кожен шлях "тут лежить резервна копія" й далі працював.
-  Крихітна заглушка списку зберігається двічі - зашифрована ключем пристрою (WebUI швидко показує
+  Крихітна заглушка списку зберігається двічі, зашифрована ключем пристрою (WebUI швидко показує
   список без парольної фрази) і парольною фразою (резервна копія, перенесена на інший пристрій,
   лишається доступною для списку там). Каталог зберігає свою назву `<package>/<timestamp>`, тож
-  пакет - єдине, що шлях усе ще розкриває; усе інше запечатано.
+  пакет, єдине, що шлях усе ще розкриває; усе інше запечатано.
 - **Прямосумісне відновлення.** Відновлення ніколи не відхиляє резервну копію за те, що вона стара, а
   старіший VDBackup тихо пропускає типи елементів, яких не знає, замість того щоб зазнати невдачі. Новіший
   VDBackup тому відновлює будь-яку старішу резервну копію, а архіви стандартного формату лишаються

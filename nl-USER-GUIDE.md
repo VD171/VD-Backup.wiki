@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](nl-USER-GUIDE) · [العربية](nl-USER-GUIDE) · [Čeština](nl-USER-GUIDE) · [Deutsch](nl-USER-GUIDE) · [Español](nl-USER-GUIDE) · [فارسی](nl-USER-GUIDE) · [Français](nl-USER-GUIDE) · [हिन्दी](nl-USER-GUIDE) · [Bahasa Indonesia](nl-USER-GUIDE) · [Italiano](nl-USER-GUIDE) · [日本語](nl-USER-GUIDE) · [한국어](nl-USER-GUIDE) · Nederlands · [Polski](nl-USER-GUIDE) · [Português](nl-USER-GUIDE) · [Русский](nl-USER-GUIDE) · [Svenska](nl-USER-GUIDE) · [ไทย](nl-USER-GUIDE) · [Türkçe](nl-USER-GUIDE) · [Українська](nl-USER-GUIDE) · [Tiếng Việt](nl-USER-GUIDE) · [中文](nl-USER-GUIDE)
+
+---
+
 # VDBackup-gebruikershandleiding
 
 Een complete, vriendelijke rondleiding door VDBackup, van het installeren van de module tot
@@ -137,12 +165,15 @@ Houd dit om twee redenen in gedachten: backups nemen ruimte in onder `/sdcard/VD
 
 De WebUI is georganiseerd in enkele tabbladen:
 
-- **Home**: een startoverzicht dat aantallen van je backups toont (apps, backups, mappen en geplande taken) en een opslagbalk voor hoeveel ruimte je backups gebruiken ten opzichte van de vrije ruimte, met statusbadges, kopiëren naar klembord van hashes en paden, en een actie **Check for updates**.
+- **Home**: een startoverzicht dat aantallen van je backups toont (apps, backups, mappen en geplande taken) en een opslagbalk voor hoeveel ruimte je backups gebruiken ten opzichte van de vrije ruimte, met statusbadges, kopiëren naar klembord van hashes en paden, en een actie **Controleren op updates**.
 - **Apps**: de lijst met geïnstalleerde apps (gebruiker en systeem), elk getoond met zijn
   echte naam, zijn pakketnaam en zijn pictogram (pictogrammen laden lui en worden gecachet,
   zodat de lijst responsief blijft). De knop op een rij back-upt de app, op de rij tikken opent
-  de backup-geschiedenis van die app, waar je elke eerdere backup kunt herstellen.
-- **Backups**: de backups die je al hebt, elk toont de app-naam op één regel en het pakket op
+  de backup-geschiedenis van die app, waar je elke eerdere backup kunt herstellen. Je kunt de lijst
+  filteren op **backup-status**, niet geback-upt, geback-upt, of bijgewerkt sinds de laatste backup, en
+  elke rij draagt een klein badge voor zijn status, zodat de apps die nog een backup nodig hebben, of een
+  verse na een update, gemakkelijk te vinden zijn.
+- **Back-ups**: de backups die je al hebt, elk toont de app-naam op één regel en het pakket op
   de volgende. Tik op een backup om de volledige details te zien (versie, datum, grootte,
   opgenomen items, machtigingstellingen en het apparaat waar het vandaan kwam). Hier herstel je
   ook, voer je een restore-test uit, verwijder je een backup of importeer je backups uit
@@ -159,7 +190,7 @@ De WebUI is georganiseerd in enkele tabbladen:
   voor cloudoverdrachten (zie [sectie 7](#7-bestemmingen-lokaal-en-op-afstand)), automatische back-up en de lijst met uitgesloten
   apps, de installatiebron-optie, de
   versleutelingssleutel en het inplannen. Aan/uit-instellingen gebruiken schakelaars in Android-stijl.
-- **Over**: versie, links, de zusterprojecten (Zie ook), het auditmanifest van de gebundelde binaries, en een actie **Check for updates** die meldt of er een nieuwere versie is gepubliceerd (met de bijbehorende release-notes). Elke update installeer je via je root-manager, net zoals je de module hebt geflasht.
+- **Over**: versie, links, de zusterprojecten (Zie ook), het auditmanifest van de gebundelde binaries, en een actie **Controleren op updates** die meldt of er een nieuwere versie is gepubliceerd (met de bijbehorende release-notes). Elke update installeer je via je root-manager, net zoals je de module hebt geflasht.
 
 De app controleert ook zelf op een nieuwere versie telkens als je hem opent (hooguit eens per uur) en toont de updatebanner alleen als er een is, blijft stil als up-to-date of offline.
 
@@ -209,19 +240,19 @@ uid/gid-eigendom, bestandsmodi, uitgebreide attributen (xattr) en capabilities.
 
 ### 5.2 Backup-modi: Full, Snapshot, Mirror
 
-VDBackup biedt drie modi. De WebUI selecteert **Full** vooraf, wat voor de meeste mensen de
+VDBackup biedt drie modi. De WebUI selecteert **Volledig** vooraf, wat voor de meeste mensen de
 juiste keuze is.
 
-- **Full**: een complete, op zichzelf staande, overdraagbare backup geschreven als `tar.zst`
+- **Volledig**: een complete, op zichzelf staande, overdraagbare backup geschreven als `tar.zst`
   (of je gekozen compressie). Elke keer dat je het draait levert een alleenstaande backup op
   die je overal naartoe kunt kopiëren en op een pc kunt openen. Het best voor: een schone,
   overdraagbare snapshot van een app die je kunt archiveren en verplaatsen. Dit is de standaard
   en de meest overdraagbare optie.
-- **Snapshot**: incrementeel en geversioneerd, ondersteund door `restic`. Elke keer dat je het
+- **Momentopname**: incrementeel en geversioneerd, ondersteund door `restic`. Elke keer dat je het
   draait voegt een nieuwe moment-in-tijd-snapshot toe aan een repository, slaat alleen op wat
   veranderd is en dedupliceert over snapshots heen. Het best voor: een lopende geschiedenis van
   een app bijhouden zonder bij elke keer de volle grootte te betalen.
-- **Mirror**: een 1:1-synchronisatie van de live-gegevens naar de bestemming, ondersteund door
+- **Spiegel**: een 1:1-synchronisatie van de live-gegevens naar de bestemming, ondersteund door
   `rclone`/`rsync`. Het houdt de bestemming identiek aan wat er op dit moment op het apparaat
   staat (gewijzigde bestanden worden gekopieerd, verwijderde bestanden worden op de bestemming
   verwijderd). Het best voor: een snelle, altijd actuele kopie, bijvoorbeeld naar een
@@ -231,7 +262,7 @@ juiste keuze is.
 
 Je kunt de compressie voor een Full-backup kiezen:
 
-- **none**: geen compressie (snelst, grootst).
+- **geen**: geen compressie (snelst, grootst).
 - **lz4**: zeer snel, lichte compressie.
 - **zstd**: de standaard, een sterke balans tussen snelheid en verhouding. Je kunt ook een
   niveau kiezen (bijvoorbeeld een hoger niveau voor een kleiner bestand).
@@ -252,7 +283,7 @@ zodat een versleutelde backup op een ander apparaat herstelt en op een pc opent.
 compatibele AES-256-zip-modus is ook beschikbaar voor versleutelde archieven die je met een
 dubbelklik en een wachtwoord wilt openen.)
 
-Wanneer een backup is versleuteld, wordt ook zijn **metadata verzegeld** - de machtigingen,
+Wanneer een backup is versleuteld, wordt ook zijn **metadata verzegeld**, de machtigingen,
 het app-label, de bestandsgroottes en de bestandslijst zijn allemaal versleuteld, zodat iemand
 die alleen de bestanden in handen krijgt (een cloudkopie, een verwijderde SD-kaart) er niets
 uit leert. De WebUI vermeldt je versleutelde backups nog steeds meteen, omdat een kleine
@@ -297,7 +328,7 @@ is vrijgesteld.)
 
 ### 5.6 Speciale back-ups (berichten, belgeschiedenis, Wi-Fi, Bluetooth, agenda, achtergrond, DNS, systeeminstellingen)
 
-Onder de app-lijsten op het **Backups**-tabblad dekken **Speciale back-ups** systeembrede
+Onder de app-lijsten op het **Back-ups**-tabblad dekken **Speciale back-ups** systeembrede
 gegevens die niet aan één enkele app gebonden zijn. Kies de categorieën en back-up ze, ze worden
 gearchiveerd met hetzelfde behoud van SELinux/xattr en optionele versleuteling als app-backups.
 De categorieën zijn:
@@ -351,13 +382,13 @@ backups-map.
 ### 5.8 Systeembestanden (`/data/adb`)
 
 `/data/adb` is waar je root-manager de geïnstalleerde modules, hun gegevens en hun configuratie
-bewaart - de root-omgeving zelf. VDBackup kan hiervan een back-up maken, geheel of gedeeltelijk,
+bewaart, de root-omgeving zelf. VDBackup kan hiervan een back-up maken, geheel of gedeeltelijk,
 zodat je je root-setup kunt meenemen over een wipe of een ROM-wissel heen.
 
 - **Totaal of selectief.** Maak een back-up van heel `/data/adb`, of open de bestandsboom en kies
   precies de mappen en bestanden die je wilt, een half aangevinkte map bevat alleen de kinderen die
   je hebt aangevinkt.
-- **Alles blijft in jouw handen.** De boom is neutraal - niets is vooraf geselecteerd of verborgen,
+- **Alles blijft in jouw handen.** De boom is neutraal, niets is vooraf geselecteerd of verborgen,
   behalve de eigen werkbestanden van VDBackup, die anders gewoon zichzelf zouden back-uppen.
   Compressie en versleuteling zijn dezelfde draagbare opties als bij elke andere back-up.
 - **Herstellen houdt root werkend.** Elk bestand wordt teruggeschreven met zijn oorspronkelijke
@@ -369,7 +400,7 @@ zodat je je root-setup kunt meenemen over een wipe of een ROM-wissel heen.
 
 ## 6. Een backup herstellen
 
-Open het **Backups**-tabblad, kies de backup die je wilt en start het herstel. Omdat herstel
+Open het **Back-ups**-tabblad, kies de backup die je wilt en start het herstel. Omdat herstel
 een destructieve actie is, vraagt VDBackup je eerst om **bevestiging**, en het legt de actie
 vast in een lokaal auditlogboek.
 
@@ -391,7 +422,7 @@ Nuttige herstelopties:
   Bijvoorbeeld alleen de app-gegevens herstellen zonder het APK opnieuw te installeren, of de
   save-bestanden herstellen zonder de grote OBB/media. Kies de gewenste items op het
   herstelscherm.
-- Voor **Snapshot**- en **Mirror**-backups haalt het herstel respectievelijk uit de
+- Voor **Momentopname**- en **Spiegel**-backups haalt het herstel respectievelijk uit de
   geversioneerde repository of de gespiegelde kopie.
 - **Installatiebron**: standaard meldt een herstelde app de **Play Store** als zijn
   installatiebron (in plaats van er sideloaded uit te zien), wat de meeste apps en app-controles
@@ -401,8 +432,8 @@ Nuttige herstelopties:
   de pakketbron van de app Play-geïnstalleerd lijken, het bewerkt de systeempakketdatabase (eerst
   geback-upt) en wordt na een herstart van kracht.
 
-**Herstel in batch.** Het **Backups**-tabblad heeft een **Select**-modus, net zoals het Apps-tabblad
-die heeft voor back-up in batch. Zet **Select** aan, vink met de selectievakjes de backups aan die je
+**Herstel in batch.** Het **Back-ups**-tabblad heeft een **Selecteren**-modus, net zoals het Apps-tabblad
+die heeft voor back-up in batch. Zet **Selecteren** aan, vink met de selectievakjes de backups aan die je
 wilt, en herstel ze allemaal tegelijk. Eén optiedialoog dekt de hele selectie, de bevestiging van
 overschrijven, de restore-test en de keuze voor de installatiebron gelden voor elke backup die je koos -
 en ze worden de een na de ander hersteld.
@@ -415,23 +446,36 @@ activiteitenlogboek geschreven. Je kunt ook begrenzen hoeveel backups per app be
 **Een geïnstalleerde app als system-app aankoppelen.** Vanuit de backup-geschiedenis van een app
 stageert **Als systeem aankoppelen** de APK('s) van de app in een VDBackup-overlay-submodule,
 zodat de root-beheerder hem vanuit `/system/app` (of `/system/priv-app`) serveert, de echte
-`/system`-partitie wordt nooit aangeraakt. Met **NoMount** op KernelSU wordt het live toegepast;
+`/system`-partitie wordt nooit aangeraakt. Een bevoorrechte app krijgt ook automatisch zijn privapp-permissions-allowlist weggeschreven, zodat zijn bevoorrechte permissies worden verleend op ROM's die ze afdwingen. Met **NoMount** op KernelSU wordt het live toegepast;
 anders wordt het na een herstart toegepast. Dit hangt nooit af van of NoMount geïnstalleerd is.
+
+**De installatiebron van een geïnstalleerde app instellen of wissen.** Vanuit de
+backup-geschiedenis van een app opent **Installatiebron** een dialoogvenster dat toont wat het
+systeem momenteel registreert als de installateur van de app, en waarschuwt het je als de app een
+verrader is: een system-app die nog steeds een store-installer draagt, wat geen enkele echte
+system-app heeft. Je kunt de bron **wissen** (zodat hij op een echte system-app lijkt) of **op de
+Play Store instellen** (zodat hij store-geïnstalleerd lijkt). De pakketdatabase wordt eerst
+geback-upt en de wijziging wordt na een herstart van kracht. De bron wissen is de natuurlijke
+vervolgstap op het aankoppelen van een app als system-app.
 
 ## 7. Bestemmingen: lokaal en op afstand
 
 Standaard worden backups geschreven naar **lokale** opslag onder de statusmap van de module.
 Je kunt ook remote-bestemmingen toevoegen in het **Bestemmingen**-tabblad. Voor een lokale bestemming
-opent **Bladeren** een mapkiezer zodat je een submap onder de gedeelde opslag (`/sdcard`) kunt kiezen in
-plaats van het pad te typen.
+opent **Bladeren** een mapkiezer zodat je een submap kunt kiezen in plaats van het pad te typen. De kiezer
+toont een snelkoppeling naar elk opslagvolume, zodat je een backup kunt maken naar de interne opslag of
+naar een verwisselbare **SD-kaart of USB-station**; bestemmingen die niet versleuteld zouden blijven in rust
+(systeempaden zoals `/data/adb`) worden geweigerd. Voor een **remote** bestemming (een cloud- of rclone-remote) is het optionele
+**path**-veld een submap op de remote om back-ups in te bewaren, bijvoorbeeld `Backups/Phone`, in plaats
+van de root; laat het leeg om de root te gebruiken. Elke app krijgt daarin nog steeds zijn eigen map.
 
 Remote-transport wordt afgehandeld door de gebundelde tools:
 
 - **rclone**: de hub voor een enorm scala aan remotes: **SFTP, SMB, WebDAV, FTP, S3, Google
   Drive** en 70+ meer diensten.
 - **rsync** en de **ssh/scp/sftp**-suite, voor delta-sync en gewone SSH-doelen.
-- **restic**: versleutelde, gededupliceerde **Snapshot**-repositories (lokaal of op afstand).
-- **Telegram**: je eigen Telegram-account als onbeperkte offsite-opslag. Kies de bestemming **Telegram**, log één keer in (telefoon -> code -> tweefactorwachtwoord als je dat hebt), en back-ups worden naar een privékanaal geüpload. **Restore from Telegram** op het tabblad Backups haalt een back-up terug naar dit apparaat, waar hij als elke lokale back-up wordt teruggezet. Terugzetten op **hetzelfde apparaat** is het betrouwbare geval (de sessie blijft op dat apparaat).
+- **restic**: versleutelde, gededupliceerde **Momentopname**-repositories (lokaal of op afstand).
+- **Telegram**: je eigen Telegram-account als onbeperkte offsite-opslag. Kies de bestemming **Telegram**, log één keer in (telefoon -> code -> tweefactorwachtwoord als je dat hebt), en back-ups worden naar een privékanaal geüpload. **Herstellen uit Telegram** op het tabblad Backups haalt een back-up terug naar dit apparaat, waar hij als elke lokale back-up wordt teruggezet. Terugzetten op **hetzelfde apparaat** is het betrouwbare geval (de sessie blijft op dat apparaat).
 
 **Een cloud-remote aanmaken (geen SSH nodig).** Kies in het Bestemmingen-tabblad het
 **rclone**-bestemmingstype en gebruik **Cloud-remote toevoegen**. Je kunt **elke rclone-backend**
@@ -454,8 +498,8 @@ Twee regels houden remote-gebruik veilig:
   om te bevestigen dat een bestemming werkt voordat je er een echte backup op richt.
 
 **Netwerkbeleid (wifi versus mobiele data).** In Instellingen laat "Cloudoverdrachten via" je
-beperken welke verbinding cloudoverdrachten mogen gebruiken: **wifi en mobiele data** (de
-standaard), **alleen wifi** of **alleen mobiele data**. Wanneer je het beperkt, controleert
+beperken welke verbinding cloudoverdrachten mogen gebruiken: **Wi-Fi en mobiele data** (de
+standaard), **Alleen Wi-Fi** of **Alleen mobiele data**. Wanneer je het beperkt, controleert
 elke cloudoverdracht, handmatig of gepland, upload of herstel, eerst de actieve verbinding en
 weigert op de verkeerde te draaien, zodat een alleen-wifi-beleid nooit mobiele data verbruikt.
 Lokale backups worden nooit beïnvloed.
@@ -491,7 +535,10 @@ planner definieer je een taak met:
 
 - een **doel**: een enkele app, een set apps, of **alle apps** (minus de uitgesloten-apps-lijst)
   - en de te gebruiken items/modus,
-- een **actie**: **Back up** (de standaard) of **Restore latest**, die de meest recente backup van
+- de **gebruikers om te back-uppen**: op een apparaat met meer dan één gebruiker kies je specifieke
+  gebruikers of **Alle gebruikers** (wat ook een later toegevoegde gebruiker dekt, zoals een werkprofiel);
+  de taak draait dan één back-up per gebruiker,
+- een **actie**: **Back-up maken** (de standaard) of **Nieuwste herstellen**, die de meest recente backup van
   elke doel-app herstelt,
 - een bestemming,
 - een **cron-achtig schema**: elk uur, dagelijks of wekelijks, op een tijd die je kiest (HH:MM),
@@ -513,7 +560,7 @@ hij draait zodra de voorwaarde is vervuld. Een ingebouwde thermische veiligheids
 geplande taak ook over terwijl het apparaat te heet is. Elke dergelijke overslag wordt
 vastgelegd in het activiteitenlogboek.
 
-**Gepland herstel overschrijft bij elke run.** Een **Restore latest**-taak herstelt bij elke keer dat
+**Gepland herstel overschrijft bij elke run.** Een **Nieuwste herstellen**-taak herstelt bij elke keer dat
 hij afgaat opnieuw de meest recente backup van elke doel-app, en herstel is destructief: bij elke run
 **overschrijft het de huidige gegevens van de app** met de meest recente backup. Dit is bewust en
 opt-in, kies het alleen wanneer je de doelen op hun meest recente backup wilt houden.
@@ -542,7 +589,7 @@ bugrapport kunt toevoegen.
 ## 9. Inmigreren: Neo-Backup en Android-DataBackup importeren
 
 Als je van Neo-Backup of Android-DataBackup komt, hoef je niet opnieuw te beginnen. Vanuit het
-**Backups**-tabblad kun je je bestaande backups **importeren**:
+**Back-ups**-tabblad kun je je bestaande backups **importeren**:
 
 1. Wijs VDBackup naar je bestaande Neo-Backup- of Android-DataBackup-backuplocatie (import-scan
    somt op wat het daar vindt).

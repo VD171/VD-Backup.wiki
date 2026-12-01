@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](zh-AI-AGENTS) · [العربية](zh-AI-AGENTS) · [Čeština](zh-AI-AGENTS) · [Deutsch](zh-AI-AGENTS) · [Español](zh-AI-AGENTS) · [فارسی](zh-AI-AGENTS) · [Français](zh-AI-AGENTS) · [हिन्दी](zh-AI-AGENTS) · [Bahasa Indonesia](zh-AI-AGENTS) · [Italiano](zh-AI-AGENTS) · [日本語](zh-AI-AGENTS) · [한국어](zh-AI-AGENTS) · [Nederlands](zh-AI-AGENTS) · [Polski](zh-AI-AGENTS) · [Português](zh-AI-AGENTS) · [Русский](zh-AI-AGENTS) · [Svenska](zh-AI-AGENTS) · [ไทย](zh-AI-AGENTS) · [Türkçe](zh-AI-AGENTS) · [Українська](zh-AI-AGENTS) · [Tiếng Việt](zh-AI-AGENTS) · 中文
+
+---
+
 # 通过 AI 智能体驱动 VDBackup
 
 VDBackup 的设计让 AI 助手或智能体能够以无界面的方式管理模块的**每一项**内容和操作，方式与人
@@ -56,7 +84,7 @@ SSH-to-root 配置）来执行该命令。模块附带捆绑的二进制文件�
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}`（重新连接后再挂接） |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | 应用列表 / 批量 base64 图标 |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` （`encrypted` = 元数据已封存；`locked` = 已加密且本设备连列表存根都无法读取，例如来自另一台设备的备份 - 它仍可用口令还原） |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` （`encrypted` = 元数据已封存；`locked` = 已加密且本设备连列表存根都无法读取，例如来自另一台设备的备份, 它仍可用口令还原） |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` 设置或清除备份的自定义名称（`note`）和自由 `tags`；存储在随备份一起移动的附属文件中，可从 `list-backups` 搜索。 |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` 设备的 Android 用户（多用户）. |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` 某路径的子目录（文件夹选择器）. |
@@ -76,12 +104,14 @@ SSH-to-root 配置）来执行该命令。模块附带捆绑的二进制文件�
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` 将路径备份恢复到其原始位置（`confirm` 把关；detached） |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` /data/adb 树的一个惰性层级（默认 `/data/adb`），供选择器使用。 |
 | `adb-du` | `{path}` | `{ok,size}` 一个 /data/adb 子树的递归字节大小，按需。 |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` 备份 /data/adb - 全部（省略 `paths`）或所选子路径 - 以每文件的 SELinux/属主保真度，存于 `.adb/` 下（detached） |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` 将 /data/adb 备份恢复到实时树之上 - 全部或所选子路径 - 保留每个文件的上下文（绝不做一刀切的 chcon）；`confirm` 把关（detached） |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` 备份 /data/adb, 全部（省略 `paths`）或所选子路径, 以每文件的 SELinux/属主保真度，存于 `.adb/` 下（detached） |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` 将 /data/adb 备份恢复到实时树之上, 全部或所选子路径, 保留每个文件的上下文（绝不做一刀切的 chcon）；`confirm` 把关（detached） |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` /data/adb 文件系统备份。 |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` 某个备份存储的详尽文件清单，供恢复树选择器使用。 |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | 把已安装的应用挂载为系统应用（无系统修改的子模块；通过 NoMount 实时生效，否则下次开机生效） |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | 把已安装的应用挂载为系统应用（无系统修改的子模块；通过 NoMount 实时生效，否则下次开机生效）；`priv:true` 从 `/system/priv-app` 提供它，并自动写入其 privapp-permissions 允许列表 |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` 应用的实时安装来源以及它是否为破绽（一个仍然带有商店安装器的系统应用）；只读，对每个用户都相同 |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` 设置或清除已安装应用记录的安装来源（detached）。`clear` 使其看起来像系统应用，`store` 把安装器和发起方软件包设置为 Play Store。系统软件包数据库会先备份；在重启后生效 |
 | `companion-status` / `companion-install` | `{}` | Google Drive 配套应用状态 / 按需安装 |
 | `telegram-check` | `{}` | Telegram 会话状态（`user` 为 null = 未登录） |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | Telegram 登录；若账号启用 2FA 且缺少 `password`，`sign-in` 返回 `2FA_REQUIRED` |
@@ -176,6 +206,8 @@ SSH-to-root 配置）来执行该命令。模块附带捆绑的二进制文件�
   "package": "com.example.app",   // 单个应用   (或)
   "packages": ["com.a","com.b"],  // 一组应用   (或)
   "all": true,                    // 所有应用，减去排除应用列表
+  "user": 0,                      // 要备份的一个 Android 用户（默认 0，即所有者）
+  "users": "all",                 // 或多个用户："all"（运行时存在的每个用户） | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -190,6 +222,8 @@ SSH-to-root 配置）来执行该命令。模块附带捆绑的二进制文件�
 ```
 
 为目标恰好提供 `package`、`packages` 或 `all` 三者**之一**。一个 `backup` 任务保留通常的 `mode`/`dest`/`keep`/`items`。一个 `restore` 任务（`action: "restore"`）会恢复每个目标应用的**最近**备份（或一个明确的 `ref`），并在**每次运行时覆盖应用的当前数据**: 这是有意为之且需主动选择的，所以只在用户直接请求时才进行设置。
+
+用 `user`（单个 Android 用户 id，默认 0，即所有者）或 `users` 来指定用户目标：一个 id 数组，或字符串 `"all"` 以覆盖运行时存在的每个用户，这样之后添加的工作资料仍会被备份。该任务为每个用户运行一次备份；两个字段都不提供时，它使用所有者（用户 0）。
 
 ### 调度器门控
 
@@ -312,7 +346,7 @@ config 字段 `network_policy` 控制云端传输可使用哪种连接：`any`�
 
 - 两端均可全部或选择性：省略 `paths` 表示全部，或传入所选子路径（相对于 /data/adb）；恢复取相同的
   `paths`。
-- **每文件保真：** 归档保留每个文件的 SELinux 上下文、属主和 xattrs，恢复依赖于此 - 它绝不施加一刀切
+- **每文件保真：** 归档保留每个文件的 SELinux 上下文、属主和 xattrs，恢复依赖于此, 它绝不施加一刀切
   的 `chcon`，那会抹平 /data/adb 异构的上下文并破坏 root。`adb-restore` 在实时树之上解压；它绝不清空它。
 - 自引用：备份自身的输出和模块的 staging 被排除，因此备份绝不包含自身。
 - `adb-index` 返回某个备份存储的文件清单，以便恢复能展示其树；UI 选择完全通过 `paths` 表达（完全勾选

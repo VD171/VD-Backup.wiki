@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](es-USER-GUIDE) · [العربية](es-USER-GUIDE) · [Čeština](es-USER-GUIDE) · [Deutsch](es-USER-GUIDE) · Español · [فارسی](es-USER-GUIDE) · [Français](es-USER-GUIDE) · [हिन्दी](es-USER-GUIDE) · [Bahasa Indonesia](es-USER-GUIDE) · [Italiano](es-USER-GUIDE) · [日本語](es-USER-GUIDE) · [한국어](es-USER-GUIDE) · [Nederlands](es-USER-GUIDE) · [Polski](es-USER-GUIDE) · [Português](es-USER-GUIDE) · [Русский](es-USER-GUIDE) · [Svenska](es-USER-GUIDE) · [ไทย](es-USER-GUIDE) · [Türkçe](es-USER-GUIDE) · [Українська](es-USER-GUIDE) · [Tiếng Việt](es-USER-GUIDE) · [中文](es-USER-GUIDE)
+
+---
+
 # Guía de usuario de VDBackup
 
 Un recorrido completo y amigable por VDBackup, desde instalar el módulo hasta hacer
@@ -120,20 +148,23 @@ Ten esto en mente por dos razones: los backups ocupan espacio bajo `/sdcard/VDBa
 
 La WebUI está organizada en unas cuantas pestañas:
 
-- **Home**: un resumen inicial que muestra conteos de tus backups (apps, backups, carpetas y trabajos programados) y una barra de almacenamiento de cuánto espacio usan tus backups frente al libre, con insignias de estado, copiar hashes y rutas al portapapeles, y una acción **Check for updates**.
+- **Home**: un resumen inicial que muestra conteos de tus backups (apps, backups, carpetas y trabajos programados) y una barra de almacenamiento de cuánto espacio usan tus backups frente al libre, con insignias de estado, copiar hashes y rutas al portapapeles, y una acción **Buscar actualizaciones**.
 - **Apps**: la lista de apps instaladas (de usuario y de sistema), cada una mostrada con su nombre
   real, su nombre de paquete, y su ícono (los íconos cargan bajo demanda y se cachean, así que la
   lista se mantiene responsiva). El botón en una fila respalda la app, tocar la fila abre el
-  historial de backups de esa app, donde puedes restaurar cualquier backup anterior.
-- **Backups**: los backups que ya tienes, cada uno mostrando el nombre de la app en una línea y el
+  historial de backups de esa app, donde puedes restaurar cualquier backup anterior. Puedes
+  filtrar la lista por **estado de backup**, sin backup, con backup, o actualizada desde su
+  último backup, y cada fila lleva una pequeña insignia de su estado, así que las apps que
+  todavía necesitan un backup, o uno fresco tras una actualización, son fáciles de encontrar.
+- **Copias**: los backups que ya tienes, cada uno mostrando el nombre de la app en una línea y el
   paquete en la siguiente. Toca un backup para ver sus detalles completos (versión, fecha, tamaño,
   items incluidos, conteos de permisos, y el dispositivo del que vino). Aquí también es donde
   restauras, corres un restore-test, borras un backup, o importas backups de Neo-Backup o de
   Android-DataBackup.
-- **Destinations**: gestiona a dónde van los backups: almacenamiento local más cualquier
+- **Destinos**: gestiona a dónde van los backups: almacenamiento local más cualquier
   destino remoto que agregues (ve la [sección 7](#7-destinos-local-y-remoto)). Puedes
   probar un destino aquí antes de depender de él.
-- **Settings**: un toggle de tema claro/oscuro, un selector de color de acento (preajustes, un color
+- **Ajustes**: un toggle de tema claro/oscuro, un selector de color de acento (preajustes, un color
   personalizado, o restablecer) y un selector de idioma (la interfaz se muestra de derecha a izquierda para árabe y persa), un control deslizante de escala de la interfaz que arrastras para
   reescalar toda la interfaz (encabezado, contenido y navegación inferior juntos) de 85% a 120% (100% es el valor predeterminado),
   para pantallas de diferentes densidades de píxeles, valores por defecto para nuevos
@@ -141,7 +172,7 @@ La WebUI está organizada en unas cuantas pestañas:
   transferencias de nube (ve la [sección 7](#7-destinos-local-y-remoto)), la copia automática y la lista de apps excluidas,
   la opción de origen de instalación, la clave de cifrado,
   y la programación. Los ajustes de activado/desactivado usan interruptores de estilo Android.
-- **About**: versión, enlaces, los proyectos hermanos (Ver también), el manifiesto de auditoría de los binarios empaquetados, y una acción **Check for updates** que informa si se ha publicado una versión más nueva (con sus notas de versión). Instalas cualquier actualización a través de tu gestor root, igual que como instalaste el módulo.
+- **Acerca de**: versión, enlaces, los proyectos hermanos (Ver también), el manifiesto de auditoría de los binarios empaquetados, y una acción **Buscar actualizaciones** que informa si se ha publicado una versión más nueva (con sus notas de versión). Instalas cualquier actualización a través de tu gestor root, igual que como instalaste el módulo.
 
 La app también busca por su cuenta una versión más nueva cada vez que la abres (como máximo una vez por hora) y muestra el aviso de actualización solo cuando hay una, permanece en silencio si está al día o sin conexión.
 
@@ -192,10 +223,10 @@ ownership uid/gid, modos de archivo, atributos extendidos (xattr) y capabilities
 
 ### 5.2 Modos de backup: Full, Snapshot, Mirror
 
-VDBackup ofrece tres modos. La WebUI preselecciona **Full**, que es la elección correcta
+VDBackup ofrece tres modos. La WebUI preselecciona **Completa**, que es la elección correcta
 para la mayoría de la gente.
 
-- **Full**: un backup completo, autocontenido y portable escrito como `tar.zst` (o
+- **Completa**: un backup completo, autocontenido y portable escrito como `tar.zst` (o
   la compresión que elijas). Cada ejecución produce un backup standalone que puedes copiar
   a cualquier lugar y abrir en un PC. Mejor para: un snapshot limpio y portable de una app que puedes
   archivar y mover por ahí. Este es el valor por defecto y la opción más portable.
@@ -203,7 +234,7 @@ para la mayoría de la gente.
   snapshot point-in-time a un repositorio, guardando solo lo que cambió y
   de-duplicando entre snapshots. Mejor para: mantener un historial corriente de una app
   sin pagar el tamaño completo en cada ejecución.
-- **Mirror**: un sync 1:1 de los datos vivos al destino, respaldado por
+- **Espejo**: un sync 1:1 de los datos vivos al destino, respaldado por
   `rclone`/`rsync`. Mantiene el destino idéntico a lo que está en el dispositivo ahora mismo
   (los archivos cambiados se copian, los archivos removidos se borran en el destino). Mejor
   para: una copia rápida y siempre actual, por ejemplo a un remoto de nube. Nota que el APK
@@ -213,7 +244,7 @@ para la mayoría de la gente.
 
 Puedes elegir la compresión para un backup Full:
 
-- **none**: sin compresión (más rápido, más grande).
+- **ninguna**: sin compresión (más rápido, más grande).
 - **lz4**: compresión muy rápida y ligera.
 - **zstd**: el valor por defecto, un fuerte equilibrio entre velocidad y ratio. También puedes elegir un
   nivel (por ejemplo un nivel más alto para un archivo más pequeño).
@@ -232,7 +263,7 @@ El cifrado **nunca** queda atado a las claves de hardware de tu dispositivo, as�
 se restaura en otro dispositivo y abre en un PC. (También hay disponible un modo zip AES-256
 compatible para archives cifrados que quieras abrir con un doble clic y una contraseña.)
 
-Cuando un backup está cifrado, sus **metadatos también quedan sellados** - los permisos, la
+Cuando un backup está cifrado, sus **metadatos también quedan sellados**, los permisos, la
 etiqueta de la app, los tamaños de los archivos y la lista de archivos están todos cifrados, así
 que cualquiera que solo consiga los archivos (una copia en la nube, una tarjeta SD extraída) no
 aprende nada de ellos. La WebUI sigue listando tus backups cifrados al instante, porque se guarda
@@ -274,7 +305,7 @@ exento.)
 
 ### 5.6 Copias especiales (mensajes, registro de llamadas, Wi-Fi, Bluetooth, calendario, fondo de pantalla, DNS, ajustes del sistema)
 
-Debajo de las listas de apps en la pestaña **Backups**, las **Copias especiales** cubren datos
+Debajo de las listas de apps en la pestaña **Copias**, las **Copias especiales** cubren datos
 a nivel de todo el sistema que no están atados a una sola app. Elige las categorías y respáldalas, se
 archivan con la misma preservación de SELinux/xattr y el mismo cifrado opcional que las copias de app.
 Las categorías son:
@@ -324,13 +355,13 @@ de backups.
 
 ### 5.8 Archivos de sistema (`/data/adb`)
 
-`/data/adb` es donde tu gestor root guarda los módulos instalados, sus datos y su configuración - el
+`/data/adb` es donde tu gestor root guarda los módulos instalados, sus datos y su configuración, el
 propio entorno root. VDBackup puede respaldarlo, entero o en parte, para que lleves tu configuración
 root a través de un borrado o un cambio de ROM.
 
 - **Total o selectivo.** Respalda todo `/data/adb`, o abre el árbol de archivos y elige exactamente las
   carpetas y archivos que quieras, una carpeta a medio marcar incluye solo los hijos que marcaste.
-- **Todo queda en tus manos.** El árbol es neutral - nada está preseleccionado ni oculto, salvo los
+- **Todo queda en tus manos.** El árbol es neutral, nada está preseleccionado ni oculto, salvo los
   propios archivos de trabajo de VDBackup, que de otro modo se respaldarían a sí mismos. La compresión y
   el cifrado son las mismas opciones portables que en cualquier otra copia.
 - **Restaurar mantiene root funcionando.** Cada archivo se escribe de vuelta con su propietario, grupo,
@@ -341,7 +372,7 @@ root a través de un borrado o un cambio de ROM.
 
 ## 6. Restaurar un backup
 
-Abre la pestaña **Backups**, elige el backup que quieres, y empieza la restauración. Como la
+Abre la pestaña **Copias**, elige el backup que quieres, y empieza la restauración. Como la
 restauración es una acción destructiva, VDBackup te pide **confirmar** primero, y
 registra la acción en un log de auditoría local.
 
@@ -364,7 +395,7 @@ Opciones útiles de restauración:
   save sin los grandes OBB/media. Elige los items que quieres en la pantalla de restauración.
 - Para backups **Snapshot** y **Mirror**, la restauración jala del repositorio versionado
   o de la copia espejada respectivamente.
-- **Origen de instalación**: por defecto una app restaurada indica la **Play Store** como su
+- **Fuente de instalación**: por defecto una app restaurada indica la **Play Store** como su
   origen de instalación (en vez de parecer sideloaded), que es lo que la mayoría de apps y comprobaciones
   de apps esperan. Puedes desactivarlo globalmente en Settings o por restauración, y cuando está
   desactivado se conserva el origen de instalación original. Un toggle avanzado y opt-in **"falsificar el
@@ -372,28 +403,35 @@ Opciones útiles de restauración:
   parezcan instalados por Play, edita la base de datos de paquetes del sistema (respaldada primero) y surte
   efecto tras un reboot.
 
-**Restauración por lotes.** La pestaña **Backups** tiene un modo **Select**, igual que la
-pestaña Apps lo tiene para el backup por lotes. Activa **Select**, marca los backups que
+**Restauración por lotes.** La pestaña **Copias** tiene un modo **Seleccionar**, igual que la
+pestaña Apps lo tiene para el backup por lotes. Activa **Seleccionar**, marca los backups que
 quieras con sus casillas, y restáuralos todos de una vez. Un único diálogo de opciones cubre
 toda la selección, el reconocimiento de sobrescritura, el restore-test y la opción de origen
 de instalación se aplican a cada backup que elegiste, y se restauran uno tras otro.
 
-**Borrar un backup.** Abre los detalles de un backup (o el historial de una app) y usa **Delete**;
+**Borrar un backup.** Abre los detalles de un backup (o el historial de una app) y usa **Eliminar**;
 se te pide confirmar, y el borrado se escribe en el registro de actividad. También puedes
 limitar cuántos backups mantener por app (retención) para que los viejos se poden automáticamente.
 
 **Montar una app instalada como app de sistema.** Desde el historial de backups de una app, **Mount as
 system** prepara el APK de la app en un submódulo de superposición de VDBackup para que el gestor de root
-lo sirva desde `/system/app` (o `/system/priv-app`), la partición `/system` real nunca se toca. Con
+lo sirva desde `/system/app` (o `/system/priv-app`), la partición `/system` real nunca se toca. Una app privilegiada también obtiene su lista de permitidos privapp-permissions escrita automáticamente, de modo que sus permisos privilegiados se conceden en ROMs que los exigen. Con
 **NoMount** en KernelSU se aplica en vivo, de lo contrario se aplica tras un reboot. Esto nunca depende de
 que NoMount esté instalado.
+
+**Establecer o borrar el origen de instalación de una app instalada.** Desde el historial de backups de una app, **Install source** abre un diálogo que muestra lo que el sistema registra actualmente como instalador de la app, y te advierte si la app es una señal delatora: una app de sistema que aún lleva un instalador de tienda, algo que ninguna app de sistema real tiene. Puedes **borrar** el origen (para que parezca una app de sistema real) o **establecerlo en la Play Store** (para que parezca instalada desde la tienda). La base de datos de paquetes se respalda primero y el cambio surte efecto tras un reboot. Borrar el origen es el seguimiento natural de montar una app como app de sistema.
 
 ## 7. Destinos: local y remoto
 
 Por defecto, los backups se escriben en almacenamiento **local** bajo el directorio de estado del
-módulo. También puedes agregar destinos remotos en la pestaña **Destinations**. Para un destino local,
-**Browse** abre un selector de carpetas para que puedas elegir una subcarpeta bajo el almacenamiento
-compartido (`/sdcard`) en vez de escribir la ruta.
+módulo. También puedes agregar destinos remotos en la pestaña **Destinos**. Para un destino local,
+**Explorar** abre un selector de carpetas para que puedas elegir una subcarpeta en vez de escribir la ruta.
+El selector muestra un acceso directo a cada volumen de almacenamiento, de modo que puedes respaldar en el
+almacenamiento interno o en una **tarjeta SD o unidad USB** extraíble; los destinos que no permanecerían
+cifrados en reposo (rutas del sistema como `/data/adb`) se rechazan. Para un destino **remoto** (una nube o un remote
+de rclone), el campo opcional **path** es una subcarpeta en el remoto donde guardar los backups, por
+ejemplo `Backups/Phone`, en vez de su raíz; déjalo vacío para usar la raíz. Cada app sigue teniendo su
+propia carpeta dentro.
 
 El transporte remoto lo manejan las herramientas empaquetadas:
 
@@ -401,12 +439,12 @@ El transporte remoto lo manejan las herramientas empaquetadas:
   Google Drive** y más de 70 servicios más.
 - **rsync** y la suite **ssh/scp/sftp**: para delta sync y targets SSH simples.
 - **restic**: repositorios **Snapshot** cifrados y de-duplicados (locales o remotos).
-- **Telegram**: tu propia cuenta de Telegram como almacenamiento externo ilimitado. Elige el destino **Telegram**, inicia sesión una vez (teléfono -> código -> contraseña de dos factores si la tienes), y las copias se suben a un canal privado. **Restore from Telegram** en la pestaña Backups trae una copia de vuelta al dispositivo, donde se restaura como cualquier copia local. Restaurar en el **mismo dispositivo** es el caso fiable (la sesión queda en ese dispositivo).
+- **Telegram**: tu propia cuenta de Telegram como almacenamiento externo ilimitado. Elige el destino **Telegram**, inicia sesión una vez (teléfono -> código -> contraseña de dos factores si la tienes), y las copias se suben a un canal privado. **Restaurar desde Telegram** en la pestaña Backups trae una copia de vuelta al dispositivo, donde se restaura como cualquier copia local. Restaurar en el **mismo dispositivo** es el caso fiable (la sesión queda en ese dispositivo).
 
 **Crear un remoto de nube (sin SSH necesario).** En la pestaña Destinations, elige el
 tipo de destino **rclone** y usa **Add cloud remote**. Puedes conectar **cualquier backend
 de rclone**: el desplegable ofrece los populares (**Google Drive, Dropbox, OneDrive, Box,
-pCloud, Mega, Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**) más una opción **Custom (advanced)**
+pCloud, Mega, Backblaze B2, S3, SFTP, WebDAV, FTP, SMB**) más una opción **Personalizado (avanzado)**
 donde escribes cualquier otro tipo de backend y sus parámetros `key=value`. Llena los campos
 (host/user/password, o las claves S3, por ejemplo) y guarda. Para los proveedores que te
 inician sesión con un navegador (Google Drive, Dropbox, OneDrive, Box, pCloud) usa el botón
@@ -425,7 +463,7 @@ Dos reglas mantienen seguro el uso remoto:
 
 **Política de red (Wi-Fi vs datos móviles).** En Settings, "Cloud transfers over" te permite
 restringir qué conexión pueden usar las transferencias de nube: **Wi-Fi y datos móviles** (el
-valor por defecto), **solo Wi-Fi**, o **solo datos móviles**. Cuando la restringes, cada transferencia de nube
+valor por defecto), **Solo Wi-Fi**, o **Solo datos móviles**. Cuando la restringes, cada transferencia de nube
 - manual o agendada, upload o restauración, revisa la conexión activa primero
 y se niega a correr en la equivocada, así que una política solo-Wi-Fi nunca gasta datos móviles.
 Los backups locales nunca se ven afectados.
@@ -461,7 +499,10 @@ programador defines un trabajo con:
 
 - un **objetivo**: una sola app, un conjunto de apps o **todas las apps** (menos la lista de
   apps excluidas), y los items/modo a usar,
-- una **acción**: **Back up** (por defecto) o **Restore latest**, que restaura el backup más
+- los **usuarios a respaldar**: en un dispositivo con más de un usuario, elige usuarios
+  específicos o **Todos los usuarios** (que también cubre un usuario añadido después, como un
+  perfil de trabajo); el trabajo ejecuta entonces un backup por usuario,
+- una **acción**: **Copiar** (por defecto) o **Restaurar la más reciente**, que restaura el backup más
   reciente de cada app objetivo,
 - un destino,
 - una **programación tipo cron**: cada hora, diaria o semanal, a una hora que elijas (HH:MM),
@@ -483,7 +524,7 @@ en cuanto la condición se satisface. Una comprobación térmica integrada tambi
 agendado mientras el dispositivo está demasiado caliente. Cada una de esas omisiones queda
 registrada en el registro de actividad.
 
-**La restauración agendada sobrescribe en cada ejecución.** Un trabajo **Restore latest**
+**La restauración agendada sobrescribe en cada ejecución.** Un trabajo **Restaurar la más reciente**
 vuelve a restaurar el backup más reciente de cada app objetivo cada vez que se dispara, y la
 restauración es destructiva: en cada ejecución **sobrescribe los datos actuales de la app** con
 el backup más reciente. Esto es deliberado y opcional, elígelo solo cuando quieras mantener los
@@ -503,16 +544,16 @@ respaldar automáticamente o según una programación, puedes añadir varias a l
 
 **Etiquetas de apps.** Toca una app en Ajustes (Elementos y etiquetas por app) para darle nombres libres, por ejemplo games o work. Tus etiquetas aparecen entonces como chips que se activan con un toque encima de la lista de apps: toca una o varias para mostrar las apps que lleven cualquiera de ellas, y respalda todo el grupo a la vez. También puedes acceder desde la pestaña Apps: toca una app y luego Elementos y etiquetas.
 
-**Registro de actividad.** La pestaña Schedule tiene un botón **View activity log** que abre una
+**Registro de actividad.** La pestaña Schedule tiene un botón **Ver registro de actividad** que abre una
 pantalla completa (al instante) que muestra la traza de auditoría local, backups, restauraciones,
 borrados, ejecuciones agendadas y automáticas, y podas, del más reciente primero. Una acción
-**Export logs** guarda un archivo de registro (en la carpeta de copias) que puedes adjuntar a un
+**Exportar registros** guarda un archivo de registro (en la carpeta de copias) que puedes adjuntar a un
 informe de comentarios o de error.
 
 ## 9. Migrar a VDBackup: importar Neo-Backup y Android-DataBackup
 
 Si vienes de Neo-Backup o de Android-DataBackup, no tienes que empezar
-de cero. Desde la pestaña **Backups** puedes **importar** tus backups existentes:
+de cero. Desde la pestaña **Copias** puedes **importar** tus backups existentes:
 
 1. Apunta VDBackup a la ubicación de tus backups existentes de Neo-Backup o de Android-DataBackup
    (el import-scan lista lo que encuentra ahí).

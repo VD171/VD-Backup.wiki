@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](pl-RECOVERY) · [العربية](pl-RECOVERY) · [Čeština](pl-RECOVERY) · [Deutsch](pl-RECOVERY) · [Español](pl-RECOVERY) · [فارسی](pl-RECOVERY) · [Français](pl-RECOVERY) · [हिन्दी](pl-RECOVERY) · [Bahasa Indonesia](pl-RECOVERY) · [Italiano](pl-RECOVERY) · [日本語](pl-RECOVERY) · [한국어](pl-RECOVERY) · [Nederlands](pl-RECOVERY) · Polski · [Português](pl-RECOVERY) · [Русский](pl-RECOVERY) · [Svenska](pl-RECOVERY) · [ไทย](pl-RECOVERY) · [Türkçe](pl-RECOVERY) · [Українська](pl-RECOVERY) · [Tiếng Việt](pl-RECOVERY) · [中文](pl-RECOVERY)
+
+---
+
 # VDBackup, odzyskiwanie kopii zapasowej na komputerze (Windows / macOS / Linux)
 
 Twoje kopie zapasowe VDBackup używają **standardowych formatów**, więc możesz otworzyć je gdziekolwiek,
@@ -13,7 +41,7 @@ opcjonalnie zaszyfrowane z końcowym `.age`.
 nikogo, kto ma tylko pliki. Folder zawiera wtedy także `manifest.full.age` (pełny manifest) oraz
 dwa małe pliki `stub.*.age`. `manifest.json` jest w takim przypadku jedynie drobnym, niewrażliwym
 znacznikiem; prawdziwe szczegóły znajdują się w `manifest.full.age`. Wszystko, co przenośne
-(archiwa danych i `manifest.full.age`), odszyfrujesz samym swoim **hasłem** - zobacz krok 1. Pliki
+(archiwa danych i `manifest.full.age`), odszyfrujesz samym swoim **hasłem**, zobacz krok 1. Pliki
 `stub.dev.age` / `stub.pass.age` to tylko podręczna pamięć listowania modułu na urządzeniu; na
 komputerze możesz je zignorować.
 
@@ -26,7 +54,7 @@ komputerze możesz je zignorować.
 
 ## 1. Odszyfruj (tylko jeśli plik kończy się na `.age`)
 
-Hasło (sposób przenośny - działa na każdym komputerze przy użyciu samego hasła):
+Hasło (sposób przenośny, działa na każdym komputerze przy użyciu samego hasła):
 
 ```
 age -d -o data.tar.zst  data.tar.zst.age      # age will prompt for the passphrase

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](id-AI-AGENTS) · [العربية](id-AI-AGENTS) · [Čeština](id-AI-AGENTS) · [Deutsch](id-AI-AGENTS) · [Español](id-AI-AGENTS) · [فارسی](id-AI-AGENTS) · [Français](id-AI-AGENTS) · [हिन्दी](id-AI-AGENTS) · Bahasa Indonesia · [Italiano](id-AI-AGENTS) · [日本語](id-AI-AGENTS) · [한국어](id-AI-AGENTS) · [Nederlands](id-AI-AGENTS) · [Polski](id-AI-AGENTS) · [Português](id-AI-AGENTS) · [Русский](id-AI-AGENTS) · [Svenska](id-AI-AGENTS) · [ไทย](id-AI-AGENTS) · [Türkçe](id-AI-AGENTS) · [Українська](id-AI-AGENTS) · [Tiếng Việt](id-AI-AGENTS) · [中文](id-AI-AGENTS)
+
+---
+
 # Mengendalikan VDBackup dari agen AI
 
 VDBackup dibangun agar asisten atau agen AI dapat mengelola **setiap** konten dan
@@ -58,7 +86,7 @@ cloud (`rclone`/`restic`/ssh) yang berkomunikasi dengan jaringan.
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (reattach setelah tersambung kembali) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | daftar aplikasi / ikon base64 batch |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = metadata tersegel; `locked` = terenkripsi dan perangkat ini tidak bisa membaca bahkan stub daftarnya, mis. sebuah backup dari perangkat lain - ia tetap dipulihkan dengan frasa-sandi) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = metadata tersegel; `locked` = terenkripsi dan perangkat ini tidak bisa membaca bahkan stub daftarnya, mis. sebuah backup dari perangkat lain, ia tetap dipulihkan dengan frasa-sandi) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` menetapkan atau menghapus nama khusus cadangan (`note`) dan `tags` bebas, disimpan dalam berkas pendamping yang ikut bersama cadangan, dapat dicari dari `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` pengguna Android perangkat (multi-pengguna). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` subdirektori dari sebuah path (pemilih folder). |
@@ -78,12 +106,14 @@ cloud (`rclone`/`restic`/ssh) yang berkomunikasi dengan jaringan.
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` merestore sebuah backup path ke lokasi aslinya (`confirm` membatasinya, terlepas) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` satu level lazy dari pohon /data/adb (default `/data/adb`), untuk pemilih. |
 | `adb-du` | `{path}` | `{ok,size}` ukuran byte rekursif satu subpohon /data/adb, sesuai permintaan. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` membackup /data/adb - total (hilangkan `paths`) atau sub-path yang dipilih - dengan fidelitas SELinux/pemilik per-file, di bawah `.adb/` (terlepas) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` merestore sebuah backup /data/adb DI ATAS pohon hidup - total atau sub-path yang dipilih - mempertahankan konteks tiap file (tidak pernah chcon menyeluruh), `confirm` membatasinya (terlepas) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` membackup /data/adb, total (hilangkan `paths`) atau sub-path yang dipilih, dengan fidelitas SELinux/pemilik per-file, di bawah `.adb/` (terlepas) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` merestore sebuah backup /data/adb DI ATAS pohon hidup, total atau sub-path yang dipilih, mempertahankan konteks tiap file (tidak pernah chcon menyeluruh), `confirm` membatasinya (terlepas) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` backup sistem file /data/adb. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` daftar file verbose tersimpan sebuah backup, untuk pemilih pohon restore. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | pasang aplikasi terpasang sebagai aplikasi sistem (sub-modul systemless, live via NoMount jika tidak maka boot berikutnya) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | pasang aplikasi terpasang sebagai aplikasi sistem (sub-modul systemless, live via NoMount jika tidak maka boot berikutnya); `priv:true` menyajikannya dari `/system/priv-app` dan menulis daftar izin privapp-permissions-nya secara otomatis |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` sumber pemasangan live sebuah aplikasi dan apakah itu sebuah petunjuk yang membongkar (aplikasi sistem yang masih membawa installer toko); hanya-baca, sama untuk setiap pengguna |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` menyetel atau membersihkan sumber pemasangan tercatat dari aplikasi terpasang (terlepas). `clear` membuatnya tampak seperti aplikasi sistem, `store` menyetel installer dan paket penginisiasi ke Play Store. Basis data paket dibackup terlebih dahulu; berlaku setelah reboot |
 | `companion-status` / `companion-install` | `{}` | status pendamping Google Drive / pemasangan sesuai permintaan |
 | `telegram-check` | `{}` | status sesi Telegram (`user` null = belum masuk) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | login Telegram, `sign-in` mengembalikan `2FA_REQUIRED` jika akun punya 2FA dan `password` tidak ada |
@@ -185,6 +215,8 @@ Sebuah pekerjaan terjadwal memilih **satu** target dan sebuah **action**:
   "package": "com.example.app",   // satu aplikasi   (ATAU)
   "packages": ["com.a","com.b"],  // sekumpulan aplikasi   (ATAU)
   "all": true,                    // semua aplikasi, dikurangi daftar aplikasi-yang-dikecualikan
+  "user": 0,                      // satu pengguna Android untuk dibackup (default 0, pemiliknya)
+  "users": "all",                 // ATAU beberapa pengguna: "all" (setiap pengguna saat dijalankan) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -203,6 +235,11 @@ mempertahankan `mode`/`dest`/`keep`/`items` seperti biasa. Sebuah pekerjaan `res
 merestore backup **terbaru** dari setiap aplikasi target (atau sebuah `ref` eksplisit) dan **menimpa data
 aplikasi saat ini pada setiap jalannya**: ini disengaja dan opt-in, jadi setel hanya atas permintaan langsung
 pengguna.
+
+Targetkan pengguna dengan `user` (satu id pengguna Android, default 0, pemiliknya) atau `users`:
+sebuah array id, atau string `"all"` untuk mencakup setiap pengguna yang ada saat dijalankan, sehingga
+profil kerja yang ditambahkan kemudian tetap dibackup. Pekerjaan itu menjalankan satu backup per
+pengguna; jangan beri satu pun dari keduanya dan ia memakai pemiliknya (pengguna 0).
 
 ### Penggerbangan penjadwal
 
@@ -353,7 +390,7 @@ data dan konfigurasinya), digerakkan oleh pemilih pohon lazy (`adb-list` satu le
 - Total atau selektif di kedua ujung: hilangkan `paths` untuk semuanya, atau berikan sub-path yang
   dipilih (relatif terhadap /data/adb), restore mengambil `paths` yang sama.
 - **Fidelitas per-file:** arsip menyimpan konteks SELinux, pemilik dan xattrs tiap file, dan restore
-  bergantung pada itu - ia TIDAK PERNAH menerapkan `chcon` menyeluruh, yang akan meratakan konteks
+  bergantung pada itu, ia TIDAK PERNAH menerapkan `chcon` menyeluruh, yang akan meratakan konteks
   heterogen /data/adb dan merusak root. `adb-restore` mengekstrak DI ATAS pohon hidup, ia tidak pernah
   menghapusnya.
 - Referensi-diri: keluaran backup itu sendiri dan staging modul dikecualikan, sehingga sebuah backup

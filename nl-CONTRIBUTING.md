@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](nl-CONTRIBUTING) · [العربية](nl-CONTRIBUTING) · [Čeština](nl-CONTRIBUTING) · [Deutsch](nl-CONTRIBUTING) · [Español](nl-CONTRIBUTING) · [فارسی](nl-CONTRIBUTING) · [Français](nl-CONTRIBUTING) · [हिन्दी](nl-CONTRIBUTING) · [Bahasa Indonesia](nl-CONTRIBUTING) · [Italiano](nl-CONTRIBUTING) · [日本語](nl-CONTRIBUTING) · [한국어](nl-CONTRIBUTING) · Nederlands · [Polski](nl-CONTRIBUTING) · [Português](nl-CONTRIBUTING) · [Русский](nl-CONTRIBUTING) · [Svenska](nl-CONTRIBUTING) · [ไทย](nl-CONTRIBUTING) · [Türkçe](nl-CONTRIBUTING) · [Українська](nl-CONTRIBUTING) · [Tiếng Việt](nl-CONTRIBUTING) · [中文](nl-CONTRIBUTING)
+
+---
+
 # Bijdragen aan VDBackup
 
 Bedankt voor je hulp! VDBackup is bedoeld om er makkelijk aan bij te dragen. Deze gids vertelt

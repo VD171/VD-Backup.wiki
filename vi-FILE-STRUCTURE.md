@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-FILE-STRUCTURE) · [العربية](vi-FILE-STRUCTURE) · [Čeština](vi-FILE-STRUCTURE) · [Deutsch](vi-FILE-STRUCTURE) · [Español](vi-FILE-STRUCTURE) · [فارسی](vi-FILE-STRUCTURE) · [Français](vi-FILE-STRUCTURE) · [हिन्दी](vi-FILE-STRUCTURE) · [Bahasa Indonesia](vi-FILE-STRUCTURE) · [Italiano](vi-FILE-STRUCTURE) · [日本語](vi-FILE-STRUCTURE) · [한국어](vi-FILE-STRUCTURE) · [Nederlands](vi-FILE-STRUCTURE) · [Polski](vi-FILE-STRUCTURE) · [Português](vi-FILE-STRUCTURE) · [Русский](vi-FILE-STRUCTURE) · [Svenska](vi-FILE-STRUCTURE) · [ไทย](vi-FILE-STRUCTURE) · [Türkçe](vi-FILE-STRUCTURE) · [Українська](vi-FILE-STRUCTURE) · Tiếng Việt · [中文](vi-FILE-STRUCTURE)
+
+---
+
 # Cấu trúc tập tin
 
 Một bản đồ có chú thích của repository, để bạn biết nên bắt đầu từ đâu.

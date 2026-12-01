@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-RECOVERY) · [العربية](vi-RECOVERY) · [Čeština](vi-RECOVERY) · [Deutsch](vi-RECOVERY) · [Español](vi-RECOVERY) · [فارسی](vi-RECOVERY) · [Français](vi-RECOVERY) · [हिन्दी](vi-RECOVERY) · [Bahasa Indonesia](vi-RECOVERY) · [Italiano](vi-RECOVERY) · [日本語](vi-RECOVERY) · [한국어](vi-RECOVERY) · [Nederlands](vi-RECOVERY) · [Polski](vi-RECOVERY) · [Português](vi-RECOVERY) · [Русский](vi-RECOVERY) · [Svenska](vi-RECOVERY) · [ไทย](vi-RECOVERY) · [Türkçe](vi-RECOVERY) · [Українська](vi-RECOVERY) · Tiếng Việt · [中文](vi-RECOVERY)
+
+---
+
 # VDBackup, khôi phục một bản backup trên PC (Windows / macOS / Linux)
 
 Các bản backup VDBackup của bạn dùng **các định dạng chuẩn**, nên bạn có thể mở chúng ở bất cứ đâu,
@@ -13,7 +41,7 @@ tùy chọn được mã hóa với một đuôi `.age`.
 kỳ ai chỉ có các tập tin. Khi đó thư mục còn chứa `manifest.full.age` (manifest đầy đủ) và hai tập
 tin `stub.*.age` nhỏ. Trong trường hợp đó `manifest.json` chỉ là một điểm đánh dấu nhỏ không nhạy
 cảm; các chi tiết thật nằm trong `manifest.full.age`. Mọi thứ khả chuyển (các archive dữ liệu và
-`manifest.full.age`) giải mã chỉ bằng **cụm mật khẩu** của bạn - xem bước 1. Các tập tin
+`manifest.full.age`) giải mã chỉ bằng **cụm mật khẩu** của bạn, xem bước 1. Các tập tin
 `stub.dev.age` / `stub.pass.age` chỉ là bộ nhớ đệm liệt kê trên thiết bị của module; bạn có thể bỏ
 qua chúng trên một PC.
 
@@ -26,7 +54,7 @@ qua chúng trên một PC.
 
 ## 1. Giải mã (chỉ khi tập tin kết thúc bằng `.age`)
 
-Cụm mật khẩu (cách khả chuyển - hoạt động trên bất kỳ PC nào chỉ với cụm mật khẩu của bạn):
+Cụm mật khẩu (cách khả chuyển, hoạt động trên bất kỳ PC nào chỉ với cụm mật khẩu của bạn):
 
 ```
 age -d -o data.tar.zst  data.tar.zst.age      # age will prompt for the passphrase

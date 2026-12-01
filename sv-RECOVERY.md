@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](sv-RECOVERY) · [العربية](sv-RECOVERY) · [Čeština](sv-RECOVERY) · [Deutsch](sv-RECOVERY) · [Español](sv-RECOVERY) · [فارسی](sv-RECOVERY) · [Français](sv-RECOVERY) · [हिन्दी](sv-RECOVERY) · [Bahasa Indonesia](sv-RECOVERY) · [Italiano](sv-RECOVERY) · [日本語](sv-RECOVERY) · [한국어](sv-RECOVERY) · [Nederlands](sv-RECOVERY) · [Polski](sv-RECOVERY) · [Português](sv-RECOVERY) · [Русский](sv-RECOVERY) · Svenska · [ไทย](sv-RECOVERY) · [Türkçe](sv-RECOVERY) · [Українська](sv-RECOVERY) · [Tiếng Việt](sv-RECOVERY) · [中文](sv-RECOVERY)
+
+---
+
 # VDBackup, återskapa en säkerhetskopia på en PC (Windows / macOS / Linux)
 
 Dina VDBackup-säkerhetskopior använder **standardformat**, så du kan öppna dem var som helst,
@@ -13,7 +41,7 @@ valfritt krypterade med ett avslutande `.age`.
 bara har filerna. Mappen innehåller då även `manifest.full.age` (det fullständiga manifestet) och
 två små `stub.*.age`-filer. `manifest.json` är i så fall bara en liten icke-känslig markör; de
 verkliga detaljerna finns i `manifest.full.age`. Allt portabelt (data-arkiven och
-`manifest.full.age`) dekrypteras med bara din **lösenfras** - se steg 1. Filerna `stub.dev.age` /
+`manifest.full.age`) dekrypteras med bara din **lösenfras**, se steg 1. Filerna `stub.dev.age` /
 `stub.pass.age` är bara modulens listningscache på enheten; du kan ignorera dem på en PC.
 
 ## Verktyg du kan behöva
@@ -25,7 +53,7 @@ verkliga detaljerna finns i `manifest.full.age`. Allt portabelt (data-arkiven oc
 
 ## 1. Dekryptera (endast om filen slutar med `.age`)
 
-Lösenfras (det portabla sättet - fungerar på vilken PC som helst med bara din lösenfras):
+Lösenfras (det portabla sättet, fungerar på vilken PC som helst med bara din lösenfras):
 
 ```
 age -d -o data.tar.zst  data.tar.zst.age      # age will prompt for the passphrase

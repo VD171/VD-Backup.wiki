@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ru-AI-AGENTS) · [العربية](ru-AI-AGENTS) · [Čeština](ru-AI-AGENTS) · [Deutsch](ru-AI-AGENTS) · [Español](ru-AI-AGENTS) · [فارسی](ru-AI-AGENTS) · [Français](ru-AI-AGENTS) · [हिन्दी](ru-AI-AGENTS) · [Bahasa Indonesia](ru-AI-AGENTS) · [Italiano](ru-AI-AGENTS) · [日本語](ru-AI-AGENTS) · [한국어](ru-AI-AGENTS) · [Nederlands](ru-AI-AGENTS) · [Polski](ru-AI-AGENTS) · [Português](ru-AI-AGENTS) · Русский · [Svenska](ru-AI-AGENTS) · [ไทย](ru-AI-AGENTS) · [Türkçe](ru-AI-AGENTS) · [Українська](ru-AI-AGENTS) · [Tiếng Việt](ru-AI-AGENTS) · [中文](ru-AI-AGENTS)
+
+---
+
 # Управление VDBackup из ИИ-агента
 
 VDBackup построен так, чтобы ИИ-ассистент или агент мог администрировать **всё** содержимое и
@@ -58,7 +86,7 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (повторное подключение после восстановления связи) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | список приложений / пакетные base64-иконки |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = метаданные запечатаны; `locked` = зашифровано и это устройство не может прочитать даже заглушку списка, например резервная копия с другого устройства - она всё равно восстанавливается парольной фразой) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = метаданные запечатаны; `locked` = зашифровано и это устройство не может прочитать даже заглушку списка, например резервная копия с другого устройства, она всё равно восстанавливается парольной фразой) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` задаёт или очищает пользовательское имя резервной копии (`note`) и свободные `tags`, хранится в сопутствующем файле, который перемещается вместе с копией, доступен для поиска из `list-backups`. |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` пользователи Android на устройстве (мультипользователь). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` подкаталоги пути (выбор папки). |
@@ -78,12 +106,14 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` восстанавливает резервную копию пути в её исходное расположение (`confirm` защищает это, отсоединённо) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` один ленивый уровень дерева /data/adb (по умолчанию `/data/adb`), для выбора. |
 | `adb-du` | `{path}` | `{ok,size}` рекурсивный размер в байтах одного поддерева /data/adb, по запросу. |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` резервная копия /data/adb - целиком (опустите `paths`) или выбранные под-пути - с пофайловой точностью SELinux/владельца, под `.adb/` (отсоединённо) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` восстанавливает резервную копию /data/adb ПОВЕРХ живого дерева - целиком или выбранные под-пути - сохраняя контекст каждого файла (никогда не сплошной chcon), `confirm` защищает это (отсоединённо) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` резервная копия /data/adb, целиком (опустите `paths`) или выбранные под-пути, с пофайловой точностью SELinux/владельца, под `.adb/` (отсоединённо) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` восстанавливает резервную копию /data/adb ПОВЕРХ живого дерева, целиком или выбранные под-пути, сохраняя контекст каждого файла (никогда не сплошной chcon), `confirm` защищает это (отсоединённо) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` резервные копии файловой системы /data/adb. |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` сохранённый подробный список файлов резервной копии, для выбора дерева восстановления. |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | монтирует установленное приложение как системное (безсистемный подмодуль, вживую через NoMount, иначе при следующей загрузке) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | монтирует установленное приложение как системное (безсистемный подмодуль, вживую через NoMount, иначе при следующей загрузке); `priv:true` выдаёт его из `/system/priv-app` и автоматически записывает его список разрешений privapp-permissions |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` живой источник установки приложения и является ли оно выдающим себя (tell) (системное приложение, всё ещё несущее установщик из магазина); только для чтения, одинаково для каждого пользователя |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` задать или очистить записанный источник установки установленного приложения (detached). `clear` делает его похожим на системное приложение, `store` задаёт установщик и инициирующий пакет как Play Store. Системная база пакетов сначала резервируется; применяется после перезагрузки |
 | `companion-status` / `companion-install` | `{}` | статус компаньона Google Drive / установка по требованию |
 | `telegram-check` | `{}` | состояние сессии Telegram (`user` null = не выполнен вход) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | вход в Telegram, `sign-in` возвращает `2FA_REQUIRED`, если у аккаунта есть 2FA и нет `password` |
@@ -91,7 +121,7 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `telegram-list` | `{}` | копии в канале Telegram (имена `<pkg>__<ts>_<vc>.vdb.tar`) |
 | `telegram-pull` | `{message_id,name}` | `{ok,opid}` загружает копию из Telegram в локальное хранилище (detached), затем восстанавливается обычным потоком `restore` |
 | `telegram-delete` | `{message_id}` | `{ok,deleted:[...]}` удаляет копию из канала Telegram по `message_id` (пакетно: через запятую) |
-| `rclone-list` | `{dest}` | `{ok,dest,backups:[{dest,rref,package,tsvc}]}` копии Full, хранящиеся только удалённо в назначении rclone (`dest` - это id назначения, `rref` - это `<pkg>/<ts_vc>`) |
+| `rclone-list` | `{dest}` | `{ok,dest,backups:[{dest,rref,package,tsvc}]}` копии Full, хранящиеся только удалённо в назначении rclone (`dest`, это id назначения, `rref`, это `<pkg>/<ts_vc>`) |
 | `rclone-pull` | `{dest,rref}` | `{ok,opid}` загружает копию rclone, хранящуюся только удалённо, в локальное хранилище (detached), затем восстанавливается обычным потоком `restore` |
 | `rclone-delete` | `{dest,rref}` | `{ok,deleted}` удаляет одну копию из удалённого хранилища rclone, `rref` должен быть точно `<pkg>/<ts_vc>` |
 | `dests-list` / `dest-add` / `dest-test` / `dest-del` | `{id,type,...}` | управление назначениями |
@@ -185,6 +215,8 @@ snapshot/mirror, `"password"` для зашифрованной копии, `"ss
   "package": "com.example.app",   // одно приложение   (ИЛИ)
   "packages": ["com.a","com.b"],  // набор приложений   (ИЛИ)
   "all": true,                    // все приложения, кроме списка исключённых приложений
+  "user": 0,                      // один пользователь Android для копирования (по умолчанию 0, владелец)
+  "users": "all",                 // ИЛИ несколько пользователей: "all" (все пользователи во время запуска) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -203,6 +235,8 @@ snapshot/mirror, `"password"` для зашифрованной копии, `"ss
 восстанавливает **самую свежую** резервную копию каждого целевого приложения (или явный `ref`)
 и **перезаписывает текущие данные приложения при каждом запуске**: это сделано намеренно и по
 согласию (opt-in), поэтому задавайте это только по прямому запросу пользователя.
+
+Нацеливайте пользователей либо через `user` (один идентификатор пользователя Android, по умолчанию 0, владелец), либо через `users`: массив идентификаторов или строку `"all"`, чтобы охватить каждого пользователя, присутствующего во время запуска, так что рабочий профиль, добавленный позже, тоже резервируется. Задание выполняет одну резервную копию на пользователя; если не задать ни одно из полей, используется владелец (пользователь 0).
 
 ### Шлюзование планировщика
 
@@ -354,13 +388,13 @@ OneDrive, Box, pCloud), не требуют компьютера или вруч
 - Целиком или выборочно на обоих концах: опустите `paths` для всего, или передайте выбранные под-пути
   (относительно /data/adb), восстановление берёт те же `paths`.
 - **Пофайловая точность:** архив сохраняет контекст SELinux, владельца и xattrs каждого файла, и
-  восстановление на это опирается - оно НИКОГДА не применяет сплошной `chcon`, который сплющил бы
+  восстановление на это опирается, оно НИКОГДА не применяет сплошной `chcon`, который сплющил бы
   разнородные контексты /data/adb и сломал root. `adb-restore` распаковывает ПОВЕРХ живого дерева, оно
   никогда его не стирает.
 - Самоссылка: собственный вывод резервной копии и staging модуля исключаются, так что копия никогда не
   содержит сама себя.
 - `adb-index` возвращает сохранённый список файлов резервной копии, чтобы восстановление могло показать
-  её дерево, выбор в UI выражается целиком через `paths` (полностью отмеченная папка - это один путь;
+  её дерево, выбор в UI выражается целиком через `paths` (полностью отмеченная папка, это один путь;
   частично отмеченная спускается к своим отмеченным потомкам, поэтому список исключений не нужен).
 - `adb-restore` требует `"confirm": true` (затвор с высоким трением), оба выполняются отсоединённо, опрашивайте `progress`.
 

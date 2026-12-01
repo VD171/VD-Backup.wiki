@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   VD BACKUP  ::  root backup & restore, no grant prompt
+   Full app/data backup & restore as root: KernelSU/APatch/Magisk WebUI.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Free software under the GNU AGPL v3 or later. NETWORK COPYLEFT: run a
+   modified version, even as a service, and you MUST offer its source.
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-Backup
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Backup.4807267/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](hi-AI-AGENTS) · [العربية](hi-AI-AGENTS) · [Čeština](hi-AI-AGENTS) · [Deutsch](hi-AI-AGENTS) · [Español](hi-AI-AGENTS) · [فارسی](hi-AI-AGENTS) · [Français](hi-AI-AGENTS) · हिन्दी · [Bahasa Indonesia](hi-AI-AGENTS) · [Italiano](hi-AI-AGENTS) · [日本語](hi-AI-AGENTS) · [한국어](hi-AI-AGENTS) · [Nederlands](hi-AI-AGENTS) · [Polski](hi-AI-AGENTS) · [Português](hi-AI-AGENTS) · [Русский](hi-AI-AGENTS) · [Svenska](hi-AI-AGENTS) · [ไทย](hi-AI-AGENTS) · [Türkçe](hi-AI-AGENTS) · [Українська](hi-AI-AGENTS) · [Tiếng Việt](hi-AI-AGENTS) · [中文](hi-AI-AGENTS)
+
+---
+
 # किसी AI एजेंट से VDBackup चलाना
 
 VDBackup इस तरह बनाया गया है कि कोई AI असिस्टेंट या एजेंट मॉड्यूल की **हर** सामग्री और
@@ -58,7 +86,7 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `cancel` | base64(opid) | `{ok,cancelled}` |
 | `list-ops` | `{}` | `{ok,ops:[...]}` (पुनः कनेक्ट होने के बाद reattach) |
 | `list-apps`/`icons` | `{user?}` / `{user?,items:[{package,vc}]}` | ऐप सूची / बैच base64 आइकन |
-| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = मेटाडेटा सील किया गया है; `locked` = एन्क्रिप्टेड है और यह डिवाइस listing stub तक नहीं पढ़ सकता, उदा. किसी दूसरे डिवाइस का बैकअप - यह फिर भी पासफ़्रेज़ से रिस्टोर होता है) |
+| `list-backups` | `{package?}` | `{ok,backups:[{ref,package,label,versionName,versionCode,created_at,mode,note,tags,encrypted,locked,items}]}` (`encrypted` = मेटाडेटा सील किया गया है; `locked` = एन्क्रिप्टेड है और यह डिवाइस listing stub तक नहीं पढ़ सकता, उदा. किसी दूसरे डिवाइस का बैकअप, यह फिर भी पासफ़्रेज़ से रिस्टोर होता है) |
 | `note-set` | `{ref,note?,tags?}` | `{ok}` किसी बैकअप का कस्टम नाम (`note`) और मुक्त `tags` सेट करता या हटाता है, एक सहायक फ़ाइल में संग्रहीत जो बैकअप के साथ चलती है, `list-backups` से खोजी जा सकती है। |
 | `list-users` | `{}` | `{ok,users:[{id,name}]}` डिवाइस के Android उपयोगकर्ता (मल्टी-यूज़र). |
 | `list-dirs` | `{path}` | `{ok,path,parent,dirs:[...]}` किसी पथ की उप-निर्देशिकाएँ (फ़ोल्डर पिकर). |
@@ -78,12 +106,14 @@ sh "$H" backup "$(b64 '{"package":"com.example.app","mode":"full"}')"
 | `path-restore` | `{ref,confirm:true,password?}` | `{ok,opid}` किसी पथ backup को उसके मूल स्थान पर restore करता है (`confirm` इसे गेट करता है, detached) |
 | `adb-list` | `{path?}` | `{ok,entries:[{name,type,size,has_children}]}` /data/adb ट्री का एक lazy स्तर (डिफ़ॉल्ट `/data/adb`), picker के लिए। |
 | `adb-du` | `{path}` | `{ok,size}` /data/adb के एक सबट्री का पुनरावर्ती बाइट आकार, माँग पर। |
-| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` /data/adb का backup - पूर्ण (`paths` छोड़ें) या चुने गए उप-पथ - प्रति-फ़ाइल SELinux/स्वामी निष्ठा के साथ, `.adb/` के अंतर्गत (detached) |
-| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` /data/adb backup को जीवित ट्री के ऊपर restore करता है - पूर्ण या चुने गए उप-पथ - प्रत्येक फ़ाइल का संदर्भ बनाए रखते हुए (कभी भी सर्वव्यापी chcon नहीं), `confirm` इसे गेट करता है (detached) |
+| `adb-backup` | `{paths?,exclude?,compression?,encrypt_data?,password?}` | `{ok,opid}` /data/adb का backup, पूर्ण (`paths` छोड़ें) या चुने गए उप-पथ, प्रति-फ़ाइल SELinux/स्वामी निष्ठा के साथ, `.adb/` के अंतर्गत (detached) |
+| `adb-restore` | `{ref,paths?,confirm:true,password?}` | `{ok,opid}` /data/adb backup को जीवित ट्री के ऊपर restore करता है, पूर्ण या चुने गए उप-पथ, प्रत्येक फ़ाइल का संदर्भ बनाए रखते हुए (कभी भी सर्वव्यापी chcon नहीं), `confirm` इसे गेट करता है (detached) |
 | `adb-backups` | `{}` | `{ok,backups:[{ref,created_at,mode,paths,encryption}]}` /data/adb फ़ाइल-सिस्टम के backups। |
 | `adb-index` | `{ref}` | `{ok,lines:[...]}` किसी backup की संग्रहीत विस्तृत फ़ाइल सूची, restore ट्री picker के लिए। |
 | `sysmount-status` | `{}` | `{ok,nomount,nm,ksu,live_capable}` |
-| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | किसी इंस्टॉल्ड ऐप को सिस्टम ऐप के रूप में माउंट करें (systemless उप-मॉड्यूल, NoMount के ज़रिए live अन्यथा अगले बूट पर) |
+| `sysmount-add` / `sysmount-del` / `sysmount-list` | `{package,priv?}` | किसी इंस्टॉल्ड ऐप को सिस्टम ऐप के रूप में माउंट करें (systemless उप-मॉड्यूल, NoMount के ज़रिए live अन्यथा अगले बूट पर); `priv:true` इसे `/system/priv-app` से परोसता है और इसकी privapp-permissions allowlist स्वचालित रूप से लिखता है |
+| `install-source-status` | `{package}` | `{ok,installer,initiating,originating,package_source,system,system_mounted,is_tell}` किसी ऐप का live इंस्टॉल स्रोत और क्या यह एक भेद खोलने वाला संकेत है (एक सिस्टम ऐप जो अब भी स्टोर इंस्टॉलर रखती है); केवल-पढ़ने के लिए, हर उपयोगकर्ता के लिए समान |
+| `install-source` | `{package,mode:"clear"\|"store",installer?}` | `{ok,opid}` किसी इंस्टॉल्ड ऐप के दर्ज इंस्टॉल स्रोत को सेट या साफ़ करें (detached)। `clear` इसे एक सिस्टम ऐप जैसा दिखाता है, `store` इंस्टॉलर और आरंभकर्ता पैकेज को Play Store पर सेट करता है। पैकेज डेटाबेस पहले बैकअप लिया जाता है; एक रिबूट के बाद लागू होता है |
 | `companion-status` / `companion-install` | `{}` | Google Drive साथी स्थिति / ऑन-डिमांड इंस्टॉल |
 | `telegram-check` | `{}` | टेलीग्राम सत्र स्थिति (`user` null = लॉग इन नहीं) |
 | `telegram-send-code` / `telegram-sign-in` | `{phone}` / `{phone,code,password?}` | टेलीग्राम लॉगिन, यदि खाते में 2FA है और `password` नहीं है तो `sign-in` `2FA_REQUIRED` लौटाता है |
@@ -185,6 +215,8 @@ restore-test):
   "package": "com.example.app",   // एक ऐप   (या)
   "packages": ["com.a","com.b"],  // ऐप्स का एक समूह   (या)
   "all": true,                    // सभी ऐप्स, बहिष्कृत-ऐप्स सूची को छोड़कर
+  "user": 0,                      // बैकअप के लिए एक Android उपयोगकर्ता (डिफ़ॉल्ट 0, स्वामी)
+  "users": "all",                 // या कई उपयोगकर्ता: "all" (रन टाइम पर हर उपयोगकर्ता) | [0, 10]
   "cron": "daily",                // hourly | daily | weekly
   "at": "02:30",                  // HH:MM
   "mode": "full",
@@ -202,6 +234,11 @@ restore-test):
 `mode`/`dest`/`keep`/`items` बनाए रखता है। एक `restore` कार्य (`action: "restore"`) हर लक्षित ऐप का **सबसे हाल
 का** backup (या एक स्पष्ट `ref`) restore करता है और **हर रन पर ऐप के वर्तमान डेटा को अधिलेखित करता है**: यह
 जानबूझकर और opt-in है, इसलिए इसे केवल उपयोगकर्ता के सीधे अनुरोध पर ही सेट करें।
+
+लक्षित उपयोगकर्ताओं को या तो `user` (एक एकल Android उपयोगकर्ता id, डिफ़ॉल्ट 0, स्वामी) से या `users` से
+निर्दिष्ट करें: ids का एक array, या स्ट्रिंग `"all"` जो रन टाइम पर मौजूद हर उपयोगकर्ता को कवर करती है, ताकि
+बाद में जोड़ा गया कार्य प्रोफ़ाइल भी backup होता रहे। कार्य हर उपयोगकर्ता के लिए एक backup चलाता है; दोनों में
+से कोई भी फ़ील्ड न दें तो यह स्वामी (उपयोगकर्ता 0) का उपयोग करता है।
 
 ### शेड्यूलर गेटिंग
 
@@ -349,7 +386,7 @@ backup और restore करते हैं, एक lazy ट्री picker �
 - दोनों सिरों पर पूर्ण या चयनात्मक: सब कुछ के लिए `paths` छोड़ें, या चुने गए उप-पथ पास करें
   (/data/adb के सापेक्ष), restore वही `paths` लेता है।
 - **प्रति-फ़ाइल निष्ठा:** संग्रह प्रत्येक फ़ाइल का SELinux संदर्भ, स्वामी और xattrs रखता है, और
-  restore उसी पर निर्भर करता है - यह कभी भी सर्वव्यापी `chcon` लागू नहीं करता, जो /data/adb के
+  restore उसी पर निर्भर करता है, यह कभी भी सर्वव्यापी `chcon` लागू नहीं करता, जो /data/adb के
   विषम संदर्भों को समतल कर देगा और root को तोड़ देगा। `adb-restore` जीवित ट्री के ऊपर निकालता है;
   यह उसे कभी नहीं मिटाता।
 - स्व-संदर्भ: backup का अपना आउटपुट और मॉड्यूल का staging बाहर रखे जाते हैं, इसलिए कोई backup
