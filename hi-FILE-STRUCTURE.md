@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-FILE-STRUCTURE) · [العربية](hi-FILE-STRUCTURE) · [Čeština](hi-FILE-STRUCTURE) · [Deutsch](hi-FILE-STRUCTURE) · [Español](hi-FILE-STRUCTURE) · [فارسی](hi-FILE-STRUCTURE) · [Français](hi-FILE-STRUCTURE) · हिन्दी · [Bahasa Indonesia](hi-FILE-STRUCTURE) · [Italiano](hi-FILE-STRUCTURE) · [日本語](hi-FILE-STRUCTURE) · [한국어](hi-FILE-STRUCTURE) · [Nederlands](hi-FILE-STRUCTURE) · [Polski](hi-FILE-STRUCTURE) · [Português](hi-FILE-STRUCTURE) · [Русский](hi-FILE-STRUCTURE) · [Svenska](hi-FILE-STRUCTURE) · [ไทย](hi-FILE-STRUCTURE) · [Türkçe](hi-FILE-STRUCTURE) · [Українська](hi-FILE-STRUCTURE) · [Tiếng Việt](hi-FILE-STRUCTURE) · [中文](hi-FILE-STRUCTURE)
-
----
 
 # File structure
 

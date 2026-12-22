@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](it-CODE_OF_CONDUCT) · [العربية](it-CODE_OF_CONDUCT) · [Čeština](it-CODE_OF_CONDUCT) · [Deutsch](it-CODE_OF_CONDUCT) · [Español](it-CODE_OF_CONDUCT) · [فارسی](it-CODE_OF_CONDUCT) · [Français](it-CODE_OF_CONDUCT) · [हिन्दी](it-CODE_OF_CONDUCT) · [Bahasa Indonesia](it-CODE_OF_CONDUCT) · Italiano · [日本語](it-CODE_OF_CONDUCT) · [한국어](it-CODE_OF_CONDUCT) · [Nederlands](it-CODE_OF_CONDUCT) · [Polski](it-CODE_OF_CONDUCT) · [Português](it-CODE_OF_CONDUCT) · [Русский](it-CODE_OF_CONDUCT) · [Svenska](it-CODE_OF_CONDUCT) · [ไทย](it-CODE_OF_CONDUCT) · [Türkçe](it-CODE_OF_CONDUCT) · [Українська](it-CODE_OF_CONDUCT) · [Tiếng Việt](it-CODE_OF_CONDUCT) · [中文](it-CODE_OF_CONDUCT)
-
----
 
 # Codice di condotta
 

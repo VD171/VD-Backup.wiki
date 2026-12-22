@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-RECOVERY) · [العربية](hi-RECOVERY) · [Čeština](hi-RECOVERY) · [Deutsch](hi-RECOVERY) · [Español](hi-RECOVERY) · [فارسی](hi-RECOVERY) · [Français](hi-RECOVERY) · हिन्दी · [Bahasa Indonesia](hi-RECOVERY) · [Italiano](hi-RECOVERY) · [日本語](hi-RECOVERY) · [한국어](hi-RECOVERY) · [Nederlands](hi-RECOVERY) · [Polski](hi-RECOVERY) · [Português](hi-RECOVERY) · [Русский](hi-RECOVERY) · [Svenska](hi-RECOVERY) · [ไทย](hi-RECOVERY) · [Türkçe](hi-RECOVERY) · [Українська](hi-RECOVERY) · [Tiếng Việt](hi-RECOVERY) · [中文](hi-RECOVERY)
-
----
 
 # VDBackup, एक PC पर एक backup recover करें (Windows / macOS / Linux)
 

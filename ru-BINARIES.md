@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ru-BINARIES) · [العربية](ru-BINARIES) · [Čeština](ru-BINARIES) · [Deutsch](ru-BINARIES) · [Español](ru-BINARIES) · [فارسی](ru-BINARIES) · [Français](ru-BINARIES) · [हिन्दी](ru-BINARIES) · [Bahasa Indonesia](ru-BINARIES) · [Italiano](ru-BINARIES) · [日本語](ru-BINARIES) · [한국어](ru-BINARIES) · [Nederlands](ru-BINARIES) · [Polski](ru-BINARIES) · [Português](ru-BINARIES) · Русский · [Svenska](ru-BINARIES) · [ไทย](ru-BINARIES) · [Türkçe](ru-BINARIES) · [Українська](ru-BINARIES) · [Tiếng Việt](ru-BINARIES) · [中文](ru-BINARIES)
-
----
 
 # Встроенные двоичные файлы: происхождение и аудит
 
@@ -66,7 +63,7 @@
 
 > **Full- против lite-редакций.** Редакции lite опускают только `rclone` и `restic` (два самых
 > больших двоичных файла), чтобы оставаться маленькими, и подгружают их по требованию
-> (с проверкой по SHA-256) при первом использовании облачного назначения или режима снимков;
+> (с проверкой по SHA-256) при первом использовании облачного назначения или режима снимков,
 > `rsync` и `ssh`/`scp`/`sftp` по-прежнему присутствуют, и любой другой двоичный файл,
 > перечисленный выше, тоже присутствует. Редакции Full поставляют `rclone` (облачные
 > провайдеры) и `restic` (снимки) встроенными, поэтому ничего не скачивается.

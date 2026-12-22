@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-FILE-STRUCTURE) · [العربية](sv-FILE-STRUCTURE) · [Čeština](sv-FILE-STRUCTURE) · [Deutsch](sv-FILE-STRUCTURE) · [Español](sv-FILE-STRUCTURE) · [فارسی](sv-FILE-STRUCTURE) · [Français](sv-FILE-STRUCTURE) · [हिन्दी](sv-FILE-STRUCTURE) · [Bahasa Indonesia](sv-FILE-STRUCTURE) · [Italiano](sv-FILE-STRUCTURE) · [日本語](sv-FILE-STRUCTURE) · [한국어](sv-FILE-STRUCTURE) · [Nederlands](sv-FILE-STRUCTURE) · [Polski](sv-FILE-STRUCTURE) · [Português](sv-FILE-STRUCTURE) · [Русский](sv-FILE-STRUCTURE) · Svenska · [ไทย](sv-FILE-STRUCTURE) · [Türkçe](sv-FILE-STRUCTURE) · [Українська](sv-FILE-STRUCTURE) · [Tiếng Việt](sv-FILE-STRUCTURE) · [中文](sv-FILE-STRUCTURE)
-
----
 
 # Filstruktur
 

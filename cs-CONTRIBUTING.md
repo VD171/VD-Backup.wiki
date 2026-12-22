@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-CONTRIBUTING) · [العربية](cs-CONTRIBUTING) · Čeština · [Deutsch](cs-CONTRIBUTING) · [Español](cs-CONTRIBUTING) · [فارسی](cs-CONTRIBUTING) · [Français](cs-CONTRIBUTING) · [हिन्दी](cs-CONTRIBUTING) · [Bahasa Indonesia](cs-CONTRIBUTING) · [Italiano](cs-CONTRIBUTING) · [日本語](cs-CONTRIBUTING) · [한국어](cs-CONTRIBUTING) · [Nederlands](cs-CONTRIBUTING) · [Polski](cs-CONTRIBUTING) · [Português](cs-CONTRIBUTING) · [Русский](cs-CONTRIBUTING) · [Svenska](cs-CONTRIBUTING) · [ไทย](cs-CONTRIBUTING) · [Türkçe](cs-CONTRIBUTING) · [Українська](cs-CONTRIBUTING) · [Tiếng Việt](cs-CONTRIBUTING) · [中文](cs-CONTRIBUTING)
-
----
 
 # Přispívání do VDBackup
 
@@ -58,7 +55,7 @@ AI asistenti a agenti jsou zde plnohodnotnými přispěvateli, nikoli dodatečno
   [docs/AI-AGENTS.md](cs-AI-AGENTS).
 - Záplaty vytvořené s pomocí AI jsou posuzovány a přijímány za stejných podmínek jako jakékoli jiné, podle
   správnosti, srozumitelnosti a níže uvedených konvencí, nikoli podle toho, kdo (nebo co) je napsal.
-- Pokud řídíte VDBackup z agenta, používejte jako smlouvu JSON výstup `helper.sh`;
+- Pokud řídíte VDBackup z agenta, používejte jako smlouvu JSON výstup `helper.sh`,
   nescrapujte WebUI.
 - Stejná laťka pro všechny: skutečné funkce se nikdy neoslabují, tajemství a data zařízení
   se nikdy nedostanou do repozitáře (viz striktní [.gitignore](https://github.com/VD171/VD-Backup/blob/main/.gitignore)) a měnící

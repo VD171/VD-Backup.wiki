@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-ARCHITECTURE) · [العربية](ko-ARCHITECTURE) · [Čeština](ko-ARCHITECTURE) · [Deutsch](ko-ARCHITECTURE) · [Español](ko-ARCHITECTURE) · [فارسی](ko-ARCHITECTURE) · [Français](ko-ARCHITECTURE) · [हिन्दी](ko-ARCHITECTURE) · [Bahasa Indonesia](ko-ARCHITECTURE) · [Italiano](ko-ARCHITECTURE) · [日本語](ko-ARCHITECTURE) · 한국어 · [Nederlands](ko-ARCHITECTURE) · [Polski](ko-ARCHITECTURE) · [Português](ko-ARCHITECTURE) · [Русский](ko-ARCHITECTURE) · [Svenska](ko-ARCHITECTURE) · [ไทย](ko-ARCHITECTURE) · [Türkçe](ko-ARCHITECTURE) · [Українська](ko-ARCHITECTURE) · [Tiếng Việt](ko-ARCHITECTURE) · [中文](ko-ARCHITECTURE)
-
----
 
 # 아키텍처
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-BINARIES) · [العربية](hi-BINARIES) · [Čeština](hi-BINARIES) · [Deutsch](hi-BINARIES) · [Español](hi-BINARIES) · [فارسی](hi-BINARIES) · [Français](hi-BINARIES) · हिन्दी · [Bahasa Indonesia](hi-BINARIES) · [Italiano](hi-BINARIES) · [日本語](hi-BINARIES) · [한국어](hi-BINARIES) · [Nederlands](hi-BINARIES) · [Polski](hi-BINARIES) · [Português](hi-BINARIES) · [Русский](hi-BINARIES) · [Svenska](hi-BINARIES) · [ไทย](hi-BINARIES) · [Türkçe](hi-BINARIES) · [Українська](hi-BINARIES) · [Tiếng Việt](hi-BINARIES) · [中文](hi-BINARIES)
-
----
 
 # बंडल की गई बाइनरी: उद्गम और ऑडिट
 

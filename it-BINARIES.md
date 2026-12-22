@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](it-BINARIES) · [العربية](it-BINARIES) · [Čeština](it-BINARIES) · [Deutsch](it-BINARIES) · [Español](it-BINARIES) · [فارسی](it-BINARIES) · [Français](it-BINARIES) · [हिन्दी](it-BINARIES) · [Bahasa Indonesia](it-BINARIES) · Italiano · [日本語](it-BINARIES) · [한국어](it-BINARIES) · [Nederlands](it-BINARIES) · [Polski](it-BINARIES) · [Português](it-BINARIES) · [Русский](it-BINARIES) · [Svenska](it-BINARIES) · [ไทย](it-BINARIES) · [Türkçe](it-BINARIES) · [Українська](it-BINARIES) · [Tiếng Việt](it-BINARIES) · [中文](it-BINARIES)
-
----
 
 # Binari inclusi: provenienza e audit
 

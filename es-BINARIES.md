@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](es-BINARIES) · [العربية](es-BINARIES) · [Čeština](es-BINARIES) · [Deutsch](es-BINARIES) · Español · [فارسی](es-BINARIES) · [Français](es-BINARIES) · [हिन्दी](es-BINARIES) · [Bahasa Indonesia](es-BINARIES) · [Italiano](es-BINARIES) · [日本語](es-BINARIES) · [한국어](es-BINARIES) · [Nederlands](es-BINARIES) · [Polski](es-BINARIES) · [Português](es-BINARIES) · [Русский](es-BINARIES) · [Svenska](es-BINARIES) · [ไทย](es-BINARIES) · [Türkçe](es-BINARIES) · [Українська](es-BINARIES) · [Tiếng Việt](es-BINARIES) · [中文](es-BINARIES)
-
----
 
 # Binarios incluidos: procedencia y auditoría
 

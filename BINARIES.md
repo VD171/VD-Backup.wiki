@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** English · [العربية](BINARIES) · [Čeština](BINARIES) · [Deutsch](BINARIES) · [Español](BINARIES) · [فارسی](BINARIES) · [Français](BINARIES) · [हिन्दी](BINARIES) · [Bahasa Indonesia](BINARIES) · [Italiano](BINARIES) · [日本語](BINARIES) · [한국어](BINARIES) · [Nederlands](BINARIES) · [Polski](BINARIES) · [Português](BINARIES) · [Русский](BINARIES) · [Svenska](BINARIES) · [ไทย](BINARIES) · [Türkçe](BINARIES) · [Українська](BINARIES) · [Tiếng Việt](BINARIES) · [中文](BINARIES)
-
----
 
 # Bundled binaries: provenance and auditing
 

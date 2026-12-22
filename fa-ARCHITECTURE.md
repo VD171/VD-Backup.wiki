@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-ARCHITECTURE) · [العربية](fa-ARCHITECTURE) · [Čeština](fa-ARCHITECTURE) · [Deutsch](fa-ARCHITECTURE) · [Español](fa-ARCHITECTURE) · فارسی · [Français](fa-ARCHITECTURE) · [हिन्दी](fa-ARCHITECTURE) · [Bahasa Indonesia](fa-ARCHITECTURE) · [Italiano](fa-ARCHITECTURE) · [日本語](fa-ARCHITECTURE) · [한국어](fa-ARCHITECTURE) · [Nederlands](fa-ARCHITECTURE) · [Polski](fa-ARCHITECTURE) · [Português](fa-ARCHITECTURE) · [Русский](fa-ARCHITECTURE) · [Svenska](fa-ARCHITECTURE) · [ไทย](fa-ARCHITECTURE) · [Türkçe](fa-ARCHITECTURE) · [Українська](fa-ARCHITECTURE) · [Tiếng Việt](fa-ARCHITECTURE) · [中文](fa-ARCHITECTURE)
-
----
 
 # معماری
 

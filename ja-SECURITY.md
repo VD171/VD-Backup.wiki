@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-SECURITY) · [العربية](ja-SECURITY) · [Čeština](ja-SECURITY) · [Deutsch](ja-SECURITY) · [Español](ja-SECURITY) · [فارسی](ja-SECURITY) · [Français](ja-SECURITY) · [हिन्दी](ja-SECURITY) · [Bahasa Indonesia](ja-SECURITY) · [Italiano](ja-SECURITY) · 日本語 · [한국어](ja-SECURITY) · [Nederlands](ja-SECURITY) · [Polski](ja-SECURITY) · [Português](ja-SECURITY) · [Русский](ja-SECURITY) · [Svenska](ja-SECURITY) · [ไทย](ja-SECURITY) · [Türkçe](ja-SECURITY) · [Українська](ja-SECURITY) · [Tiếng Việt](ja-SECURITY) · [中文](ja-SECURITY)
-
----
 
 # セキュリティポリシー
 

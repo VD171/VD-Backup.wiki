@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-SECURITY) · [العربية](hi-SECURITY) · [Čeština](hi-SECURITY) · [Deutsch](hi-SECURITY) · [Español](hi-SECURITY) · [فارسی](hi-SECURITY) · [Français](hi-SECURITY) · हिन्दी · [Bahasa Indonesia](hi-SECURITY) · [Italiano](hi-SECURITY) · [日本語](hi-SECURITY) · [한국어](hi-SECURITY) · [Nederlands](hi-SECURITY) · [Polski](hi-SECURITY) · [Português](hi-SECURITY) · [Русский](hi-SECURITY) · [Svenska](hi-SECURITY) · [ไทย](hi-SECURITY) · [Türkçe](hi-SECURITY) · [Українська](hi-SECURITY) · [Tiếng Việt](hi-SECURITY) · [中文](hi-SECURITY)
-
----
 
 # सुरक्षा नीति
 

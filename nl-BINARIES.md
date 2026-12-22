@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-BINARIES) · [العربية](nl-BINARIES) · [Čeština](nl-BINARIES) · [Deutsch](nl-BINARIES) · [Español](nl-BINARIES) · [فارسی](nl-BINARIES) · [Français](nl-BINARIES) · [हिन्दी](nl-BINARIES) · [Bahasa Indonesia](nl-BINARIES) · [Italiano](nl-BINARIES) · [日本語](nl-BINARIES) · [한국어](nl-BINARIES) · Nederlands · [Polski](nl-BINARIES) · [Português](nl-BINARIES) · [Русский](nl-BINARIES) · [Svenska](nl-BINARIES) · [ไทย](nl-BINARIES) · [Türkçe](nl-BINARIES) · [Українська](nl-BINARIES) · [Tiếng Việt](nl-BINARIES) · [中文](nl-BINARIES)
-
----
 
 # Meegeleverde binaries: herkomst en audit
 

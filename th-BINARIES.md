@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](th-BINARIES) · [العربية](th-BINARIES) · [Čeština](th-BINARIES) · [Deutsch](th-BINARIES) · [Español](th-BINARIES) · [فارسی](th-BINARIES) · [Français](th-BINARIES) · [हिन्दी](th-BINARIES) · [Bahasa Indonesia](th-BINARIES) · [Italiano](th-BINARIES) · [日本語](th-BINARIES) · [한국어](th-BINARIES) · [Nederlands](th-BINARIES) · [Polski](th-BINARIES) · [Português](th-BINARIES) · [Русский](th-BINARIES) · [Svenska](th-BINARIES) · ไทย · [Türkçe](th-BINARIES) · [Українська](th-BINARIES) · [Tiếng Việt](th-BINARIES) · [中文](th-BINARIES)
-
----
 
 # ไบนารีที่มาพร้อม: ที่มาและการตรวจสอบ
 

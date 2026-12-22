@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-RECOVERY) · [العربية](ko-RECOVERY) · [Čeština](ko-RECOVERY) · [Deutsch](ko-RECOVERY) · [Español](ko-RECOVERY) · [فارسی](ko-RECOVERY) · [Français](ko-RECOVERY) · [हिन्दी](ko-RECOVERY) · [Bahasa Indonesia](ko-RECOVERY) · [Italiano](ko-RECOVERY) · [日本語](ko-RECOVERY) · 한국어 · [Nederlands](ko-RECOVERY) · [Polski](ko-RECOVERY) · [Português](ko-RECOVERY) · [Русский](ko-RECOVERY) · [Svenska](ko-RECOVERY) · [ไทย](ko-RECOVERY) · [Türkçe](ko-RECOVERY) · [Українська](ko-RECOVERY) · [Tiếng Việt](ko-RECOVERY) · [中文](ko-RECOVERY)
-
----
 
 # VDBackup, PC에서 백업 복구하기 (Windows / macOS / Linux)
 

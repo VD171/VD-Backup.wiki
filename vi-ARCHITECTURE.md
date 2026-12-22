@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-ARCHITECTURE) · [العربية](vi-ARCHITECTURE) · [Čeština](vi-ARCHITECTURE) · [Deutsch](vi-ARCHITECTURE) · [Español](vi-ARCHITECTURE) · [فارسی](vi-ARCHITECTURE) · [Français](vi-ARCHITECTURE) · [हिन्दी](vi-ARCHITECTURE) · [Bahasa Indonesia](vi-ARCHITECTURE) · [Italiano](vi-ARCHITECTURE) · [日本語](vi-ARCHITECTURE) · [한국어](vi-ARCHITECTURE) · [Nederlands](vi-ARCHITECTURE) · [Polski](vi-ARCHITECTURE) · [Português](vi-ARCHITECTURE) · [Русский](vi-ARCHITECTURE) · [Svenska](vi-ARCHITECTURE) · [ไทย](vi-ARCHITECTURE) · [Türkçe](vi-ARCHITECTURE) · [Українська](vi-ARCHITECTURE) · Tiếng Việt · [中文](vi-ARCHITECTURE)
-
----
 
 # Kiến trúc
 

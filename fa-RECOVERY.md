@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-RECOVERY) · [العربية](fa-RECOVERY) · [Čeština](fa-RECOVERY) · [Deutsch](fa-RECOVERY) · [Español](fa-RECOVERY) · فارسی · [Français](fa-RECOVERY) · [हिन्दी](fa-RECOVERY) · [Bahasa Indonesia](fa-RECOVERY) · [Italiano](fa-RECOVERY) · [日本語](fa-RECOVERY) · [한국어](fa-RECOVERY) · [Nederlands](fa-RECOVERY) · [Polski](fa-RECOVERY) · [Português](fa-RECOVERY) · [Русский](fa-RECOVERY) · [Svenska](fa-RECOVERY) · [ไทย](fa-RECOVERY) · [Türkçe](fa-RECOVERY) · [Українська](fa-RECOVERY) · [Tiếng Việt](fa-RECOVERY) · [中文](fa-RECOVERY)
-
----
 
 # VDBackup, بازیابی یک بکاپ روی یک کامپیوتر (ویندوز / مک‌او‌اس / لینوکس)
 

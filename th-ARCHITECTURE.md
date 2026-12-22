@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](th-ARCHITECTURE) · [العربية](th-ARCHITECTURE) · [Čeština](th-ARCHITECTURE) · [Deutsch](th-ARCHITECTURE) · [Español](th-ARCHITECTURE) · [فارسی](th-ARCHITECTURE) · [Français](th-ARCHITECTURE) · [हिन्दी](th-ARCHITECTURE) · [Bahasa Indonesia](th-ARCHITECTURE) · [Italiano](th-ARCHITECTURE) · [日本語](th-ARCHITECTURE) · [한국어](th-ARCHITECTURE) · [Nederlands](th-ARCHITECTURE) · [Polski](th-ARCHITECTURE) · [Português](th-ARCHITECTURE) · [Русский](th-ARCHITECTURE) · [Svenska](th-ARCHITECTURE) · ไทย · [Türkçe](th-ARCHITECTURE) · [Українська](th-ARCHITECTURE) · [Tiếng Việt](th-ARCHITECTURE) · [中文](th-ARCHITECTURE)
-
----
 
 # สถาปัตยกรรม
 

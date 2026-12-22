@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-ARCHITECTURE) · [العربية](hi-ARCHITECTURE) · [Čeština](hi-ARCHITECTURE) · [Deutsch](hi-ARCHITECTURE) · [Español](hi-ARCHITECTURE) · [فارسی](hi-ARCHITECTURE) · [Français](hi-ARCHITECTURE) · हिन्दी · [Bahasa Indonesia](hi-ARCHITECTURE) · [Italiano](hi-ARCHITECTURE) · [日本語](hi-ARCHITECTURE) · [한국어](hi-ARCHITECTURE) · [Nederlands](hi-ARCHITECTURE) · [Polski](hi-ARCHITECTURE) · [Português](hi-ARCHITECTURE) · [Русский](hi-ARCHITECTURE) · [Svenska](hi-ARCHITECTURE) · [ไทย](hi-ARCHITECTURE) · [Türkçe](hi-ARCHITECTURE) · [Українська](hi-ARCHITECTURE) · [Tiếng Việt](hi-ARCHITECTURE) · [中文](hi-ARCHITECTURE)
-
----
 
 # आर्किटेक्चर
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-ARCHITECTURE) · [العربية](cs-ARCHITECTURE) · Čeština · [Deutsch](cs-ARCHITECTURE) · [Español](cs-ARCHITECTURE) · [فارسی](cs-ARCHITECTURE) · [Français](cs-ARCHITECTURE) · [हिन्दी](cs-ARCHITECTURE) · [Bahasa Indonesia](cs-ARCHITECTURE) · [Italiano](cs-ARCHITECTURE) · [日本語](cs-ARCHITECTURE) · [한국어](cs-ARCHITECTURE) · [Nederlands](cs-ARCHITECTURE) · [Polski](cs-ARCHITECTURE) · [Português](cs-ARCHITECTURE) · [Русский](cs-ARCHITECTURE) · [Svenska](cs-ARCHITECTURE) · [ไทย](cs-ARCHITECTURE) · [Türkçe](cs-ARCHITECTURE) · [Українська](cs-ARCHITECTURE) · [Tiếng Việt](cs-ARCHITECTURE) · [中文](cs-ARCHITECTURE)
-
----
 
 # Architektura
 
@@ -104,7 +101,7 @@ veřejného vydání dále je příslib níže absolutní:
   tvaru manifestu.
 - **Zapečetěná metadata při šifrování.** Když jsou data šifrovaná, je úplný manifest
   šifrován heslovou frází v `manifest.full.age`, takže záloha neuniká žádná metadata
-  (oprávnění, název aplikace, velikosti, seznam souborů) nikomu, kdo má jen soubory;
+  (oprávnění, název aplikace, velikosti, seznam souborů) nikomu, kdo má jen soubory,
   `manifest.json` zůstává jako malý necitlivý ukazatel, takže každá cesta typu "zde je
   uložena záloha" stále funguje. Drobný výpisový stub je uchováván dvakrát, šifrovaný
   klíčem zařízení (WebUI vypisuje rychle bez heslové fráze) a heslovou frází (záloha

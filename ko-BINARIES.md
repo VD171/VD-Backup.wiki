@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-BINARIES) · [العربية](ko-BINARIES) · [Čeština](ko-BINARIES) · [Deutsch](ko-BINARIES) · [Español](ko-BINARIES) · [فارسی](ko-BINARIES) · [Français](ko-BINARIES) · [हिन्दी](ko-BINARIES) · [Bahasa Indonesia](ko-BINARIES) · [Italiano](ko-BINARIES) · [日本語](ko-BINARIES) · 한국어 · [Nederlands](ko-BINARIES) · [Polski](ko-BINARIES) · [Português](ko-BINARIES) · [Русский](ko-BINARIES) · [Svenska](ko-BINARIES) · [ไทย](ko-BINARIES) · [Türkçe](ko-BINARIES) · [Українська](ko-BINARIES) · [Tiếng Việt](ko-BINARIES) · [中文](ko-BINARIES)
-
----
 
 # 번들 바이너리: 출처와 감사
 

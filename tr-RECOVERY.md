@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-RECOVERY) · [العربية](tr-RECOVERY) · [Čeština](tr-RECOVERY) · [Deutsch](tr-RECOVERY) · [Español](tr-RECOVERY) · [فارسی](tr-RECOVERY) · [Français](tr-RECOVERY) · [हिन्दी](tr-RECOVERY) · [Bahasa Indonesia](tr-RECOVERY) · [Italiano](tr-RECOVERY) · [日本語](tr-RECOVERY) · [한국어](tr-RECOVERY) · [Nederlands](tr-RECOVERY) · [Polski](tr-RECOVERY) · [Português](tr-RECOVERY) · [Русский](tr-RECOVERY) · [Svenska](tr-RECOVERY) · [ไทย](tr-RECOVERY) · Türkçe · [Українська](tr-RECOVERY) · [Tiếng Việt](tr-RECOVERY) · [中文](tr-RECOVERY)
-
----
 
 # VDBackup, bir yedeği bir PC'de kurtarma (Windows / macOS / Linux)
 

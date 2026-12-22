@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-FILE-STRUCTURE) · [العربية](nl-FILE-STRUCTURE) · [Čeština](nl-FILE-STRUCTURE) · [Deutsch](nl-FILE-STRUCTURE) · [Español](nl-FILE-STRUCTURE) · [فارسی](nl-FILE-STRUCTURE) · [Français](nl-FILE-STRUCTURE) · [हिन्दी](nl-FILE-STRUCTURE) · [Bahasa Indonesia](nl-FILE-STRUCTURE) · [Italiano](nl-FILE-STRUCTURE) · [日本語](nl-FILE-STRUCTURE) · [한국어](nl-FILE-STRUCTURE) · Nederlands · [Polski](nl-FILE-STRUCTURE) · [Português](nl-FILE-STRUCTURE) · [Русский](nl-FILE-STRUCTURE) · [Svenska](nl-FILE-STRUCTURE) · [ไทย](nl-FILE-STRUCTURE) · [Türkçe](nl-FILE-STRUCTURE) · [Українська](nl-FILE-STRUCTURE) · [Tiếng Việt](nl-FILE-STRUCTURE) · [中文](nl-FILE-STRUCTURE)
-
----
 
 # Bestandsstructuur
 

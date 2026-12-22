@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-FILE-STRUCTURE) · [العربية](vi-FILE-STRUCTURE) · [Čeština](vi-FILE-STRUCTURE) · [Deutsch](vi-FILE-STRUCTURE) · [Español](vi-FILE-STRUCTURE) · [فارسی](vi-FILE-STRUCTURE) · [Français](vi-FILE-STRUCTURE) · [हिन्दी](vi-FILE-STRUCTURE) · [Bahasa Indonesia](vi-FILE-STRUCTURE) · [Italiano](vi-FILE-STRUCTURE) · [日本語](vi-FILE-STRUCTURE) · [한국어](vi-FILE-STRUCTURE) · [Nederlands](vi-FILE-STRUCTURE) · [Polski](vi-FILE-STRUCTURE) · [Português](vi-FILE-STRUCTURE) · [Русский](vi-FILE-STRUCTURE) · [Svenska](vi-FILE-STRUCTURE) · [ไทย](vi-FILE-STRUCTURE) · [Türkçe](vi-FILE-STRUCTURE) · [Українська](vi-FILE-STRUCTURE) · Tiếng Việt · [中文](vi-FILE-STRUCTURE)
-
----
 
 # Cấu trúc tập tin
 

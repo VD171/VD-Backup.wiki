@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-CODE_OF_CONDUCT) · [العربية](ko-CODE_OF_CONDUCT) · [Čeština](ko-CODE_OF_CONDUCT) · [Deutsch](ko-CODE_OF_CONDUCT) · [Español](ko-CODE_OF_CONDUCT) · [فارسی](ko-CODE_OF_CONDUCT) · [Français](ko-CODE_OF_CONDUCT) · [हिन्दी](ko-CODE_OF_CONDUCT) · [Bahasa Indonesia](ko-CODE_OF_CONDUCT) · [Italiano](ko-CODE_OF_CONDUCT) · [日本語](ko-CODE_OF_CONDUCT) · 한국어 · [Nederlands](ko-CODE_OF_CONDUCT) · [Polski](ko-CODE_OF_CONDUCT) · [Português](ko-CODE_OF_CONDUCT) · [Русский](ko-CODE_OF_CONDUCT) · [Svenska](ko-CODE_OF_CONDUCT) · [ไทย](ko-CODE_OF_CONDUCT) · [Türkçe](ko-CODE_OF_CONDUCT) · [Українська](ko-CODE_OF_CONDUCT) · [Tiếng Việt](ko-CODE_OF_CONDUCT) · [中文](ko-CODE_OF_CONDUCT)
-
----
 
 # 행동 강령
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-ARCHITECTURE) · العربية · [Čeština](ar-ARCHITECTURE) · [Deutsch](ar-ARCHITECTURE) · [Español](ar-ARCHITECTURE) · [فارسی](ar-ARCHITECTURE) · [Français](ar-ARCHITECTURE) · [हिन्दी](ar-ARCHITECTURE) · [Bahasa Indonesia](ar-ARCHITECTURE) · [Italiano](ar-ARCHITECTURE) · [日本語](ar-ARCHITECTURE) · [한국어](ar-ARCHITECTURE) · [Nederlands](ar-ARCHITECTURE) · [Polski](ar-ARCHITECTURE) · [Português](ar-ARCHITECTURE) · [Русский](ar-ARCHITECTURE) · [Svenska](ar-ARCHITECTURE) · [ไทย](ar-ARCHITECTURE) · [Türkçe](ar-ARCHITECTURE) · [Українська](ar-ARCHITECTURE) · [Tiếng Việt](ar-ARCHITECTURE) · [中文](ar-ARCHITECTURE)
-
----
 
 # البنية
 

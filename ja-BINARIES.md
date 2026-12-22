@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-BINARIES) · [العربية](ja-BINARIES) · [Čeština](ja-BINARIES) · [Deutsch](ja-BINARIES) · [Español](ja-BINARIES) · [فارسی](ja-BINARIES) · [Français](ja-BINARIES) · [हिन्दी](ja-BINARIES) · [Bahasa Indonesia](ja-BINARIES) · [Italiano](ja-BINARIES) · 日本語 · [한국어](ja-BINARIES) · [Nederlands](ja-BINARIES) · [Polski](ja-BINARIES) · [Português](ja-BINARIES) · [Русский](ja-BINARIES) · [Svenska](ja-BINARIES) · [ไทย](ja-BINARIES) · [Türkçe](ja-BINARIES) · [Українська](ja-BINARIES) · [Tiếng Việt](ja-BINARIES) · [中文](ja-BINARIES)
-
----
 
 # 同梱バイナリ: 来歴と監査
 

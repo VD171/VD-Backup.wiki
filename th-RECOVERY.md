@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](th-RECOVERY) · [العربية](th-RECOVERY) · [Čeština](th-RECOVERY) · [Deutsch](th-RECOVERY) · [Español](th-RECOVERY) · [فارسی](th-RECOVERY) · [Français](th-RECOVERY) · [हिन्दी](th-RECOVERY) · [Bahasa Indonesia](th-RECOVERY) · [Italiano](th-RECOVERY) · [日本語](th-RECOVERY) · [한국어](th-RECOVERY) · [Nederlands](th-RECOVERY) · [Polski](th-RECOVERY) · [Português](th-RECOVERY) · [Русский](th-RECOVERY) · [Svenska](th-RECOVERY) · ไทย · [Türkçe](th-RECOVERY) · [Українська](th-RECOVERY) · [Tiếng Việt](th-RECOVERY) · [中文](th-RECOVERY)
-
----
 
 # VDBackup, การกู้คืน backup บน PC (Windows / macOS / Linux)
 

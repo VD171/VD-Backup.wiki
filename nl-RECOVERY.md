@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-RECOVERY) · [العربية](nl-RECOVERY) · [Čeština](nl-RECOVERY) · [Deutsch](nl-RECOVERY) · [Español](nl-RECOVERY) · [فارسی](nl-RECOVERY) · [Français](nl-RECOVERY) · [हिन्दी](nl-RECOVERY) · [Bahasa Indonesia](nl-RECOVERY) · [Italiano](nl-RECOVERY) · [日本語](nl-RECOVERY) · [한국어](nl-RECOVERY) · Nederlands · [Polski](nl-RECOVERY) · [Português](nl-RECOVERY) · [Русский](nl-RECOVERY) · [Svenska](nl-RECOVERY) · [ไทย](nl-RECOVERY) · [Türkçe](nl-RECOVERY) · [Українська](nl-RECOVERY) · [Tiếng Việt](nl-RECOVERY) · [中文](nl-RECOVERY)
-
----
 
 # VDBackup, een backup herstellen op een pc (Windows / macOS / Linux)
 

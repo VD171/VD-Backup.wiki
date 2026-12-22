@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-SECURITY) · [العربية](zh-SECURITY) · [Čeština](zh-SECURITY) · [Deutsch](zh-SECURITY) · [Español](zh-SECURITY) · [فارسی](zh-SECURITY) · [Français](zh-SECURITY) · [हिन्दी](zh-SECURITY) · [Bahasa Indonesia](zh-SECURITY) · [Italiano](zh-SECURITY) · [日本語](zh-SECURITY) · [한국어](zh-SECURITY) · [Nederlands](zh-SECURITY) · [Polski](zh-SECURITY) · [Português](zh-SECURITY) · [Русский](zh-SECURITY) · [Svenska](zh-SECURITY) · [ไทย](zh-SECURITY) · [Türkçe](zh-SECURITY) · [Українська](zh-SECURITY) · [Tiếng Việt](zh-SECURITY) · 中文
-
----
 
 # 安全策略
 

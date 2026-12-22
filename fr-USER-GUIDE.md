@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fr-USER-GUIDE) · [العربية](fr-USER-GUIDE) · [Čeština](fr-USER-GUIDE) · [Deutsch](fr-USER-GUIDE) · [Español](fr-USER-GUIDE) · [فارسی](fr-USER-GUIDE) · Français · [हिन्दी](fr-USER-GUIDE) · [Bahasa Indonesia](fr-USER-GUIDE) · [Italiano](fr-USER-GUIDE) · [日本語](fr-USER-GUIDE) · [한국어](fr-USER-GUIDE) · [Nederlands](fr-USER-GUIDE) · [Polski](fr-USER-GUIDE) · [Português](fr-USER-GUIDE) · [Русский](fr-USER-GUIDE) · [Svenska](fr-USER-GUIDE) · [ไทย](fr-USER-GUIDE) · [Türkçe](fr-USER-GUIDE) · [Українська](fr-USER-GUIDE) · [Tiếng Việt](fr-USER-GUIDE) · [中文](fr-USER-GUIDE)
-
----
 
 # Guide utilisateur de VDBackup
 
@@ -387,7 +384,7 @@ Certaines apps gardent leurs données les plus sensibles, connexions, jetons, cl
 
 VDBackup détecte ces apps (il reconnaît AndroidX EncryptedSharedPreferences, flutter_secure_storage et toute app qui possède une clé KeyStore) et marque la sauvegarde d'un badge **KeyStore secrets** dans les détails de la sauvegarde. Quand vous restaurez une telle sauvegarde, tout est réécrit, mais ces secrets précis peuvent ne pas se déchiffrer sur l'installation restaurée, donc **vous devrez peut-être vous reconnecter à l'app**. C'est une limite du KeyStore d'Android, pas un échec de sauvegarde.
 
-La clé est perdue pour de bon dans deux cas : si l'app est **réinstallée**, ou si le **backend KeyStore change**. Sur un appareil rooté, le backend peut être un module comme TEESimulator, TrickyStore ou OhMyKeymint ; **passer de l'un à l'autre invalide toute clé créée sous le précédent**, ce qui déconnecte toute app ayant des secrets adossés à KeyStore, pas seulement celle que vous avez restaurée. Si cela s'est produit depuis la sauvegarde, la restauration le dit clairement. Pour garder ces connexions à travers un effacement ou un changement de ROM, **fixez un backend et n'en changez pas**, et sauvegardez la configuration propre du backend et les clés qu'il génère en même temps que le keystore de l'appareil.
+La clé est perdue pour de bon dans deux cas : si l'app est **réinstallée**, ou si le **backend KeyStore change**. Sur un appareil rooté, le backend peut être un module comme TEESimulator, TrickyStore ou OhMyKeymint. **Passer de l'un à l'autre invalide toute clé créée sous le précédent**, ce qui déconnecte toute app ayant des secrets adossés à KeyStore, pas seulement celle que vous avez restaurée. Si cela s'est produit depuis la sauvegarde, la restauration le dit clairement. Pour garder ces connexions à travers un effacement ou un changement de ROM, **fixez un backend et n'en changez pas**, et sauvegardez la configuration propre du backend et les clés qu'il génère en même temps que le keystore de l'appareil.
 
 ### 5.10 Coffre KeyStore (avancé)
 
@@ -401,7 +398,7 @@ KeyStore**, dans la section avancée avec /data/adb.
   propre crypto du backend actif. Comme c'est du matériel de clé brut, le coffre est **toujours chiffré** avec
   une phrase secrète que vous choisissez. Le panneau montre le **backend actif** pour que vous sachiez de quoi
   dépend le coffre.
-- **Restaurer le coffre.** Cela ne fonctionne que sur le **même backend** sous lequel le coffre a été fait ; si
+- **Restaurer le coffre.** Cela ne fonctionne que sur le **même backend** sous lequel le coffre a été fait. Si
   le backend a changé, VDBackup refuse et vous le dit, parce que les clés ne se déchiffreraient plus. La
   restauration **s'applique au prochain redémarrage** (elle est échangée avant que le système ouvre le keystore,
   de sorte que la base de données en direct n'est jamais écrasée en dessous), et le keystore actuel est
@@ -410,7 +407,7 @@ KeyStore**, dans la section avancée avec /data/adb.
   conserve un petit anneau d'**instantanés de bon état connu** du keystore, pris automatiquement au démarrage
   (un nouveau seulement quand il a changé). Si une erreur en dehors de VDBackup, comme changer le backend
   KeyMint, déconnecte vos apps, restaurez la sauvegarde d'**avant** l'erreur, par date. Désactivez ceci dans les
-  Réglages si vous préférez ; c'est léger (dédupliqué, keep-last-N).
+  Réglages si vous préférez. C'est léger (dédupliqué, keep-last-N).
 
 C'est la même doctrine de sécurité que VDBackup applique déjà aux autres fichiers système sensibles qu'il
 modifie : une copie de sauvegarde exacte à l'octet de `settings_ssaid.xml` et de `packages.xml` est écrite
@@ -485,7 +482,7 @@ Par défaut, les sauvegardes sont écrites dans le stockage **local** sous le r�
 module. Vous pouvez aussi ajouter des destinations distantes dans l'onglet **Destinations**. Pour une
 destination locale, **Parcourir** ouvre un sélecteur de dossier afin que vous puissiez choisir un
 sous-dossier au lieu de taper le chemin. Le sélecteur affiche un raccourci vers chaque volume de stockage,
-de sorte que vous pouvez sauvegarder sur le stockage interne ou sur une **carte SD ou clé USB** amovible ;
+de sorte que vous pouvez sauvegarder sur le stockage interne ou sur une **carte SD ou clé USB** amovible,
 les destinations qui ne resteraient pas chiffrées au repos (chemins système tels que `/data/adb`) sont refusées. Pour une destination **distante** (un cloud
 ou un remote rclone), le champ optionnel **path** est un sous-dossier sur le remote où conserver les
 sauvegardes, par exemple `Backups/Phone`, au lieu de sa racine. Laissez-le vide pour utiliser la

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pl-BINARIES) · [العربية](pl-BINARIES) · [Čeština](pl-BINARIES) · [Deutsch](pl-BINARIES) · [Español](pl-BINARIES) · [فارسی](pl-BINARIES) · [Français](pl-BINARIES) · [हिन्दी](pl-BINARIES) · [Bahasa Indonesia](pl-BINARIES) · [Italiano](pl-BINARIES) · [日本語](pl-BINARIES) · [한국어](pl-BINARIES) · [Nederlands](pl-BINARIES) · Polski · [Português](pl-BINARIES) · [Русский](pl-BINARIES) · [Svenska](pl-BINARIES) · [ไทย](pl-BINARIES) · [Türkçe](pl-BINARIES) · [Українська](pl-BINARIES) · [Tiếng Việt](pl-BINARIES) · [中文](pl-BINARIES)
-
----
 
 # Dołączone pliki binarne: pochodzenie i audyt
 

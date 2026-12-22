@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-SECURITY) · [العربية](cs-SECURITY) · Čeština · [Deutsch](cs-SECURITY) · [Español](cs-SECURITY) · [فارسی](cs-SECURITY) · [Français](cs-SECURITY) · [हिन्दी](cs-SECURITY) · [Bahasa Indonesia](cs-SECURITY) · [Italiano](cs-SECURITY) · [日本語](cs-SECURITY) · [한국어](cs-SECURITY) · [Nederlands](cs-SECURITY) · [Polski](cs-SECURITY) · [Português](cs-SECURITY) · [Русский](cs-SECURITY) · [Svenska](cs-SECURITY) · [ไทย](cs-SECURITY) · [Türkçe](cs-SECURITY) · [Українська](cs-SECURITY) · [Tiếng Việt](cs-SECURITY) · [中文](cs-SECURITY)
-
----
 
 # Bezpečnostní zásady
 

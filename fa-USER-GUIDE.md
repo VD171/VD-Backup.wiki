@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-USER-GUIDE) · [العربية](fa-USER-GUIDE) · [Čeština](fa-USER-GUIDE) · [Deutsch](fa-USER-GUIDE) · [Español](fa-USER-GUIDE) · فارسی · [Français](fa-USER-GUIDE) · [हिन्दी](fa-USER-GUIDE) · [Bahasa Indonesia](fa-USER-GUIDE) · [Italiano](fa-USER-GUIDE) · [日本語](fa-USER-GUIDE) · [한국어](fa-USER-GUIDE) · [Nederlands](fa-USER-GUIDE) · [Polski](fa-USER-GUIDE) · [Português](fa-USER-GUIDE) · [Русский](fa-USER-GUIDE) · [Svenska](fa-USER-GUIDE) · [ไทย](fa-USER-GUIDE) · [Türkçe](fa-USER-GUIDE) · [Українська](fa-USER-GUIDE) · [Tiếng Việt](fa-USER-GUIDE) · [中文](fa-USER-GUIDE)
-
----
 
 # راهنمای کاربر VDBackup
 

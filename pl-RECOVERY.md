@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pl-RECOVERY) · [العربية](pl-RECOVERY) · [Čeština](pl-RECOVERY) · [Deutsch](pl-RECOVERY) · [Español](pl-RECOVERY) · [فارسی](pl-RECOVERY) · [Français](pl-RECOVERY) · [हिन्दी](pl-RECOVERY) · [Bahasa Indonesia](pl-RECOVERY) · [Italiano](pl-RECOVERY) · [日本語](pl-RECOVERY) · [한국어](pl-RECOVERY) · [Nederlands](pl-RECOVERY) · Polski · [Português](pl-RECOVERY) · [Русский](pl-RECOVERY) · [Svenska](pl-RECOVERY) · [ไทย](pl-RECOVERY) · [Türkçe](pl-RECOVERY) · [Українська](pl-RECOVERY) · [Tiếng Việt](pl-RECOVERY) · [中文](pl-RECOVERY)
-
----
 
 # VDBackup, odzyskiwanie kopii zapasowej na komputerze (Windows / macOS / Linux)
 

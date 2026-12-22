@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-RECOVERY) · [العربية](vi-RECOVERY) · [Čeština](vi-RECOVERY) · [Deutsch](vi-RECOVERY) · [Español](vi-RECOVERY) · [فارسی](vi-RECOVERY) · [Français](vi-RECOVERY) · [हिन्दी](vi-RECOVERY) · [Bahasa Indonesia](vi-RECOVERY) · [Italiano](vi-RECOVERY) · [日本語](vi-RECOVERY) · [한국어](vi-RECOVERY) · [Nederlands](vi-RECOVERY) · [Polski](vi-RECOVERY) · [Português](vi-RECOVERY) · [Русский](vi-RECOVERY) · [Svenska](vi-RECOVERY) · [ไทย](vi-RECOVERY) · [Türkçe](vi-RECOVERY) · [Українська](vi-RECOVERY) · Tiếng Việt · [中文](vi-RECOVERY)
-
----
 
 # VDBackup, khôi phục một bản backup trên PC (Windows / macOS / Linux)
 

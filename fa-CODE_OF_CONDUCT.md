@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-CODE_OF_CONDUCT) · [العربية](fa-CODE_OF_CONDUCT) · [Čeština](fa-CODE_OF_CONDUCT) · [Deutsch](fa-CODE_OF_CONDUCT) · [Español](fa-CODE_OF_CONDUCT) · فارسی · [Français](fa-CODE_OF_CONDUCT) · [हिन्दी](fa-CODE_OF_CONDUCT) · [Bahasa Indonesia](fa-CODE_OF_CONDUCT) · [Italiano](fa-CODE_OF_CONDUCT) · [日本語](fa-CODE_OF_CONDUCT) · [한국어](fa-CODE_OF_CONDUCT) · [Nederlands](fa-CODE_OF_CONDUCT) · [Polski](fa-CODE_OF_CONDUCT) · [Português](fa-CODE_OF_CONDUCT) · [Русский](fa-CODE_OF_CONDUCT) · [Svenska](fa-CODE_OF_CONDUCT) · [ไทย](fa-CODE_OF_CONDUCT) · [Türkçe](fa-CODE_OF_CONDUCT) · [Українська](fa-CODE_OF_CONDUCT) · [Tiếng Việt](fa-CODE_OF_CONDUCT) · [中文](fa-CODE_OF_CONDUCT)
-
----
 
 # منشور رفتار
 

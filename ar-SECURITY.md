@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-SECURITY) · العربية · [Čeština](ar-SECURITY) · [Deutsch](ar-SECURITY) · [Español](ar-SECURITY) · [فارسی](ar-SECURITY) · [Français](ar-SECURITY) · [हिन्दी](ar-SECURITY) · [Bahasa Indonesia](ar-SECURITY) · [Italiano](ar-SECURITY) · [日本語](ar-SECURITY) · [한국어](ar-SECURITY) · [Nederlands](ar-SECURITY) · [Polski](ar-SECURITY) · [Português](ar-SECURITY) · [Русский](ar-SECURITY) · [Svenska](ar-SECURITY) · [ไทย](ar-SECURITY) · [Türkçe](ar-SECURITY) · [Українська](ar-SECURITY) · [Tiếng Việt](ar-SECURITY) · [中文](ar-SECURITY)
-
----
 
 # سياسة الأمان
 

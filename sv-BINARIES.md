@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-BINARIES) · [العربية](sv-BINARIES) · [Čeština](sv-BINARIES) · [Deutsch](sv-BINARIES) · [Español](sv-BINARIES) · [فارسی](sv-BINARIES) · [Français](sv-BINARIES) · [हिन्दी](sv-BINARIES) · [Bahasa Indonesia](sv-BINARIES) · [Italiano](sv-BINARIES) · [日本語](sv-BINARIES) · [한국어](sv-BINARIES) · [Nederlands](sv-BINARIES) · [Polski](sv-BINARIES) · [Português](sv-BINARIES) · [Русский](sv-BINARIES) · Svenska · [ไทย](sv-BINARIES) · [Türkçe](sv-BINARIES) · [Українська](sv-BINARIES) · [Tiếng Việt](sv-BINARIES) · [中文](sv-BINARIES)
-
----
 
 # Medföljande binärer: ursprung och granskning
 

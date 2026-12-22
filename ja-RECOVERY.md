@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-RECOVERY) · [العربية](ja-RECOVERY) · [Čeština](ja-RECOVERY) · [Deutsch](ja-RECOVERY) · [Español](ja-RECOVERY) · [فارسی](ja-RECOVERY) · [Français](ja-RECOVERY) · [हिन्दी](ja-RECOVERY) · [Bahasa Indonesia](ja-RECOVERY) · [Italiano](ja-RECOVERY) · 日本語 · [한국어](ja-RECOVERY) · [Nederlands](ja-RECOVERY) · [Polski](ja-RECOVERY) · [Português](ja-RECOVERY) · [Русский](ja-RECOVERY) · [Svenska](ja-RECOVERY) · [ไทย](ja-RECOVERY) · [Türkçe](ja-RECOVERY) · [Українська](ja-RECOVERY) · [Tiếng Việt](ja-RECOVERY) · [中文](ja-RECOVERY)
-
----
 
 # VDBackup, PC でバックアップを復元する（Windows / macOS / Linux）
 

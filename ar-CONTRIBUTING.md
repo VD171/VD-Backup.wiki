@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-CONTRIBUTING) · العربية · [Čeština](ar-CONTRIBUTING) · [Deutsch](ar-CONTRIBUTING) · [Español](ar-CONTRIBUTING) · [فارسی](ar-CONTRIBUTING) · [Français](ar-CONTRIBUTING) · [हिन्दी](ar-CONTRIBUTING) · [Bahasa Indonesia](ar-CONTRIBUTING) · [Italiano](ar-CONTRIBUTING) · [日本語](ar-CONTRIBUTING) · [한국어](ar-CONTRIBUTING) · [Nederlands](ar-CONTRIBUTING) · [Polski](ar-CONTRIBUTING) · [Português](ar-CONTRIBUTING) · [Русский](ar-CONTRIBUTING) · [Svenska](ar-CONTRIBUTING) · [ไทย](ar-CONTRIBUTING) · [Türkçe](ar-CONTRIBUTING) · [Українська](ar-CONTRIBUTING) · [Tiếng Việt](ar-CONTRIBUTING) · [中文](ar-CONTRIBUTING)
-
----
 
 # المساهمة في VDBackup
 

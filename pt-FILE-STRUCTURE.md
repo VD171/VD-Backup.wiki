@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pt-FILE-STRUCTURE) · [العربية](pt-FILE-STRUCTURE) · [Čeština](pt-FILE-STRUCTURE) · [Deutsch](pt-FILE-STRUCTURE) · [Español](pt-FILE-STRUCTURE) · [فارسی](pt-FILE-STRUCTURE) · [Français](pt-FILE-STRUCTURE) · [हिन्दी](pt-FILE-STRUCTURE) · [Bahasa Indonesia](pt-FILE-STRUCTURE) · [Italiano](pt-FILE-STRUCTURE) · [日本語](pt-FILE-STRUCTURE) · [한국어](pt-FILE-STRUCTURE) · [Nederlands](pt-FILE-STRUCTURE) · [Polski](pt-FILE-STRUCTURE) · Português · [Русский](pt-FILE-STRUCTURE) · [Svenska](pt-FILE-STRUCTURE) · [ไทย](pt-FILE-STRUCTURE) · [Türkçe](pt-FILE-STRUCTURE) · [Українська](pt-FILE-STRUCTURE) · [Tiếng Việt](pt-FILE-STRUCTURE) · [中文](pt-FILE-STRUCTURE)
-
----
 
 # Estrutura de arquivos
 

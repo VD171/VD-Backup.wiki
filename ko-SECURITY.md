@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-SECURITY) · [العربية](ko-SECURITY) · [Čeština](ko-SECURITY) · [Deutsch](ko-SECURITY) · [Español](ko-SECURITY) · [فارسی](ko-SECURITY) · [Français](ko-SECURITY) · [हिन्दी](ko-SECURITY) · [Bahasa Indonesia](ko-SECURITY) · [Italiano](ko-SECURITY) · [日本語](ko-SECURITY) · 한국어 · [Nederlands](ko-SECURITY) · [Polski](ko-SECURITY) · [Português](ko-SECURITY) · [Русский](ko-SECURITY) · [Svenska](ko-SECURITY) · [ไทย](ko-SECURITY) · [Türkçe](ko-SECURITY) · [Українська](ko-SECURITY) · [Tiếng Việt](ko-SECURITY) · [中文](ko-SECURITY)
-
----
 
 # 보안 정책
 

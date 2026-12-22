@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](de-BINARIES) · [العربية](de-BINARIES) · [Čeština](de-BINARIES) · Deutsch · [Español](de-BINARIES) · [فارسی](de-BINARIES) · [Français](de-BINARIES) · [हिन्दी](de-BINARIES) · [Bahasa Indonesia](de-BINARIES) · [Italiano](de-BINARIES) · [日本語](de-BINARIES) · [한국어](de-BINARIES) · [Nederlands](de-BINARIES) · [Polski](de-BINARIES) · [Português](de-BINARIES) · [Русский](de-BINARIES) · [Svenska](de-BINARIES) · [ไทย](de-BINARIES) · [Türkçe](de-BINARIES) · [Українська](de-BINARIES) · [Tiếng Việt](de-BINARIES) · [中文](de-BINARIES)
-
----
 
 # Mitgelieferte Binärdateien: Herkunft und Prüfung
 

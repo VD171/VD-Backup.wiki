@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-BINARIES) · [العربية](vi-BINARIES) · [Čeština](vi-BINARIES) · [Deutsch](vi-BINARIES) · [Español](vi-BINARIES) · [فارسی](vi-BINARIES) · [Français](vi-BINARIES) · [हिन्दी](vi-BINARIES) · [Bahasa Indonesia](vi-BINARIES) · [Italiano](vi-BINARIES) · [日本語](vi-BINARIES) · [한국어](vi-BINARIES) · [Nederlands](vi-BINARIES) · [Polski](vi-BINARIES) · [Português](vi-BINARIES) · [Русский](vi-BINARIES) · [Svenska](vi-BINARIES) · [ไทย](vi-BINARIES) · [Türkçe](vi-BINARIES) · [Українська](vi-BINARIES) · Tiếng Việt · [中文](vi-BINARIES)
-
----
 
 # Tệp nhị phân đi kèm: nguồn gốc và kiểm toán
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-USER-GUIDE) · [العربية](cs-USER-GUIDE) · Čeština · [Deutsch](cs-USER-GUIDE) · [Español](cs-USER-GUIDE) · [فارسی](cs-USER-GUIDE) · [Français](cs-USER-GUIDE) · [हिन्दी](cs-USER-GUIDE) · [Bahasa Indonesia](cs-USER-GUIDE) · [Italiano](cs-USER-GUIDE) · [日本語](cs-USER-GUIDE) · [한국어](cs-USER-GUIDE) · [Nederlands](cs-USER-GUIDE) · [Polski](cs-USER-GUIDE) · [Português](cs-USER-GUIDE) · [Русский](cs-USER-GUIDE) · [Svenska](cs-USER-GUIDE) · [ไทย](cs-USER-GUIDE) · [Türkçe](cs-USER-GUIDE) · [Українська](cs-USER-GUIDE) · [Tiếng Việt](cs-USER-GUIDE) · [中文](cs-USER-GUIDE)
-
----
 
 # Uživatelský průvodce VDBackup
 
@@ -367,7 +364,7 @@ svou root sestavu přenesete přes vymazání nebo změnu ROM.
 - **Obnova udrží root funkční.** Každý soubor se zapisuje zpět s původním vlastníkem, skupinou, režimem
   a kontextem SELinux, po jednom souboru, přes živý strom (nikdy plošné vymazání), takže odlišné
   kontexty pod `/data/adb` zůstanou zachovány a váš root manažer stále nabootuje.
-- **Pokročilé.** Toto se dotýká rootového prostředí přímo. Obnova je destruktivní a žádá vás o potvrzení;
+- **Pokročilé.** Toto se dotýká rootového prostředí přímo. Obnova je destruktivní a žádá vás o potvrzení,
   výběrová obnova zapíše zpět jen cesty, které jste zvolili. Než cokoli přepíše, VDBackup pořídí
   snapshot pro rollback přesně těch cest, kterých se dotkne, uchovaný mimo `/data/adb`, takže obnovu
   lze vrátit zpět, a pokud takový snapshot nelze pořídit, obnova se zastaví, místo aby nevratně přepsala.
@@ -378,7 +375,7 @@ Některé aplikace drží svá nejcitlivější data, přihlášení, tokeny, kl
 
 VDBackup takové aplikace rozpozná (rozpozná AndroidX EncryptedSharedPreferences, flutter_secure_storage a jakoukoli aplikaci, která vlastní klíč KeyStore) a označí zálohu odznakem **KeyStore secrets** v detailech zálohy. Když takovou zálohu obnovíte, vše se zapíše zpět, ale tato konkrétní tajemství se na obnovené instalaci nemusí dešifrovat, takže **se možná budete muset do aplikace znovu přihlásit**. To je omezení androidího KeyStore, nikoli selhání zálohy.
 
-Klíč je nenávratně ztracen ve dvou případech: pokud je aplikace **přeinstalována**, nebo pokud se **změní backend KeyStore**. Na rootnutém zařízení může být backendem modul jako TEESimulator, TrickyStore nebo OhMyKeymint; **přepnutí mezi nimi zneplatní každý klíč vytvořený pod tím předchozím**, což odhlásí každou aplikaci s tajemstvími uloženými v KeyStore, nejen tu, kterou jste obnovili. Pokud se to od zálohy stalo, obnova to řekne jasně. Chcete-li si tato přihlášení udržet přes wipe nebo změnu ROM, **zafixujte jeden backend a nepřepínejte ho**, a zálohujte vlastní konfiguraci backendu a jím vygenerované klíče spolu s úložištěm klíčů zařízení.
+Klíč je nenávratně ztracen ve dvou případech: pokud je aplikace **přeinstalována**, nebo pokud se **změní backend KeyStore**. Na rootnutém zařízení může být backendem modul jako TEESimulator, TrickyStore nebo OhMyKeymint. **Přepnutí mezi nimi zneplatní každý klíč vytvořený pod tím předchozím**, což odhlásí každou aplikaci s tajemstvími uloženými v KeyStore, nejen tu, kterou jste obnovili. Pokud se to od zálohy stalo, obnova to řekne jasně. Chcete-li si tato přihlášení udržet přes wipe nebo změnu ROM, **zafixujte jeden backend a nepřepínejte ho**, a zálohujte vlastní konfiguraci backendu a jím vygenerované klíče spolu s úložištěm klíčů zařízení.
 
 ### 5.10 Trezor KeyStore (pokročilé)
 
@@ -390,14 +387,14 @@ snapshotem a vrátit zpět. To je **trezor KeyStore**, v pokročilé sekci spolu
 - **Zálohovat trezor.** Pořídí snapshot keystore zařízení (`/data/misc/keystore`) spolu s vlastním krypto
   aktivního backendu. Protože jde o surový klíčový materiál, je trezor **vždy šifrovaný** heslovou frází, kterou
   si zvolíte. Panel zobrazuje **aktivní backend**, abyste věděli, na čem trezor závisí.
-- **Obnovit trezor.** Funguje to jen na **stejném backendu**, pod kterým byl trezor vytvořen; pokud se backend
+- **Obnovit trezor.** Funguje to jen na **stejném backendu**, pod kterým byl trezor vytvořen. Pokud se backend
   změnil, VDBackup to odmítne a řekne vám to, protože klíče by se už nedešifrovaly. Obnova **se uplatní při
   příštím restartu** (vymění se předtím, než systém otevře keystore, takže živá databáze se nikdy nepřepíše pod
   rukama), a aktuální keystore se **nejdřív uloží snapshotem**, aby šla obnova vrátit.
 - **Automatické pojistky.** Abyste byli krytí i bez ruční zálohy trezoru, VDBackup udržuje malý okruh
   **snapshotů v známém dobrém stavu** keystore, pořizovaných automaticky při startu (nový jen tehdy, když se
   změnil). Pokud chyba mimo VDBackup, jako přepnutí backendu KeyMint, odhlásí vaše aplikace, obnovte pojistku
-  z doby **před** chybou, podle data. Vypněte to v Nastavení, pokud chcete; je to lehké (deduplikované,
+  z doby **před** chybou, podle data. Vypněte to v Nastavení, pokud chcete. Je to lehké (deduplikované,
   keep-last-N).
 
 Je to stejná bezpečnostní doktrína, kterou VDBackup už uplatňuje na ostatní citlivé systémové soubory, jež
@@ -468,7 +465,7 @@ přípojnou cestu pomocí **SUSFS**, aby systémová aplikace, kterou jste přid
 Ve výchozím stavu jsou zálohy zapisovány do **lokálního** úložiště pod stavovým adresářem
 modulu. Vzdálené cíle můžete také přidat v záložce **Cíle**. U lokálního cíle **Procházet**
 otevře výběr složky, takže můžete vybrat podsložku místo psaní cesty. Výběr zobrazuje zkratku ke každému
-úložnému svazku, takže můžete zálohovat do interního úložiště nebo na vyjímatelnou **SD kartu či USB disk**;
+úložnému svazku, takže můžete zálohovat do interního úložiště nebo na vyjímatelnou **SD kartu či USB disk**,
 cíle, které by nezůstaly šifrované v klidovém stavu (systémové cesty jako `/data/adb`), jsou odmítnuty. U **vzdáleného** cíle (cloud nebo rclone remote) je volitelné pole
 **path** podsložka na vzdáleném cíli, kam se zálohy ukládají, například `Backups/Phone`, místo jeho
 kořene. Nechte ho prázdné, aby se použil kořen. Každá aplikace uvnitř stále dostane vlastní složku.

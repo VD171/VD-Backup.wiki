@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-BINARIES) · [العربية](cs-BINARIES) · Čeština · [Deutsch](cs-BINARIES) · [Español](cs-BINARIES) · [فارسی](cs-BINARIES) · [Français](cs-BINARIES) · [हिन्दी](cs-BINARIES) · [Bahasa Indonesia](cs-BINARIES) · [Italiano](cs-BINARIES) · [日本語](cs-BINARIES) · [한국어](cs-BINARIES) · [Nederlands](cs-BINARIES) · [Polski](cs-BINARIES) · [Português](cs-BINARIES) · [Русский](cs-BINARIES) · [Svenska](cs-BINARIES) · [ไทย](cs-BINARIES) · [Türkçe](cs-BINARIES) · [Українська](cs-BINARIES) · [Tiếng Việt](cs-BINARIES) · [中文](cs-BINARIES)
-
----
 
 # Přibalené binární soubory: původ a audit
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-CODE_OF_CONDUCT) · [العربية](vi-CODE_OF_CONDUCT) · [Čeština](vi-CODE_OF_CONDUCT) · [Deutsch](vi-CODE_OF_CONDUCT) · [Español](vi-CODE_OF_CONDUCT) · [فارسی](vi-CODE_OF_CONDUCT) · [Français](vi-CODE_OF_CONDUCT) · [हिन्दी](vi-CODE_OF_CONDUCT) · [Bahasa Indonesia](vi-CODE_OF_CONDUCT) · [Italiano](vi-CODE_OF_CONDUCT) · [日本語](vi-CODE_OF_CONDUCT) · [한국어](vi-CODE_OF_CONDUCT) · [Nederlands](vi-CODE_OF_CONDUCT) · [Polski](vi-CODE_OF_CONDUCT) · [Português](vi-CODE_OF_CONDUCT) · [Русский](vi-CODE_OF_CONDUCT) · [Svenska](vi-CODE_OF_CONDUCT) · [ไทย](vi-CODE_OF_CONDUCT) · [Türkçe](vi-CODE_OF_CONDUCT) · [Українська](vi-CODE_OF_CONDUCT) · Tiếng Việt · [中文](vi-CODE_OF_CONDUCT)
-
----
 
 # Quy tắc ứng xử
 

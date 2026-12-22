@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-RECOVERY) · العربية · [Čeština](ar-RECOVERY) · [Deutsch](ar-RECOVERY) · [Español](ar-RECOVERY) · [فارسی](ar-RECOVERY) · [Français](ar-RECOVERY) · [हिन्दी](ar-RECOVERY) · [Bahasa Indonesia](ar-RECOVERY) · [Italiano](ar-RECOVERY) · [日本語](ar-RECOVERY) · [한국어](ar-RECOVERY) · [Nederlands](ar-RECOVERY) · [Polski](ar-RECOVERY) · [Português](ar-RECOVERY) · [Русский](ar-RECOVERY) · [Svenska](ar-RECOVERY) · [ไทย](ar-RECOVERY) · [Türkçe](ar-RECOVERY) · [Українська](ar-RECOVERY) · [Tiếng Việt](ar-RECOVERY) · [中文](ar-RECOVERY)
-
----
 
 # VDBackup, استرداد نسخة احتياطية على حاسوب شخصي (Windows / macOS / Linux)
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-RECOVERY) · [العربية](sv-RECOVERY) · [Čeština](sv-RECOVERY) · [Deutsch](sv-RECOVERY) · [Español](sv-RECOVERY) · [فارسی](sv-RECOVERY) · [Français](sv-RECOVERY) · [हिन्दी](sv-RECOVERY) · [Bahasa Indonesia](sv-RECOVERY) · [Italiano](sv-RECOVERY) · [日本語](sv-RECOVERY) · [한국어](sv-RECOVERY) · [Nederlands](sv-RECOVERY) · [Polski](sv-RECOVERY) · [Português](sv-RECOVERY) · [Русский](sv-RECOVERY) · Svenska · [ไทย](sv-RECOVERY) · [Türkçe](sv-RECOVERY) · [Українська](sv-RECOVERY) · [Tiếng Việt](sv-RECOVERY) · [中文](sv-RECOVERY)
-
----
 
 # VDBackup, återskapa en säkerhetskopia på en PC (Windows / macOS / Linux)
 

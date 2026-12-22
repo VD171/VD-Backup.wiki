@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-RECOVERY) · [العربية](uk-RECOVERY) · [Čeština](uk-RECOVERY) · [Deutsch](uk-RECOVERY) · [Español](uk-RECOVERY) · [فارسی](uk-RECOVERY) · [Français](uk-RECOVERY) · [हिन्दी](uk-RECOVERY) · [Bahasa Indonesia](uk-RECOVERY) · [Italiano](uk-RECOVERY) · [日本語](uk-RECOVERY) · [한국어](uk-RECOVERY) · [Nederlands](uk-RECOVERY) · [Polski](uk-RECOVERY) · [Português](uk-RECOVERY) · [Русский](uk-RECOVERY) · [Svenska](uk-RECOVERY) · [ไทย](uk-RECOVERY) · [Türkçe](uk-RECOVERY) · Українська · [Tiếng Việt](uk-RECOVERY) · [中文](uk-RECOVERY)
-
----
 
 # VDBackup: відновлення резервної копії на ПК (Windows / macOS / Linux)
 

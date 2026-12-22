@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](id-RECOVERY) · [العربية](id-RECOVERY) · [Čeština](id-RECOVERY) · [Deutsch](id-RECOVERY) · [Español](id-RECOVERY) · [فارسی](id-RECOVERY) · [Français](id-RECOVERY) · [हिन्दी](id-RECOVERY) · Bahasa Indonesia · [Italiano](id-RECOVERY) · [日本語](id-RECOVERY) · [한국어](id-RECOVERY) · [Nederlands](id-RECOVERY) · [Polski](id-RECOVERY) · [Português](id-RECOVERY) · [Русский](id-RECOVERY) · [Svenska](id-RECOVERY) · [ไทย](id-RECOVERY) · [Türkçe](id-RECOVERY) · [Українська](id-RECOVERY) · [Tiếng Việt](id-RECOVERY) · [中文](id-RECOVERY)
-
----
 
 # VDBackup, memulihkan backup di PC (Windows / macOS / Linux)
 

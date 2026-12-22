@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-CONTRIBUTING) · [العربية](uk-CONTRIBUTING) · [Čeština](uk-CONTRIBUTING) · [Deutsch](uk-CONTRIBUTING) · [Español](uk-CONTRIBUTING) · [فارسی](uk-CONTRIBUTING) · [Français](uk-CONTRIBUTING) · [हिन्दी](uk-CONTRIBUTING) · [Bahasa Indonesia](uk-CONTRIBUTING) · [Italiano](uk-CONTRIBUTING) · [日本語](uk-CONTRIBUTING) · [한국어](uk-CONTRIBUTING) · [Nederlands](uk-CONTRIBUTING) · [Polski](uk-CONTRIBUTING) · [Português](uk-CONTRIBUTING) · [Русский](uk-CONTRIBUTING) · [Svenska](uk-CONTRIBUTING) · [ไทย](uk-CONTRIBUTING) · [Türkçe](uk-CONTRIBUTING) · Українська · [Tiếng Việt](uk-CONTRIBUTING) · [中文](uk-CONTRIBUTING)
-
----
 
 # Внесок у VDBackup
 

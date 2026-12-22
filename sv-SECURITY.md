@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-SECURITY) · [العربية](sv-SECURITY) · [Čeština](sv-SECURITY) · [Deutsch](sv-SECURITY) · [Español](sv-SECURITY) · [فارسی](sv-SECURITY) · [Français](sv-SECURITY) · [हिन्दी](sv-SECURITY) · [Bahasa Indonesia](sv-SECURITY) · [Italiano](sv-SECURITY) · [日本語](sv-SECURITY) · [한국어](sv-SECURITY) · [Nederlands](sv-SECURITY) · [Polski](sv-SECURITY) · [Português](sv-SECURITY) · [Русский](sv-SECURITY) · Svenska · [ไทย](sv-SECURITY) · [Türkçe](sv-SECURITY) · [Українська](sv-SECURITY) · [Tiếng Việt](sv-SECURITY) · [中文](sv-SECURITY)
-
----
 
 # Säkerhetspolicy
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pt-BINARIES) · [العربية](pt-BINARIES) · [Čeština](pt-BINARIES) · [Deutsch](pt-BINARIES) · [Español](pt-BINARIES) · [فارسی](pt-BINARIES) · [Français](pt-BINARIES) · [हिन्दी](pt-BINARIES) · [Bahasa Indonesia](pt-BINARIES) · [Italiano](pt-BINARIES) · [日本語](pt-BINARIES) · [한국어](pt-BINARIES) · [Nederlands](pt-BINARIES) · [Polski](pt-BINARIES) · Português · [Русский](pt-BINARIES) · [Svenska](pt-BINARIES) · [ไทย](pt-BINARIES) · [Türkçe](pt-BINARIES) · [Українська](pt-BINARIES) · [Tiếng Việt](pt-BINARIES) · [中文](pt-BINARIES)
-
----
 
 # Binários embarcados: proveniência e auditoria
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](id-BINARIES) · [العربية](id-BINARIES) · [Čeština](id-BINARIES) · [Deutsch](id-BINARIES) · [Español](id-BINARIES) · [فارسی](id-BINARIES) · [Français](id-BINARIES) · [हिन्दी](id-BINARIES) · Bahasa Indonesia · [Italiano](id-BINARIES) · [日本語](id-BINARIES) · [한국어](id-BINARIES) · [Nederlands](id-BINARIES) · [Polski](id-BINARIES) · [Português](id-BINARIES) · [Русский](id-BINARIES) · [Svenska](id-BINARIES) · [ไทย](id-BINARIES) · [Türkçe](id-BINARIES) · [Українська](id-BINARIES) · [Tiếng Việt](id-BINARIES) · [中文](id-BINARIES)
-
----
 
 # Biner terpaket: asal-usul dan audit
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](de-CODE_OF_CONDUCT) · [العربية](de-CODE_OF_CONDUCT) · [Čeština](de-CODE_OF_CONDUCT) · Deutsch · [Español](de-CODE_OF_CONDUCT) · [فارسی](de-CODE_OF_CONDUCT) · [Français](de-CODE_OF_CONDUCT) · [हिन्दी](de-CODE_OF_CONDUCT) · [Bahasa Indonesia](de-CODE_OF_CONDUCT) · [Italiano](de-CODE_OF_CONDUCT) · [日本語](de-CODE_OF_CONDUCT) · [한국어](de-CODE_OF_CONDUCT) · [Nederlands](de-CODE_OF_CONDUCT) · [Polski](de-CODE_OF_CONDUCT) · [Português](de-CODE_OF_CONDUCT) · [Русский](de-CODE_OF_CONDUCT) · [Svenska](de-CODE_OF_CONDUCT) · [ไทย](de-CODE_OF_CONDUCT) · [Türkçe](de-CODE_OF_CONDUCT) · [Українська](de-CODE_OF_CONDUCT) · [Tiếng Việt](de-CODE_OF_CONDUCT) · [中文](de-CODE_OF_CONDUCT)
-
----
 
 # Verhaltenskodex
 

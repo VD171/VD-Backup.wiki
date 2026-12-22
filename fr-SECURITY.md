@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fr-SECURITY) · [العربية](fr-SECURITY) · [Čeština](fr-SECURITY) · [Deutsch](fr-SECURITY) · [Español](fr-SECURITY) · [فارسی](fr-SECURITY) · Français · [हिन्दी](fr-SECURITY) · [Bahasa Indonesia](fr-SECURITY) · [Italiano](fr-SECURITY) · [日本語](fr-SECURITY) · [한국어](fr-SECURITY) · [Nederlands](fr-SECURITY) · [Polski](fr-SECURITY) · [Português](fr-SECURITY) · [Русский](fr-SECURITY) · [Svenska](fr-SECURITY) · [ไทย](fr-SECURITY) · [Türkçe](fr-SECURITY) · [Українська](fr-SECURITY) · [Tiếng Việt](fr-SECURITY) · [中文](fr-SECURITY)
-
----
 
 # Politique de sécurité
 

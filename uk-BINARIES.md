@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-BINARIES) · [العربية](uk-BINARIES) · [Čeština](uk-BINARIES) · [Deutsch](uk-BINARIES) · [Español](uk-BINARIES) · [فارسی](uk-BINARIES) · [Français](uk-BINARIES) · [हिन्दी](uk-BINARIES) · [Bahasa Indonesia](uk-BINARIES) · [Italiano](uk-BINARIES) · [日本語](uk-BINARIES) · [한국어](uk-BINARIES) · [Nederlands](uk-BINARIES) · [Polski](uk-BINARIES) · [Português](uk-BINARIES) · [Русский](uk-BINARIES) · [Svenska](uk-BINARIES) · [ไทย](uk-BINARIES) · [Türkçe](uk-BINARIES) · Українська · [Tiếng Việt](uk-BINARIES) · [中文](uk-BINARIES)
-
----
 
 # Вбудовані бінарники: походження та аудит
 

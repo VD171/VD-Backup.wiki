@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-FILE-STRUCTURE) · [العربية](uk-FILE-STRUCTURE) · [Čeština](uk-FILE-STRUCTURE) · [Deutsch](uk-FILE-STRUCTURE) · [Español](uk-FILE-STRUCTURE) · [فارسی](uk-FILE-STRUCTURE) · [Français](uk-FILE-STRUCTURE) · [हिन्दी](uk-FILE-STRUCTURE) · [Bahasa Indonesia](uk-FILE-STRUCTURE) · [Italiano](uk-FILE-STRUCTURE) · [日本語](uk-FILE-STRUCTURE) · [한국어](uk-FILE-STRUCTURE) · [Nederlands](uk-FILE-STRUCTURE) · [Polski](uk-FILE-STRUCTURE) · [Português](uk-FILE-STRUCTURE) · [Русский](uk-FILE-STRUCTURE) · [Svenska](uk-FILE-STRUCTURE) · [ไทย](uk-FILE-STRUCTURE) · [Türkçe](uk-FILE-STRUCTURE) · Українська · [Tiếng Việt](uk-FILE-STRUCTURE) · [中文](uk-FILE-STRUCTURE)
-
----
 
 # Структура файлів
 

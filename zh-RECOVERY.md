@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-RECOVERY) · [العربية](zh-RECOVERY) · [Čeština](zh-RECOVERY) · [Deutsch](zh-RECOVERY) · [Español](zh-RECOVERY) · [فارسی](zh-RECOVERY) · [Français](zh-RECOVERY) · [हिन्दी](zh-RECOVERY) · [Bahasa Indonesia](zh-RECOVERY) · [Italiano](zh-RECOVERY) · [日本語](zh-RECOVERY) · [한국어](zh-RECOVERY) · [Nederlands](zh-RECOVERY) · [Polski](zh-RECOVERY) · [Português](zh-RECOVERY) · [Русский](zh-RECOVERY) · [Svenska](zh-RECOVERY) · [ไทย](zh-RECOVERY) · [Türkçe](zh-RECOVERY) · [Українська](zh-RECOVERY) · [Tiếng Việt](zh-RECOVERY) · 中文
-
----
 
 # VDBackup, 在 PC 上恢复备份（Windows / macOS / Linux）
 
@@ -49,7 +46,7 @@
 - **zstd**: https://github.com/facebook/zstd/releases  (macOS: `brew install zstd`, Linux: `apt install zstd`)
 - **age** （仅用于 `.age` 文件）: https://github.com/FiloSottile/age/releases
 - `tar` 内置于 macOS、Linux 和现代的 Windows 10/11。
-- `gzip` 到处都内置；对于 `.tar.gz` 你不需要任何额外东西。
+- `gzip` 到处都内置，对于 `.tar.gz` 你不需要任何额外东西。
 
 ## 1. 解密（仅当文件以 `.age` 结尾时）
 
@@ -96,7 +93,7 @@ zstd -d base.apk.zst            # -> base.apk  (a normal installable APK)
 
 ## 说明
 
-- 提取的文件保持它们的相对路径；SELinux 上下文、uid/gid 和模式
+- 提取的文件保持它们的相对路径，SELinux 上下文、uid/gid 和模式
   在 tar 内部（并且只有在你于 Android 上恢复时才会被正确重新应用）。
 - `manifest.json` 精确描述每个文件是什么、应用版本以及
   原始归属者/上下文。它是事实来源。对于加密备份，完整的 manifest 是 `manifest.full.age`（按步骤 1

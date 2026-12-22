@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](th-CODE_OF_CONDUCT) · [العربية](th-CODE_OF_CONDUCT) · [Čeština](th-CODE_OF_CONDUCT) · [Deutsch](th-CODE_OF_CONDUCT) · [Español](th-CODE_OF_CONDUCT) · [فارسی](th-CODE_OF_CONDUCT) · [Français](th-CODE_OF_CONDUCT) · [हिन्दी](th-CODE_OF_CONDUCT) · [Bahasa Indonesia](th-CODE_OF_CONDUCT) · [Italiano](th-CODE_OF_CONDUCT) · [日本語](th-CODE_OF_CONDUCT) · [한국어](th-CODE_OF_CONDUCT) · [Nederlands](th-CODE_OF_CONDUCT) · [Polski](th-CODE_OF_CONDUCT) · [Português](th-CODE_OF_CONDUCT) · [Русский](th-CODE_OF_CONDUCT) · [Svenska](th-CODE_OF_CONDUCT) · ไทย · [Türkçe](th-CODE_OF_CONDUCT) · [Українська](th-CODE_OF_CONDUCT) · [Tiếng Việt](th-CODE_OF_CONDUCT) · [中文](th-CODE_OF_CONDUCT)
-
----
 
 # จรรยาบรรณ
 

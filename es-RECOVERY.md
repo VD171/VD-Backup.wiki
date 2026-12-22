@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](es-RECOVERY) · [العربية](es-RECOVERY) · [Čeština](es-RECOVERY) · [Deutsch](es-RECOVERY) · Español · [فارسی](es-RECOVERY) · [Français](es-RECOVERY) · [हिन्दी](es-RECOVERY) · [Bahasa Indonesia](es-RECOVERY) · [Italiano](es-RECOVERY) · [日本語](es-RECOVERY) · [한국어](es-RECOVERY) · [Nederlands](es-RECOVERY) · [Polski](es-RECOVERY) · [Português](es-RECOVERY) · [Русский](es-RECOVERY) · [Svenska](es-RECOVERY) · [ไทย](es-RECOVERY) · [Türkçe](es-RECOVERY) · [Українська](es-RECOVERY) · [Tiếng Việt](es-RECOVERY) · [中文](es-RECOVERY)
-
----
 
 # VDBackup, recuperar un backup en un PC (Windows / macOS / Linux)
 

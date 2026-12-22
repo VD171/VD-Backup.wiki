@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pt-ARCHITECTURE) · [العربية](pt-ARCHITECTURE) · [Čeština](pt-ARCHITECTURE) · [Deutsch](pt-ARCHITECTURE) · [Español](pt-ARCHITECTURE) · [فارسی](pt-ARCHITECTURE) · [Français](pt-ARCHITECTURE) · [हिन्दी](pt-ARCHITECTURE) · [Bahasa Indonesia](pt-ARCHITECTURE) · [Italiano](pt-ARCHITECTURE) · [日本語](pt-ARCHITECTURE) · [한국어](pt-ARCHITECTURE) · [Nederlands](pt-ARCHITECTURE) · [Polski](pt-ARCHITECTURE) · Português · [Русский](pt-ARCHITECTURE) · [Svenska](pt-ARCHITECTURE) · [ไทย](pt-ARCHITECTURE) · [Türkçe](pt-ARCHITECTURE) · [Українська](pt-ARCHITECTURE) · [Tiếng Việt](pt-ARCHITECTURE) · [中文](pt-ARCHITECTURE)
-
----
 
 # Arquitetura
 
@@ -105,7 +102,7 @@ absoluta:
   manifest.
 - **Metadados selados quando cifrado.** Quando os dados são cifrados, o manifesto completo é
   cifrado com a senha em `manifest.full.age`, então um backup não vaza nenhum metadado
-  (permissões, rótulo do app, tamanhos, a lista de arquivos) para quem tiver apenas os arquivos;
+  (permissões, rótulo do app, tamanhos, a lista de arquivos) para quem tiver apenas os arquivos,
   o `manifest.json` permanece como um pequeno marcador não sensível, para que todo caminho de
   "aqui vive um backup" continue funcionando. Um pequeno stub de listagem é guardado duas vezes
   - cifrado com uma chave do dispositivo (a WebUI lista rápido sem a senha) e com a senha (um

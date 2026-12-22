@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-CODE_OF_CONDUCT) · [العربية](ja-CODE_OF_CONDUCT) · [Čeština](ja-CODE_OF_CONDUCT) · [Deutsch](ja-CODE_OF_CONDUCT) · [Español](ja-CODE_OF_CONDUCT) · [فارسی](ja-CODE_OF_CONDUCT) · [Français](ja-CODE_OF_CONDUCT) · [हिन्दी](ja-CODE_OF_CONDUCT) · [Bahasa Indonesia](ja-CODE_OF_CONDUCT) · [Italiano](ja-CODE_OF_CONDUCT) · 日本語 · [한국어](ja-CODE_OF_CONDUCT) · [Nederlands](ja-CODE_OF_CONDUCT) · [Polski](ja-CODE_OF_CONDUCT) · [Português](ja-CODE_OF_CONDUCT) · [Русский](ja-CODE_OF_CONDUCT) · [Svenska](ja-CODE_OF_CONDUCT) · [ไทย](ja-CODE_OF_CONDUCT) · [Türkçe](ja-CODE_OF_CONDUCT) · [Українська](ja-CODE_OF_CONDUCT) · [Tiếng Việt](ja-CODE_OF_CONDUCT) · [中文](ja-CODE_OF_CONDUCT)
-
----
 
 # 行動規範
 

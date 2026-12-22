@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-CONTRIBUTING) · [العربية](sv-CONTRIBUTING) · [Čeština](sv-CONTRIBUTING) · [Deutsch](sv-CONTRIBUTING) · [Español](sv-CONTRIBUTING) · [فارسی](sv-CONTRIBUTING) · [Français](sv-CONTRIBUTING) · [हिन्दी](sv-CONTRIBUTING) · [Bahasa Indonesia](sv-CONTRIBUTING) · [Italiano](sv-CONTRIBUTING) · [日本語](sv-CONTRIBUTING) · [한국어](sv-CONTRIBUTING) · [Nederlands](sv-CONTRIBUTING) · [Polski](sv-CONTRIBUTING) · [Português](sv-CONTRIBUTING) · [Русский](sv-CONTRIBUTING) · Svenska · [ไทย](sv-CONTRIBUTING) · [Türkçe](sv-CONTRIBUTING) · [Українська](sv-CONTRIBUTING) · [Tiếng Việt](sv-CONTRIBUTING) · [中文](sv-CONTRIBUTING)
-
----
 
 # Bidra till VDBackup
 

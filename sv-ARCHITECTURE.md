@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-ARCHITECTURE) · [العربية](sv-ARCHITECTURE) · [Čeština](sv-ARCHITECTURE) · [Deutsch](sv-ARCHITECTURE) · [Español](sv-ARCHITECTURE) · [فارسی](sv-ARCHITECTURE) · [Français](sv-ARCHITECTURE) · [हिन्दी](sv-ARCHITECTURE) · [Bahasa Indonesia](sv-ARCHITECTURE) · [Italiano](sv-ARCHITECTURE) · [日本語](sv-ARCHITECTURE) · [한국어](sv-ARCHITECTURE) · [Nederlands](sv-ARCHITECTURE) · [Polski](sv-ARCHITECTURE) · [Português](sv-ARCHITECTURE) · [Русский](sv-ARCHITECTURE) · Svenska · [ไทย](sv-ARCHITECTURE) · [Türkçe](sv-ARCHITECTURE) · [Українська](sv-ARCHITECTURE) · [Tiếng Việt](sv-ARCHITECTURE) · [中文](sv-ARCHITECTURE)
-
----
 
 # Arkitektur
 
@@ -104,7 +101,7 @@ utvecklingsbyggen täcks inte. Från den första offentliga utgåvan och framåt
   manifestform.
 - **Förseglad metadata när krypterad.** När datan är krypterad krypteras det fullständiga
   manifestet med lösenfrasen i `manifest.full.age`, så en säkerhetskopia läcker ingen metadata
-  (behörigheter, appens etikett, storlekar, fillistan) till den som bara har filerna;
+  (behörigheter, appens etikett, storlekar, fillistan) till den som bara har filerna,
   `manifest.json` förblir en liten icke-känslig markör så att varje "här ligger en säkerhetskopia"-
   väg fortfarande fungerar. En pytteliten listningsstubbe hålls två gånger, krypterad till en
   enhetsnyckel (WebUI listar snabbt utan lösenfrasen) och till lösenfrasen (en säkerhetskopia som

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-RECOVERY) · [العربية](cs-RECOVERY) · Čeština · [Deutsch](cs-RECOVERY) · [Español](cs-RECOVERY) · [فارسی](cs-RECOVERY) · [Français](cs-RECOVERY) · [हिन्दी](cs-RECOVERY) · [Bahasa Indonesia](cs-RECOVERY) · [Italiano](cs-RECOVERY) · [日本語](cs-RECOVERY) · [한국어](cs-RECOVERY) · [Nederlands](cs-RECOVERY) · [Polski](cs-RECOVERY) · [Português](cs-RECOVERY) · [Русский](cs-RECOVERY) · [Svenska](cs-RECOVERY) · [ไทย](cs-RECOVERY) · [Türkçe](cs-RECOVERY) · [Українська](cs-RECOVERY) · [Tiếng Việt](cs-RECOVERY) · [中文](cs-RECOVERY)
-
----
 
 # VDBackup, obnova zálohy na PC (Windows / macOS / Linux)
 

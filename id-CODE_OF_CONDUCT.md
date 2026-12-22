@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](id-CODE_OF_CONDUCT) · [العربية](id-CODE_OF_CONDUCT) · [Čeština](id-CODE_OF_CONDUCT) · [Deutsch](id-CODE_OF_CONDUCT) · [Español](id-CODE_OF_CONDUCT) · [فارسی](id-CODE_OF_CONDUCT) · [Français](id-CODE_OF_CONDUCT) · [हिन्दी](id-CODE_OF_CONDUCT) · Bahasa Indonesia · [Italiano](id-CODE_OF_CONDUCT) · [日本語](id-CODE_OF_CONDUCT) · [한국어](id-CODE_OF_CONDUCT) · [Nederlands](id-CODE_OF_CONDUCT) · [Polski](id-CODE_OF_CONDUCT) · [Português](id-CODE_OF_CONDUCT) · [Русский](id-CODE_OF_CONDUCT) · [Svenska](id-CODE_OF_CONDUCT) · [ไทย](id-CODE_OF_CONDUCT) · [Türkçe](id-CODE_OF_CONDUCT) · [Українська](id-CODE_OF_CONDUCT) · [Tiếng Việt](id-CODE_OF_CONDUCT) · [中文](id-CODE_OF_CONDUCT)
-
----
 
 # Kode Etik
 
