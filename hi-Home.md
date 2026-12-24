@@ -11,7 +11,7 @@
 - [[VDBackup उपयोगकर्ता मार्गदर्शिका|hi-USER-GUIDE]]
 - [[किसी AI एजेंट से VDBackup चलाना|hi-AI-AGENTS]]
 - [[आर्किटेक्चर|hi-ARCHITECTURE]]
-- [[File structure|hi-FILE-STRUCTURE]]
+- [[फ़ाइल संरचना|hi-FILE-STRUCTURE]]
 - [[बंडल की गई बाइनरी: उद्गम और ऑडिट|hi-BINARIES]]
 - [[VDBackup, एक PC पर एक backup recover करें (Windows / macOS / Linux)|hi-RECOVERY]]
 - [[CHANGELOG|hi-CHANGELOG]]
